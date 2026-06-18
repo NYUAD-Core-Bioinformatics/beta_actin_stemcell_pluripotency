@@ -1,0 +1,1625 @@
+Gene	Contrast	ATAC_log2FC	ATAC_padj	ATAC_baseMean	ATAC_annotation	RNA_log2FC	RNA_padj	RNA_baseMean	Regulatory_State	Concordance	Mechanosensor	Panel	Note
+Ddx3y	KO_vs_WT	3.408	2.81e-07	17.4	promoter-TSS (NM_012008)	9.864	1.27e-29	286	Activated	Concordant	Other		Y-linked; line sex mismatch artefact
+Uty	KO_vs_WT	3.643	2.09e-13	36.7	promoter-TSS (NM_009484)	9.317	2.79e-26	196.8	Activated	Concordant	Other		Y-linked; line sex mismatch artefact
+Hand1	KO_vs_WT	1.12	0.00211	58.6	Intergenic	7.822	3.29e-28	460.2	Activated	Concordant	Other	Lineage	
+Cd36	KO_vs_WT	1.802	0.00613	14.3	intron (NM_013657, intron 12 of 17)	6.299	2.69e-27	71	Activated	Concordant	Other		
+Isl1	KO_vs_WT	2.073	7.46e-06	30	Intergenic	5.868	1.37e-31	99.3	Activated	Concordant	Other		
+Aplnr	KO_vs_WT	0.989	0.0236	35.7	Intergenic	6.364	9.08e-09	456.5	Activated	Concordant	Other		
+Klhl6	KO_vs_WT	0.942	0.0154	50.1	Intergenic	6.24	1.19e-09	177.8	Activated	Concordant	Other		
+Hoxb2	KO_vs_WT	1.813	0.000242	21.5	intron (NM_134032, intron 1 of 1)	5.338	3.02e-11	29.5	Activated	Concordant	Other		
+Hand2	KO_vs_WT	0.992	0.00896	88	intron (NM_010402, intron 1 of 1)	6.15	6.4e-10	28.5	Activated	Concordant	Other		
+Wnt2	KO_vs_WT	0.844	0.00924	236	promoter-TSS (NM_023653)	6.018	6.96e-13	43.7	Activated	Concordant	Other		
+Arg1	KO_vs_WT	1.666	0.0191	11.6	Intergenic	5.135	2.66e-15	36.9	Activated	Concordant	Other		
+Cdh11	KO_vs_WT	1.62	7.48e-05	42.3	Intergenic	5.172	5.32e-24	788.3	Activated	Concordant	Other		
+Hoxb1	KO_vs_WT	1.406	0.00563	26.4	Intergenic	5.318	5.3e-96	297	Activated	Concordant	Other		
+Nkx6-1	KO_vs_WT	1.322	0.0033	29.2	Intergenic	5.379	5.37e-11	30.1	Activated	Concordant	Other		
+Scel	KO_vs_WT	-3.052	1.24e-19	102.2	Intergenic	-3.571	0.00525	7.1	Repressed	Concordant	Other		
+Unc5c	KO_vs_WT	1.27	0.0354	13.8	Intergenic	5.265	1.59e-26	78.8	Activated	Concordant	Other		
+Asb4	KO_vs_WT	1.954	3.7e-05	26.5	Intergenic	4.387	2.71e-50	239.3	Activated	Concordant	Other		
+Foxb1	KO_vs_WT	1.945	0.000812	16.4	Intergenic	4.258	4.39e-15	131.8	Activated	Concordant	Other		
+Zic1	KO_vs_WT	2.129	0.00757	8.1	Intergenic	4.061	1.29e-19	56.5	Activated	Concordant	Other		
+H60b	KO_vs_WT	1.429	0.00736	33.7	intron (NM_001177775, intron 5 of 5)	4.671	1.26e-14	36.5	Activated	Concordant	Other		
+Tnc	KO_vs_WT	1.546	0.0242	11.4	Intergenic	4.435	5.71e-10	23.5	Activated	Concordant	Other	ECM	
+Plxna4	KO_vs_WT	2.378	9.82e-07	36.7	Intergenic	3.531	0.000148	62.8	Activated	Concordant	Other		
+Synpo2l	KO_vs_WT	-1.943	2.79e-06	53.9	intron (NM_175132, intron 3 of 3)	-3.897	9.51e-11	35.7	Repressed	Concordant	Other		
+Hs3st3b1	KO_vs_WT	1.785	0.000273	35.1	Intergenic	4.041	4.32e-50	208.1	Activated	Concordant	Other		
+Hoxa2	KO_vs_WT	0.946	0.0411	36.7	exon (NM_010451, exon 1 of 2)	4.823	7.12e-12	30	Activated	Concordant	Other		
+Fat4	KO_vs_WT	1.85	0.00116	15.8	Intergenic	3.918	7.67e-21	84.8	Activated	Concordant	Other		
+Stmn2	KO_vs_WT	3.862	2.17e-17	49.7	promoter-TSS (NM_025285)	1.819	3.39e-33	2020.7	Activated	Concordant	Other		
+Hapln1	KO_vs_WT	0.955	0.00444	130.7	Intergenic	4.722	2.91e-21	50.4	Activated	Concordant	Other	ECM	
+Gata3	KO_vs_WT	1.871	0.00106	15.4	Intergenic	3.638	1.7e-30	124	Activated	Concordant	Other		
+Abcc4	KO_vs_WT	-2.755	2.65e-23	303.6	intron (NM_001033336, intron 1 of 30)	-2.682	3.68e-64	8862.9	Repressed	Concordant	Other		
+Mbnl2	KO_vs_WT	-2.626	5.72e-20	217.6	intron (NM_001360377, intron 1 of 9)	-2.785	1.44e-139	1718.5	Repressed	Concordant	Other		
+Apbb1ip	KO_vs_WT	1.3	0.0196	19.5	Intergenic	4.042	4.55e-05	12.5	Activated	Concordant	Other		
+Bora	KO_vs_WT	-3.76	1.32e-22	166.4	intron (NR_153765, intron 4 of 12)	-1.545	1.73e-39	2818.3	Repressed	Concordant	Other		
+Ahnak2	KO_vs_WT	-1.216	0.00038	72.6	intron (NM_001378498, intron 1 of 9)	-3.988	2.18e-15	69.3	Repressed	Concordant	Other		
+Hoxaas3	KO_vs_WT	1.067	0.0189	35.8	promoter-TSS (NR_015611)	4.123	0.000284	8.7	Activated	Concordant	Other		
+Sema3a	KO_vs_WT	1.301	0.00172	45.4	Intergenic	3.879	3.31e-12	32.8	Activated	Concordant	Other		
+Meis2	KO_vs_WT	1.838	0.0013	23.8	intron (NM_001159569, intron 9 of 12)	3.334	4.24e-69	489.9	Activated	Concordant	Other		
+Cdx2	KO_vs_WT	1.02	0.0434	22.8	Intergenic	4.017	4.99e-125	580.9	Activated	Concordant	Other	Lineage	
+Phlda2	KO_vs_WT	1.085	0.0298	27.2	Intergenic	3.938	4.1e-178	1374.1	Activated	Concordant	Other		
+Otx1	KO_vs_WT	2.013	2.11e-07	57.2	intron (NM_153078, intron 23 of 24)	2.988	9.9e-07	22.8	Activated	Concordant	Other		
+Rspo3	KO_vs_WT	0.89	0.0227	68.2	intron (NM_028351, intron 1 of 4)	4.067	3.61e-26	459.7	Activated	Concordant	Other		
+Sh3tc2	KO_vs_WT	-1.271	0.00113	46.9	Intergenic	-3.663	1.39e-13	57.8	Repressed	Concordant	Other		
+Hoxa5	KO_vs_WT	0.902	0.0246	69	3' UTR (NM_010454, exon 2 of 2)	4.022	1.81e-15	44.9	Activated	Concordant	Other		
+Cdkn1c	KO_vs_WT	1.465	0.00963	16.9	intron (NM_008434, intron 15 of 15)	3.394	9.61e-174	1976.9	Activated	Concordant	Other		
+Hoxaas2	KO_vs_WT	1.472	0.000643	35.5	TTS (NM_010452)	3.366	0.00253	7.8	Activated	Concordant	Other		
+Wnt5b	KO_vs_WT	1.512	0.0045	20.4	intron (NM_009525, intron 1 of 4)	3.275	5.64e-79	809.5	Activated	Concordant	Other		
+Dlx6	KO_vs_WT	0.934	0.017	83.5	promoter-TSS (NM_010057)	3.786	3.12e-05	16.5	Activated	Concordant	Other		
+A230077H06Rik	KO_vs_WT	2.079	0.00218	12.6	intron (NR_040329, intron 3 of 4)	2.629	0.00647	7.2	Activated	Concordant	Other		
+Slc5a7	KO_vs_WT	1.891	0.00106	19.6	Intergenic	2.768	2.1e-10	58.3	Activated	Concordant	Other		
+Trim52	KO_vs_WT	-1.546	0.000198	45.8	Intergenic	-3.088	0.0015	13	Repressed	Concordant	Other		
+Ldb2	KO_vs_WT	1.625	0.000257	35	promoter-TSS (NM_001286348)	2.971	4.81e-20	86.2	Activated	Concordant	Other		
+Frzb	KO_vs_WT	1.517	0.00141	25.6	intron (NM_011356, intron 2 of 5)	3.064	6.19e-08	350.8	Activated	Concordant	Other		
+Tmem176a	KO_vs_WT	1.528	0.00552	19.3	exon (NM_001098271, exon 3 of 7)	3.043	1.85e-31	178.4	Activated	Concordant	Other		
+Rap2a	KO_vs_WT	-2.947	1.21e-27	231.2	Intergenic	-1.547	3.17e-36	2216.5	Repressed	Concordant	Other		
+Nid2	KO_vs_WT	-1.927	4.45e-06	36.4	Intergenic	-2.563	1.58e-124	9018.8	Repressed	Concordant	Other		
+Hoxb3	KO_vs_WT	0.794	0.041	53.5	intron (NM_001079869, intron 2 of 3)	3.695	7.93e-06	14.5	Activated	Concordant	Other		
+G730013B05Rik	KO_vs_WT	-1.468	0.00179	40.8	promoter-TSS (NR_040380)	-3	0.00294	12.7	Repressed	Concordant	Other		
+Rasgrp3	KO_vs_WT	1.415	2.18e-05	94.5	Intergenic	3.024	9.16e-06	130.1	Activated	Concordant	Other		
+Limch1	KO_vs_WT	1.18	0.0127	34.2	Intergenic	3.224	2.4e-28	137.3	Activated	Concordant	Other		
+Phf11d	KO_vs_WT	-2.137	7.39e-11	139.9	Intergenic	-2.242	2.64e-13	98.4	Repressed	Concordant	Other		
+D630023F18Rik	KO_vs_WT	-1.493	0.0113	15.7	Intergenic	-2.847	3.94e-07	46.8	Repressed	Concordant	Other		
+Klf12	KO_vs_WT	-2.745	1.07e-10	65.1	Intergenic	-1.594	1.2e-14	226.8	Repressed	Concordant	Other		
+Fli1	KO_vs_WT	1.168	0.0429	15.4	intron (NM_008026, intron 1 of 8)	3.166	1.81e-09	40.1	Activated	Concordant	Other		
+Pdzd2	KO_vs_WT	-2.047	4.5e-06	61.6	intron (NM_001081064, intron 2 of 25)	-2.277	2.47e-11	87.9	Repressed	Concordant	Other		
+Serpinb6c	KO_vs_WT	-1.33	2.4e-05	124	promoter-TSS (NM_001382852)	-2.922	5.36e-12	63	Repressed	Concordant	Other		
+Dnajc3	KO_vs_WT	-2.309	8.88e-20	433.7	intron (NM_001081252, intron 33 of 38)	-1.898	9.51e-72	5036.2	Repressed	Concordant	Other		
+Lamc2	KO_vs_WT	-2.231	6.26e-09	74.3	intron (NM_010683, intron 25 of 27)	-1.969	4.89e-15	204.8	Repressed	Concordant	Other		
+Slco2a1	KO_vs_WT	-1.174	0.024	45.8	Intergenic	-2.997	8.18e-05	295.5	Repressed	Concordant	Other		
+Gpr180	KO_vs_WT	-3.001	2.13e-14	68.7	Intergenic	-1.159	1.67e-28	1785.5	Repressed	Concordant	Other		
+AI429214	KO_vs_WT	0.876	0.00594	99.6	promoter-TSS (NM_001039220)	3.244	2.39e-08	28.9	Activated	Concordant	Other		
+Zeb2	KO_vs_WT	1.465	0.0171	13.6	Intergenic	2.643	1.56e-48	351.2	Activated	Concordant	Other		
+Fbxl3	KO_vs_WT	-2.071	7.17e-09	67.6	Intergenic	-2.028	5.45e-85	3620.7	Repressed	Concordant	Other		
+Fat3	KO_vs_WT	2.446	2.38e-07	26	intron (NM_001080814, intron 1 of 25)	1.602	2.09e-14	295.4	Activated	Concordant	Other		
+Cav1	KO_vs_WT	0.991	0.0137	128.2	promoter-TSS (NM_001243064)	3.051	7.72e-07	20.8	Activated	Concordant	Other		
+Slain1os	KO_vs_WT	-1.443	1.9e-05	90.9	Intergenic	-2.579	0.00126	14.4	Repressed	Concordant	Other		
+Zfp703	KO_vs_WT	1.481	0.0139	19.2	Intergenic	2.529	3.94e-08	556.5	Activated	Concordant	Other		
+Col4a6	KO_vs_WT	1.418	0.00672	33.7	5' UTR (NM_053185, exon 1 of 45)	2.585	2.16e-10	62.3	Activated	Concordant	Other	ECM	
+Wnt3	KO_vs_WT	1.729	5.21e-05	34.3	Intergenic	2.269	8.58e-47	826.9	Activated	Concordant	Other		
+Ipo5	KO_vs_WT	-2.66	1.48e-22	255.9	Intergenic	-1.337	6.01e-71	92762.9	Repressed	Concordant	Other		
+Lama1	KO_vs_WT	-1.544	0.000465	55.9	Intergenic	-2.446	0.00113	10109	Repressed	Concordant	Other		
+Pga5	KO_vs_WT	-1.248	0.000301	91.5	exon (NM_021453, exon 2 of 9)	-2.713	1.4e-12	2584.9	Repressed	Concordant	Other		
+Cd44	KO_vs_WT	0.991	0.00944	98.3	5' UTR (NM_001177785, exon 1 of 16)	2.965	1.05e-24	130.9	Activated	Concordant	Other		
+Oxsm	KO_vs_WT	-2.668	1.35e-18	114.1	Intergenic	-1.286	1.35e-12	271	Repressed	Concordant	Other		
+Gpc6	KO_vs_WT	-3.145	1.04e-16	139.2	intron (NM_001079844, intron 1 of 9)	-0.803	2.79e-06	793.2	Repressed	Concordant	Other		
+Dzip1	KO_vs_WT	-2.078	1.12e-13	678.3	promoter-TSS (NM_001360411)	-1.861	1.47e-37	1149.8	Repressed	Concordant	Other		
+Fhit	KO_vs_WT	-1.401	0.000399	48	intron (NM_010210, intron 3 of 8)	-2.534	0.00511	13.6	Repressed	Concordant	Other		
+AU015836	KO_vs_WT	-1.001	0.0292	65.7	Intergenic	-2.927	1.05e-24	133.4	Repressed	Concordant	Other		
+Cdh2	KO_vs_WT	1.423	0.00107	31.3	intron (NM_007664, intron 14 of 15)	2.486	1.75e-110	2960.1	Activated	Concordant	Other		
+Slit2	KO_vs_WT	1.47	0.00685	18.5	Intergenic	2.412	1.06e-19	183.3	Activated	Concordant	Other	ECM	
+Raet1d	KO_vs_WT	1.41	0.0464	15.8	intron (NM_020030, intron 3 of 6)	2.462	1.1e-12	80.4	Activated	Concordant	Other		
+Adgrg6	KO_vs_WT	-2.656	1.76e-12	158.3	Intergenic	-1.199	0.017	25.3	Repressed	Concordant	Other		
+Prkd1	KO_vs_WT	2.141	0.00411	9.4	Intergenic	1.707	1.22e-20	328.1	Activated	Concordant	Other		
+Fezf1	KO_vs_WT	1.378	4.37e-05	89.7	Intergenic	2.429	0.000453	14.6	Activated	Concordant	Other		
+Gna14	KO_vs_WT	1.632	0.00323	21	intron (NM_008137, intron 1 of 6)	2.168	2.4e-09	80.2	Activated	Concordant	Other		
+Ccdc68	KO_vs_WT	-1.098	0.0042	138.3	intron (NM_001361128, intron 15 of 19)	-2.701	4.64e-08	35.6	Repressed	Concordant	Other		
+Mzt1	KO_vs_WT	-2.16	2.35e-12	338.7	intron (NM_175245, intron 2 of 2)	-1.627	2.73e-55	3765.4	Repressed	Concordant	Other		
+Uchl3	KO_vs_WT	-2.225	2.16e-07	44.2	intron (NM_016723, intron 2 of 8)	-1.549	2.73e-42	4305.5	Repressed	Concordant	Other		
+Clic5	KO_vs_WT	-1.607	1.44e-07	120.8	intron (NM_172621, intron 2 of 5)	-2.166	2.26e-15	179.6	Repressed	Concordant	Other		
+Hoxa11	KO_vs_WT	0.909	0.00842	143.8	promoter-TSS (NM_010450)	2.863	0.000313	13.8	Activated	Concordant	Other		
+Mcc	KO_vs_WT	2.175	0.000152	15	intron (NM_001085373, intron 2 of 18)	1.591	1.08e-20	314.7	Activated	Concordant	Other		
+Tox	KO_vs_WT	1.987	0.00234	14.2	intron (NM_001377079, intron 2 of 9)	1.761	0.000689	27.7	Activated	Concordant	Other		
+Cemip	KO_vs_WT	-1.544	0.000473	44	intron (NM_030728, intron 1 of 28)	-2.18	0.000221	288.8	Repressed	Concordant	Other		
+Tgds	KO_vs_WT	-2.282	9.55e-15	221.9	promoter-TSS (NM_029578)	-1.43	4.85e-15	547.2	Repressed	Concordant	Other		
+Zap70	KO_vs_WT	-1.747	1.79e-06	123.9	intron (NM_018872, intron 32 of 40)	-1.95	0.000258	35.7	Repressed	Concordant	Other		
+Igf1	KO_vs_WT	1.437	0.0475	11.7	intron (NM_001111274, intron 2 of 4)	2.247	0.00105	20.6	Activated	Concordant	Other		
+Tgm1	KO_vs_WT	-1.782	1.77e-05	141.7	intron (NM_019984, intron 6 of 14)	-1.894	1.47e-10	87.9	Repressed	Concordant	Other		
+Slitrk5	KO_vs_WT	-2.654	9.85e-15	139.4	Intergenic	-1.018	1.64e-08	735.7	Repressed	Concordant	Other		
+Rbm26	KO_vs_WT	-2.189	1.31e-12	184.2	Intergenic	-1.466	3e-29	5691.9	Repressed	Concordant	Other		
+Klf5	KO_vs_WT	-2.645	2.42e-19	541.6	Intergenic	-0.98	2.46e-11	993.9	Repressed	Concordant	Other	Stemness	
+Dis3	KO_vs_WT	-2.015	5.81e-11	749.3	promoter-TSS (NM_028315)	-1.607	3.87e-62	8791.9	Repressed	Concordant	Other		
+Gm13648	KO_vs_WT	-1.175	0.00675	45.9	Intergenic	-2.442	0.00148	15.2	Repressed	Concordant	Other		
+Nostrin	KO_vs_WT	-1.173	0.0052	125.4	intron (NM_001347161, intron 5 of 10)	-2.422	1.61e-15	99	Repressed	Concordant	Other		
+Adcyap1r1	KO_vs_WT	1.877	0.00379	14.8	Intergenic	1.697	2.5e-12	157.9	Activated	Concordant	Other		
+Epas1	KO_vs_WT	-1.105	0.00013	168.5	Intergenic	-2.459	2.8e-13	840.7	Repressed	Concordant	Other		
+Kctd12	KO_vs_WT	-1.52	0.00185	30.6	intron (NR_045657, intron 2 of 2)	-2.032	4.23e-15	135.1	Repressed	Concordant	Other		
+Tril	KO_vs_WT	2	0.0123	9.7	Intergenic	1.548	0.00017	63.9	Activated	Concordant	Other		
+Asb1	KO_vs_WT	-2.868	9.99e-16	108.8	Intergenic	-0.674	2.99e-05	444.9	Repressed	Concordant	Other		
+Nrg2	KO_vs_WT	-1.11	0.00242	108.3	intron (NM_001382420, intron 1 of 10)	-2.427	4.38e-13	148.8	Repressed	Concordant	Other		
+Spata31d1b	KO_vs_WT	-1.154	0.0203	32.9	promoter-TSS (NM_001167593)	-2.366	0.00204	14.3	Repressed	Concordant	Other		
+Pou4f1	KO_vs_WT	-1.341	0.00721	528.2	5' UTR (NM_011143, exon 1 of 3)	-2.159	8.62e-29	343.4	Repressed	Concordant	Other		
+Chst2	KO_vs_WT	1.593	0.000146	46.1	intron (NM_177909, intron 12 of 15)	1.897	4.8e-19	265.5	Activated	Concordant	Other		
+Col1a2	KO_vs_WT	1.194	0.000798	123.2	promoter-TSS (NM_007743)	2.294	8.39e-19	247.5	Activated	Concordant	Other	ECM	
+Foxc1	KO_vs_WT	1.84	0.000175	28.4	intron (NM_146041, intron 7 of 10)	1.638	0.00971	19.1	Activated	Concordant	Other		
+Sncg	KO_vs_WT	-0.939	0.0132	55	intron (NM_011430, intron 3 of 4)	-2.532	0.000209	28.2	Repressed	Concordant	Other		
+Gpat2	KO_vs_WT	-1.222	0.00462	42.2	Intergenic	-2.243	2.28e-09	152.7	Repressed	Concordant	Other		
+Plaur	KO_vs_WT	-1.017	0.00883	98.3	Intergenic	-2.414	7.07e-49	435.1	Repressed	Concordant	Other		
+Kat6b	KO_vs_WT	-2.225	3.72e-06	61.4	Intergenic	-1.2	1.29e-17	1667.1	Repressed	Concordant	Other		
+Arhgef3	KO_vs_WT	-1.513	0.00013	57.4	Intergenic	-1.907	1.36e-24	497.8	Repressed	Concordant	Other		
+Meis1	KO_vs_WT	1.63	0.00635	14.1	intron (NM_001193271, intron 7 of 12)	1.787	0.000277	47.3	Activated	Concordant	Other		
+Slc8a1	KO_vs_WT	1.673	0.000144	38.2	Intergenic	1.737	0.00038	35	Activated	Concordant	Other		
+Dscam	KO_vs_WT	1.749	4.97e-05	42.6	intron (NM_031174, intron 3 of 32)	1.654	0.000848	45.5	Activated	Concordant	Other		
+Edil3	KO_vs_WT	1.01	0.012	61.2	intron (NM_010103, intron 1 of 9)	2.374	8.87e-05	20.1	Activated	Concordant	Other		
+Cln5	KO_vs_WT	-1.53	3.94e-07	597.8	promoter-TSS (NM_001033242)	-1.853	1.02e-76	2812.8	Repressed	Concordant	Other		
+Cbln2	KO_vs_WT	1.968	0.000169	28.5	Intergenic	1.4	0.00743	26.8	Activated	Concordant	Other		
+Sdk2	KO_vs_WT	1.809	1.09e-05	35.7	intron (NM_172800, intron 1 of 44)	1.559	0.00107	27.7	Activated	Concordant	Other		
+Ercc6	KO_vs_WT	-1.86	0.000416	21.8	exon (NM_001081221, exon 7 of 21)	-1.507	2.09e-24	1237.1	Repressed	Concordant	Other		
+Ankrd28	KO_vs_WT	-2.394	1.51e-09	120.2	Intergenic	-0.97	3.66e-15	3614.5	Repressed	Concordant	Other		
+Tshr	KO_vs_WT	-1.341	0.00996	23.9	intron (NM_001113404, intron 1 of 8)	-2.011	0.0378	6.5	Repressed	Concordant	Other		
+Mmrn2	KO_vs_WT	-1.666	6.1e-10	306.2	intron (NM_153127, intron 1 of 6)	-1.685	1.22e-05	110	Repressed	Concordant	Other		
+Ccnd2	KO_vs_WT	1.029	0.0108	42.9	intron (NR_040275, intron 1 of 1)	2.314	4.54e-62	3334.8	Activated	Concordant	Other		
+Frmd4b	KO_vs_WT	1.692	6.33e-05	44.6	intron (NM_145148, intron 1 of 23)	1.648	9.19e-29	1488.2	Activated	Concordant	Other		
+Lsamp	KO_vs_WT	1.658	6.24e-08	94.6	5' UTR (NM_001347236, exon 1 of 7)	1.682	0.00321	19.5	Activated	Concordant	Other		
+F2	KO_vs_WT	-1.575	0.000122	51.5	promoter-TSS (NM_010168)	-1.762	0.00978	15	Repressed	Concordant	Other		
+Tfpi	KO_vs_WT	-1.18	0.00693	65.8	intron (NM_001355271, intron 2 of 8)	-2.151	2.73e-36	1144.8	Repressed	Concordant	Other		
+Cdhr1	KO_vs_WT	-0.794	0.0135	147.4	promoter-TSS (NM_130878)	-2.53	7.23e-30	270.9	Repressed	Concordant	Other		
+Col4a2	KO_vs_WT	-1.312	0.00314	44.7	intron (NR_133670, intron 1 of 52)	-2.005	0.00346	11734.6	Repressed	Concordant	Other		
+Sh2d4b	KO_vs_WT	-1.937	1.07e-09	90.2	Intergenic	-1.377	0.0219	12.4	Repressed	Concordant	Other		
+Cyp26b1	KO_vs_WT	1.836	0.00236	16.1	intron (NM_177077, intron 19 of 21)	1.47	0.00639	18.4	Activated	Concordant	Other		
+Mical2	KO_vs_WT	-1.4	0.000525	51.4	Intergenic	-1.903	2.99e-06	105.6	Repressed	Concordant	Other		
+Rbfox1	KO_vs_WT	2.138	4.92e-05	21	promoter-TSS (NM_001359726)	1.163	0.0322	13.2	Activated	Concordant	Other		
+Msc	KO_vs_WT	-2.02	2.54e-06	104	Intergenic	-1.277	0.0112	46.3	Repressed	Concordant	Other		
+Thsd7a	KO_vs_WT	1.906	1.32e-05	34.6	Intergenic	1.385	7.07e-16	294.5	Activated	Concordant	Other		
+Col26a1	KO_vs_WT	1.056	0.0387	23.7	intron (NM_024474, intron 3 of 12)	2.231	7.42e-08	51	Activated	Concordant	Other		
+Mmp16	KO_vs_WT	1.08	0.0229	35.2	Intergenic	2.198	2.92e-07	53.4	Activated	Concordant	Other		
+Pak6	KO_vs_WT	-1.968	2.48e-06	77.9	exon (NM_009773, exon 23 of 23)	-1.307	0.00779	29.3	Repressed	Concordant	Other		
+Col4a1	KO_vs_WT	-1.307	0.00314	64.6	intron (NM_009932, intron 4 of 47)	-1.961	0.00348	22276.4	Repressed	Concordant	Other		
+Dlx5	KO_vs_WT	0.847	0.0104	244.7	intron (NM_198854, intron 2 of 2)	2.417	0.0015	24.5	Activated	Concordant	Other		
+Tenm4	KO_vs_WT	2.393	4.61e-09	56.8	Intergenic	0.871	1.22e-11	1143.7	Activated	Concordant	Other		
+Lefty1	KO_vs_WT	-1.404	1.82e-06	267	promoter-TSS (NM_010094)	-1.857	1.12e-43	8439	Repressed	Concordant	Other		
+Pax6	KO_vs_WT	1.445	0.0289	14	intron (NM_023876, intron 9 of 9)	1.815	1.02e-05	74.1	Activated	Concordant	Other	Lineage	
+Gap43	KO_vs_WT	1.642	0.00169	23.9	Intergenic	1.61	1.26e-19	316.5	Activated	Concordant	Other		
+4933413J09Rik	KO_vs_WT	-1.054	0.0376	23.9	Intergenic	-2.194	0.00412	11.6	Repressed	Concordant	Other		
+Uggt2	KO_vs_WT	-1.66	5.55e-07	454.9	exon (NM_001081252, exon 1 of 39)	-1.582	1.61e-28	818.6	Repressed	Concordant	Other		
+Ccno	KO_vs_WT	1.541	0.0044	17.9	Intergenic	1.695	6.37e-17	268.7	Activated	Concordant	Other		
+Rps24	KO_vs_WT	-2.456	5.29e-10	71.3	Intergenic	-0.773	1.08e-07	41726.2	Repressed	Concordant	Other		
+Kcna1	KO_vs_WT	0.688	0.021	374.8	5' UTR (NM_010595, exon 1 of 2)	2.54	0.00126	11.2	Activated	Concordant	Other		
+Ndfip2	KO_vs_WT	-1.501	2.74e-07	592.8	exon (NM_029561, exon 1 of 8)	-1.726	5.21e-59	2798.4	Repressed	Concordant	Other		
+Nrcam	KO_vs_WT	1.729	3.5e-05	42.7	intron (NM_176930, intron 1 of 30)	1.497	7.24e-20	574.1	Activated	Concordant	Other		
+Syndig1	KO_vs_WT	1.245	0.0111	28.7	intron (NM_001363095, intron 2 of 4)	1.977	2e-15	149.8	Activated	Concordant	Other		
+Ccdc80	KO_vs_WT	2.18	0.0018	14.3	intron (NM_026439, intron 3 of 7)	1.039	0.0481	15.9	Activated	Concordant	Other		
+Sfmbt2	KO_vs_WT	1.39	0.00165	35.5	Intergenic	1.826	6.39e-18	174.4	Activated	Concordant	Other		
+Frem2	KO_vs_WT	2.127	0.000119	18.7	intron (NM_172862, intron 2 of 23)	1.078	2.11e-14	2030.7	Activated	Concordant	Other		
+Pcdh18	KO_vs_WT	1.08	0.00918	45.9	Intergenic	2.125	9.48e-45	464.9	Activated	Concordant	Other		
+Nefm	KO_vs_WT	-1.053	0.00431	153.8	exon (NM_008691, exon 1 of 3)	-2.149	1.35e-18	326.2	Repressed	Concordant	Other		
+Qpct	KO_vs_WT	-1.545	0.000213	46.6	Intergenic	-1.651	0.00604	19.8	Repressed	Concordant	Other		
+Fst	KO_vs_WT	1.109	0.0454	16.8	Intergenic	2.077	2.22e-12	3384.2	Activated	Concordant	Other		
+Glud1	KO_vs_WT	-1.748	5.14e-05	53.2	intron (NM_008133, intron 1 of 12)	-1.438	6.8e-41	17229.2	Repressed	Concordant	Other		
+Kitl	KO_vs_WT	1.627	8.65e-05	35.3	Intergenic	1.559	2.24e-06	119.4	Activated	Concordant	Other		
+Itgb8	KO_vs_WT	1.982	0.00274	12.7	Intergenic	1.201	5.83e-05	127.4	Activated	Concordant	Other		
+Mycbp2	KO_vs_WT	-1.397	2.72e-05	617.8	promoter-TSS (NR_166861)	-1.776	5.03e-94	5926.6	Repressed	Concordant	Other		
+Hmga2	KO_vs_WT	1.197	0.00515	36.6	Intergenic	1.971	2.73e-55	2870.2	Activated	Concordant	Other		
+Dram1	KO_vs_WT	-1.073	0.0246	70	intron (NM_027878, intron 1 of 6)	-2.089	1.61e-15	182.8	Repressed	Concordant	Other		
+Hecw2	KO_vs_WT	-2.042	0.000126	41.5	intron (NM_001001883, intron 1 of 28)	-1.12	4.38e-07	216.1	Repressed	Concordant	Other		
+Il3ra	KO_vs_WT	-2.24	0.000441	20.4	Intergenic	-0.918	7.71e-10	492.1	Repressed	Concordant	Other		
+Pappa	KO_vs_WT	1.617	0.00199	19.1	intron (NM_021362, intron 9 of 21)	1.536	0.0041	27.1	Activated	Concordant	Other		
+Kdelr3	KO_vs_WT	-1.061	0.00418	93.5	intron (NM_134090, intron 1 of 4)	-2.087	0.000165	373.7	Repressed	Concordant	Other		
+Plxnd1	KO_vs_WT	1.547	0.000254	45.3	Intergenic	1.601	5.05e-24	480.5	Activated	Concordant	Other		
+Maml3	KO_vs_WT	2.239	0.000774	12.8	intron (NM_001004176, intron 1 of 4)	0.899	2.95e-05	431.8	Activated	Concordant	Other		
+Pibf1	KO_vs_WT	-1.989	4.99e-05	29.3	intron (NR_153390, intron 5 of 19)	-1.148	7.44e-19	703.8	Repressed	Concordant	Other		
+Ldb3	KO_vs_WT	-0.844	0.0372	62.2	TTS (NM_001039076)	-2.291	2.73e-10	74.4	Repressed	Concordant	Other		
+Frk	KO_vs_WT	-1.605	1.56e-05	111.3	Intergenic	-1.519	0.00418	20.4	Repressed	Concordant	Other		
+Slain1	KO_vs_WT	-1.115	0.00214	727.3	exon (NM_198014, exon 1 of 7)	-2.007	1.4e-93	1945.7	Repressed	Concordant	Other		
+Plcl2	KO_vs_WT	2.129	0.0152	7.5	Intergenic	0.99	1.37e-07	458.7	Activated	Concordant	Other		
+Commd6	KO_vs_WT	-1.704	2.04e-11	314	promoter-TSS (NM_001168592)	-1.408	1.39e-18	1326.7	Repressed	Concordant	Other		
+1700030C10Rik	KO_vs_WT	-1.851	8.82e-08	91	Intergenic	-1.258	0.00331	59.1	Repressed	Concordant	Other		
+Sned1	KO_vs_WT	-1.468	1.55e-05	72.5	intron (NM_001310428, intron 24 of 31)	-1.638	9.18e-06	489.2	Repressed	Concordant	Other		
+Arhgef28	KO_vs_WT	-2.041	9.25e-08	47.7	intron (NM_012026, intron 2 of 35)	-1.058	3.5e-09	435.9	Repressed	Concordant	Other		
+Twist1	KO_vs_WT	1.146	0.00615	53.8	Intergenic	1.948	2.37e-28	366.7	Activated	Concordant	Other		
+Kcnk5	KO_vs_WT	-1.778	1.7e-05	36.1	intron (NM_021542, intron 1 of 4)	-1.302	2.56e-20	1562.3	Repressed	Concordant	Other		
+Bmper	KO_vs_WT	1.036	0.00573	76	Intergenic	2.042	0.000163	269.5	Activated	Concordant	Other		
+Lancl3	KO_vs_WT	1.581	0.0174	11.7	Intergenic	1.49	0.0044	23.8	Activated	Concordant	Other		
+Fbln2	KO_vs_WT	1.023	0.0321	29.1	Intergenic	2.044	3.62e-23	173.6	Activated	Concordant	Other		
+Greb1l	KO_vs_WT	1.975	0.0117	9	intron (NM_001083628, intron 1 of 32)	1.09	1.74e-11	711.5	Activated	Concordant	Other		
+Irx3	KO_vs_WT	1.223	0.000187	95.4	Intergenic	1.833	4.67e-16	276.2	Activated	Concordant	Other		
+Arhgef18	KO_vs_WT	-2.001	2.59e-05	30.6	Intergenic	-1.054	8.07e-13	2695.7	Repressed	Concordant	Other		
+Prickle1	KO_vs_WT	2.181	0.00105	13.3	Intergenic	0.873	0.00895	2502.9	Activated	Concordant	Other		
+Crb2	KO_vs_WT	1.549	0.0164	17.8	Intergenic	1.5	3.62e-16	370.3	Activated	Concordant	Other		
+Vgll4	KO_vs_WT	1.725	0.00859	12.1	intron (NR_166516, intron 18 of 18)	1.312	1.47e-11	295.5	Activated	Concordant	Other		
+Fabp7	KO_vs_WT	1.255	0.024	23.9	Intergenic	1.78	5.22e-08	86.7	Activated	Concordant	Other		
+Creb3l3	KO_vs_WT	-0.877	0.0143	114.8	TTS (NM_022653)	-2.156	0.000106	35.6	Repressed	Concordant	Other		
+Dact1	KO_vs_WT	1.425	0.0219	13	Intergenic	1.604	4.68e-11	292	Activated	Concordant	Other		
+Dock8	KO_vs_WT	1.481	0.0269	15.1	intron (NM_028785, intron 1 of 47)	1.531	0.00343	43.3	Activated	Concordant	Other		
+Grb14	KO_vs_WT	1.852	1.2e-08	80	Intergenic	1.151	2.33e-06	132.3	Activated	Concordant	Other		
+Grip1	KO_vs_WT	2.089	4.57e-06	29.3	intron (NM_133442, intron 1 of 21)	0.909	2.26e-07	565.3	Activated	Concordant	Other		
+Axin2	KO_vs_WT	1.409	0.0265	27.8	intron (NM_015732, intron 2 of 10)	1.585	1.14e-06	1232.8	Activated	Concordant	Other		
+Plxnb3	KO_vs_WT	-1.125	0.0153	80	Intergenic	-1.862	0.026	6.8	Repressed	Concordant	Other		
+Elfn1	KO_vs_WT	-1.789	5.52e-06	45.7	intron (NR_152617, intron 16 of 16)	-1.186	0.000681	63.2	Repressed	Concordant	Other		
+Nmnat2	KO_vs_WT	-1.695	6.72e-07	77.9	intron (NM_175460, intron 1 of 10)	-1.279	1.32e-09	243	Repressed	Concordant	Other		
+Sox7	KO_vs_WT	-1.825	1.29e-07	74.6	Intergenic	-1.132	2.8e-05	214.2	Repressed	Concordant	Other		
+Sh3tc1	KO_vs_WT	-1.655	2.25e-06	105.5	intron (NM_194344, intron 5 of 17)	-1.301	1.64e-09	251.1	Repressed	Concordant	Other		
+Dennd6a	KO_vs_WT	-2.31	2.21e-08	47.7	Intergenic	-0.645	2.5e-08	2562.2	Repressed	Concordant	Other		
+A430057M04Rik	KO_vs_WT	-0.991	0.000799	519.7	5' UTR (NM_176925, exon 1 of 3)	-1.963	4.15e-05	43.2	Repressed	Concordant	Other		
+Psmb8	KO_vs_WT	1.159	0.0202	25.4	intron (NM_013683, intron 6 of 10)	1.793	3.13e-18	193.8	Activated	Concordant	Other		
+Pxk	KO_vs_WT	-1.695	0.000774	27.5	intron (NM_001360313, intron 1 of 17)	-1.255	1.42e-16	709.3	Repressed	Concordant	Other		
+Tspan12	KO_vs_WT	1.427	0.00464	23.2	Intergenic	1.515	5.07e-16	292.9	Activated	Concordant	Other		
+Atxn7	KO_vs_WT	-1.887	3.24e-05	29.9	intron (NM_139227, intron 4 of 11)	-1.054	6.96e-10	348.6	Repressed	Concordant	Other		
+Mafb	KO_vs_WT	1.841	1.86e-05	36.6	Intergenic	1.085	0.00408	64.5	Activated	Concordant	Other		
+Slitrk2	KO_vs_WT	1.084	0.0206	32.6	5' UTR (NM_001161431, exon 1 of 3)	1.839	7.35e-07	70	Activated	Concordant	Other		
+Tbc1d8	KO_vs_WT	-1.862	3.24e-08	78.3	intron (NM_001357521, intron 1 of 19)	-1.058	1.27e-07	257.9	Repressed	Concordant	Other		
+Lamc1	KO_vs_WT	-1.373	0.000279	643.3	promoter-TSS (NM_010683)	-1.535	7.74e-06	13512.1	Repressed	Concordant	Other		
+Rarb	KO_vs_WT	-1.25	0.000844	68.2	intron (NM_001289760, intron 1 of 9)	-1.652	0.00073	29.7	Repressed	Concordant	Other		
+Eaf1	KO_vs_WT	-1.682	0.000125	57.7	intron (NM_028932, intron 2 of 5)	-1.205	1.13e-28	3536.5	Repressed	Concordant	Other		
+Eomes	KO_vs_WT	0.915	0.0154	55.7	TTS (NM_001164789)	1.959	3.02e-08	6158.7	Activated	Concordant	Other		
+Dusp4	KO_vs_WT	1.642	0.00747	14.6	Intergenic	1.232	2.03e-15	2994	Activated	Concordant	Other		
+B4galnt1	KO_vs_WT	-1.921	1.88e-06	45.7	Intergenic	-0.951	2.23e-08	371.4	Repressed	Concordant	Other		
+Tes	KO_vs_WT	1.934	9.93e-09	67	Intergenic	0.934	3.98e-11	2515	Activated	Concordant	Other		
+Mageb16	KO_vs_WT	-2.032	0.00869	10.4	Intergenic	-0.831	0.0054	73.4	Repressed	Concordant	Other		
+Fgf10	KO_vs_WT	1.706	0.00338	18	Intergenic	1.155	2.57e-06	297.9	Activated	Concordant	Other		
+Ptpn3	KO_vs_WT	-2.22	1.23e-06	48.4	Intergenic	-0.632	1.55e-05	1645.7	Repressed	Concordant	Other		
+Il33	KO_vs_WT	-1.14	0.0452	29.7	promoter-TSS (NM_001164724)	-1.711	3.56e-07	69.2	Repressed	Concordant	Other		
+Htra1	KO_vs_WT	-1.051	0.0149	69.5	intron (NM_019564, intron 1 of 8)	-1.794	1.81e-15	332.3	Repressed	Concordant	Other		
+Erc2	KO_vs_WT	-2.248	1.69e-08	97.8	intron (NM_001347497, intron 1 of 19)	-0.594	0.000881	323.7	Repressed	Concordant	Other		
+Gad1	KO_vs_WT	1.697	0.00133	19.2	intron (NR_040496, intron 1 of 2)	1.139	0.00762	66.7	Activated	Concordant	Other		
+Dmd	KO_vs_WT	-1.845	0.000515	30.4	Intergenic	-0.988	4e-11	891.8	Repressed	Concordant	Other		
+Itga1	KO_vs_WT	1.567	0.00271	21.1	Intergenic	1.266	7.72e-06	103.4	Activated	Concordant	Mechanosensitive	Mechano	
+Dnah11	KO_vs_WT	1.456	0.0286	15.3	intron (NM_010060, intron 8 of 81)	1.37	5.36e-05	78	Activated	Concordant	Other		
+Ghitm	KO_vs_WT	-1.746	2.01e-07	88.7	Intergenic	-1.08	6.65e-26	9891.8	Repressed	Concordant	Other		
+Ednra	KO_vs_WT	1.039	0.0267	32.9	Intergenic	1.787	3e-05	49.3	Activated	Concordant	Other		
+Negr1	KO_vs_WT	1.008	0.0368	36	intron (NM_177274, intron 2 of 6)	1.817	0.0204	8.2	Activated	Concordant	Other		
+Ihh	KO_vs_WT	-1.271	0.00303	36.9	intron (NM_029342, intron 2 of 4)	-1.542	4.55e-08	122.6	Repressed	Concordant	Other		
+1700019D03Rik	KO_vs_WT	-1.931	1.64e-05	45.1	intron (NM_146108, intron 13 of 13)	-0.864	2.76e-12	1893.9	Repressed	Concordant	Other		
+Dok2	KO_vs_WT	-1.195	0.000151	132.1	Intergenic	-1.596	3.46e-11	175.2	Repressed	Concordant	Other		
+Lama3	KO_vs_WT	-1.634	0.000126	41.8	intron (NM_010680, intron 2 of 74)	-1.155	0.00849	31.2	Repressed	Concordant	Other		
+Tnfrsf10b	KO_vs_WT	-1.851	1.97e-07	95.8	intron (NM_020275, intron 7 of 7)	-0.938	2.12e-15	1140.7	Repressed	Concordant	Other		
+Ephx1	KO_vs_WT	-1.628	7.2e-08	137.5	Intergenic	-1.159	0.00029	74.1	Repressed	Concordant	Other		
+Zfp950	KO_vs_WT	-2.211	0.000559	18.7	Intergenic	-0.575	0.0462	75	Repressed	Concordant	Other		
+Antxr2	KO_vs_WT	0.888	0.0228	61.9	Intergenic	1.894	8.2e-19	159.6	Activated	Concordant	Other		
+Rbpj	KO_vs_WT	-2.048	5.48e-07	115.2	Intergenic	-0.733	9.77e-12	3943.9	Repressed	Concordant	Other		
+Abca4	KO_vs_WT	-1.36	0.00154	44.6	Intergenic	-1.417	0.000858	54.2	Repressed	Concordant	Other		
+Ltb4r2	KO_vs_WT	-0.947	0.0107	246	exon (NM_020490, exon 2 of 2)	-1.826	0.000463	28.3	Repressed	Concordant	Other		
+Lefty2	KO_vs_WT	-1.734	4.61e-08	475.3	Intergenic	-1.037	3.02e-09	3477.6	Repressed	Concordant	Other		
+Duox1	KO_vs_WT	-1.289	0.000188	86.7	intron (NM_001099297, intron 20 of 32)	-1.47	0.00575	20.9	Repressed	Concordant	Other		
+Cdh13	KO_vs_WT	1.616	0.000199	29.4	Intergenic	1.129	7.77e-05	108.1	Activated	Concordant	Other		
+Samd14	KO_vs_WT	1.348	0.0109	22.8	intron (NM_172261, intron 7 of 9)	1.394	1.2e-10	198.4	Activated	Concordant	Other		
+Mdm4	KO_vs_WT	-2.218	1.31e-07	52	Intergenic	-0.523	0.000238	2922.3	Repressed	Concordant	Other		
+Tshz1	KO_vs_WT	1.583	0.0107	18.3	Intergenic	1.158	2.38e-05	101.7	Activated	Concordant	Other		
+Spry2	KO_vs_WT	-1.921	1.18e-12	320.9	Intergenic	-0.81	7.09e-09	4838.9	Repressed	Concordant	Other		
+Tmem154	KO_vs_WT	-1.441	0.000554	44.2	Intergenic	-1.288	7.3e-12	312.1	Repressed	Concordant	Other		
+Amt	KO_vs_WT	-1.747	6.86e-07	104.2	promoter-TSS (NM_001013814)	-0.98	3.53e-20	1167.7	Repressed	Concordant	Other		
+Tenm3	KO_vs_WT	1.71	2.13e-05	36.8	Intergenic	1.017	3.35e-16	4392	Activated	Concordant	Other		
+Gpr68	KO_vs_WT	1.145	0.00368	47.3	intron (NM_175493, intron 1 of 2)	1.581	0.0123	17.5	Activated	Concordant	Other		
+Nkd1	KO_vs_WT	1.032	0.0438	31.1	intron (NM_001163660, intron 1 of 7)	1.694	1.07e-19	711.2	Activated	Concordant	Other		
+Ctsl	KO_vs_WT	-1.47	0.0369	21.7	Intergenic	-1.255	3.51e-23	16388.9	Repressed	Concordant	Other		
+Tex15	KO_vs_WT	1.504	0.0229	12.5	Intergenic	1.219	1.08e-07	348.7	Activated	Concordant	Other		
+Sfmbt1	KO_vs_WT	-1.414	0.00933	25.6	intron (NM_001166531, intron 2 of 21)	-1.307	1.41e-21	1228	Repressed	Concordant	Other		
+Tiam2	KO_vs_WT	1.125	0.00299	64	exon (NM_011878, exon 3 of 27)	1.594	5.62e-11	185	Activated	Concordant	Other		
+Ptn	KO_vs_WT	0.951	0.00279	153.2	promoter-TSS (NM_008973)	1.767	1.21e-19	263.8	Activated	Concordant	Other		
+Arhgap18	KO_vs_WT	-2.14	6.77e-06	40.3	Intergenic	-0.568	0.00159	403	Repressed	Concordant	Other		
+Lmo7	KO_vs_WT	-1.318	4.16e-05	126.6	intron (NM_201529, intron 1 of 30)	-1.385	2.9e-26	898.2	Repressed	Concordant	Other		
+Alcam	KO_vs_WT	0.761	0.0455	74.2	intron (NM_009655, intron 1 of 15)	1.94	2.6e-07	63.5	Activated	Concordant	Other		
+Atoh8	KO_vs_WT	1.005	0.0247	39.7	intron (NM_153778, intron 2 of 2)	1.696	0.0117	11.9	Activated	Concordant	Other		
+Myo5b	KO_vs_WT	-1.252	0.00263	41.1	Intergenic	-1.448	4.24e-15	280	Repressed	Concordant	Other		
+Scube1	KO_vs_WT	1.143	0.0224	21.8	intron (NM_022723, intron 4 of 21)	1.556	0.00188	30.6	Activated	Concordant	Other		
+Inpp5d	KO_vs_WT	-1.558	1.29e-06	88	intron (NR_122078, intron 5 of 27)	-1.131	5.65e-08	252.2	Repressed	Concordant	Other		
+Ppp1r3g	KO_vs_WT	1.198	0.0431	17.7	Intergenic	1.487	0.000471	44.3	Activated	Concordant	Other		
+Ptprz1	KO_vs_WT	1.776	0.00182	16.4	intron (NM_001361349, intron 8 of 28)	0.909	0.00156	102.3	Activated	Concordant	Other		
+Gucy1a2	KO_vs_WT	1.912	4.4e-07	94.7	intron (NM_001033322, intron 7 of 7)	0.769	0.00251	108.8	Activated	Concordant	Other		
+Ntrk3	KO_vs_WT	1.586	0.0096	15.3	TTS (NM_008746)	1.082	0.0128	35.3	Activated	Concordant	Other		
+Pgr	KO_vs_WT	1.256	0.0212	19.7	intron (NM_001372563, intron 8 of 23)	1.412	5.21e-09	218.4	Activated	Concordant	Other		
+Ppif	KO_vs_WT	-1.654	2.49e-07	238.7	intron (NM_183208, intron 22 of 23)	-1.012	7.39e-26	2708.5	Repressed	Concordant	Other		
+Prtg	KO_vs_WT	1.35	0.0191	17.5	intron (NM_175485, intron 2 of 19)	1.311	2.62e-24	5000.9	Activated	Concordant	Other		
+Tox3	KO_vs_WT	2.113	0.000121	23.2	Intergenic	0.548	0.000635	392.6	Activated	Concordant	Other		
+Rgs22	KO_vs_WT	-1.341	9.6e-05	127	intron (NM_001195748, intron 2 of 27)	-1.319	0.0137	19	Repressed	Concordant	Other		
+Ogdhl	KO_vs_WT	-1.548	0.00358	34.1	intron (NM_001374221, intron 13 of 17)	-1.111	1.69e-26	4989	Repressed	Concordant	Other		
+Kif13b	KO_vs_WT	-2.037	2.15e-07	82.7	Intergenic	-0.619	0.000104	748.7	Repressed	Concordant	Other		
+Wls	KO_vs_WT	1.379	0.013	21.8	intron (NM_001356349, intron 3 of 12)	1.274	1.8e-20	1711.1	Activated	Concordant	Other		
+Apcdd1	KO_vs_WT	1.211	0.0346	19.1	Intergenic	1.441	2.58e-14	339.2	Activated	Concordant	Other		
+Tlr2	KO_vs_WT	-1.683	0.00162	25.5	Intergenic	-0.964	9.54e-06	167.1	Repressed	Concordant	Other		
+Lef1	KO_vs_WT	1.863	0.000203	26.7	Intergenic	0.782	1.18e-10	1074.4	Activated	Concordant	Other		
+Cdh9	KO_vs_WT	-1.406	0.000882	112.2	Intergenic	-1.235	9.14e-08	190.3	Repressed	Concordant	Other		
+Auts2	KO_vs_WT	2.069	0.000554	14	Intergenic	0.563	6.59e-06	1400.4	Activated	Concordant	Other		
+Cachd1	KO_vs_WT	1.462	0.00412	22.3	intron (NM_198037, intron 1 of 26)	1.161	1.93e-21	3025.5	Activated	Concordant	Other		
+Gm2381	KO_vs_WT	-1.452	0.00494	26.6	intron (NR_046214, intron 1 of 3)	-1.157	0.00914	69.6	Repressed	Concordant	Other		
+Robo2	KO_vs_WT	1.511	0.00316	25.2	intron (NM_001358492, intron 1 of 26)	1.098	0.0118	34.7	Activated	Concordant	Other		
+Mmd	KO_vs_WT	1.523	0.0359	13.1	Intergenic	1.071	1.47e-10	617.4	Activated	Concordant	Other		
+Smad1	KO_vs_WT	1.436	7e-04	41.1	Intergenic	1.152	5.71e-15	1461.5	Activated	Concordant	Other		
+Ptprg	KO_vs_WT	-1.736	1.93e-05	53	intron (NM_008981, intron 2 of 29)	-0.848	3.12e-16	2499.4	Repressed	Concordant	Other		
+Nabp1	KO_vs_WT	-1.988	0.000495	23.7	Intergenic	-0.595	4.32e-05	784.2	Repressed	Concordant	Other		
+Ap1m2	KO_vs_WT	-1.848	4.07e-08	85.2	Intergenic	-0.723	1.16e-06	1315.3	Repressed	Concordant	Other		
+Mogat2	KO_vs_WT	1.154	0.0465	23.7	promoter-TSS (NM_177448)	1.415	3.41e-05	644.7	Activated	Concordant	Other		
+Slmap	KO_vs_WT	-1.397	0.000104	84.4	intron (NM_001310445, intron 1 of 22)	-1.164	1.01e-32	3548.4	Repressed	Concordant	Other		
+Dlc1	KO_vs_WT	1.588	0.00346	19.6	intron (NM_001194940, intron 5 of 17)	0.964	4.41e-13	1694.9	Activated	Concordant	Other		
+Fgd5	KO_vs_WT	1.321	0.0031	34.5	exon (NM_198668, exon 15 of 20)	1.228	1.05e-12	499.9	Activated	Concordant	Other		
+Exoc6b	KO_vs_WT	1.617	0.0186	11.8	intron (NM_177077, intron 6 of 21)	0.92	5.25e-21	1703.4	Activated	Concordant	Other		
+Gsta3	KO_vs_WT	-1.394	2.03e-06	283.3	intron (NM_001288617, intron 3 of 7)	-1.127	0.0321	17.3	Repressed	Concordant	Other		
+Mme	KO_vs_WT	-1.454	0.000358	78.7	Intergenic	-1.066	8.92e-09	479.9	Repressed	Concordant	Other		
+Smim14	KO_vs_WT	-1.942	2.69e-07	60.9	intron (NM_001376972, intron 1 of 5)	-0.574	0.000712	615.9	Repressed	Concordant	Other		
+Ypel2	KO_vs_WT	-1.074	0.009	44.9	intron (NM_001005341, intron 2 of 4)	-1.44	9.44e-05	121.2	Repressed	Concordant	Other		
+Camk2g	KO_vs_WT	-1.146	0.0017	336.4	promoter-TSS (NR_153779)	-1.361	1.8e-38	2138.5	Repressed	Concordant	Other		
+Hacl1	KO_vs_WT	-1.195	0.000654	213.7	promoter-TSS (NM_019975)	-1.311	3.88e-19	527.1	Repressed	Concordant	Other		
+Zcchc24	KO_vs_WT	-1.335	0.000177	361.2	exon (NM_001101433, exon 1 of 4)	-1.169	5.36e-10	611.1	Repressed	Concordant	Other		
+Slc38a4	KO_vs_WT	1.529	0.0196	11.9	Intergenic	0.972	2.83e-28	6826.3	Activated	Concordant	Other		
+Esyt3	KO_vs_WT	-1.837	7.21e-06	51.3	intron (NM_008624, intron 5 of 5)	-0.655	0.00616	150.2	Repressed	Concordant	Other		
+Gcnt2	KO_vs_WT	-1.345	2.48e-05	178.3	intron (NM_023887, intron 1 of 2)	-1.144	1.32e-13	625.1	Repressed	Concordant	Other		
+Fmn2	KO_vs_WT	-1.687	0.000363	46.5	intron (NM_019445, intron 2 of 17)	-0.8	0.000454	187.4	Repressed	Concordant	Other		
+Wnt8a	KO_vs_WT	1.088	0.0138	37.9	exon (NM_009290, exon 6 of 6)	1.399	0.000476	668.5	Activated	Concordant	Other		
+Mpp7	KO_vs_WT	-1.873	1.07e-05	54.4	Intergenic	-0.606	8.12e-06	848.2	Repressed	Concordant	Other		
+Mmp9	KO_vs_WT	0.96	0.046	39.9	Intergenic	1.51	3.59e-07	122.3	Activated	Concordant	Other		
+Antxr1	KO_vs_WT	1.407	0.000752	43	intron (NM_054041, intron 10 of 17)	1.062	8.03e-15	643.5	Activated	Concordant	Other		
+Col22a1	KO_vs_WT	1.518	0.0413	9.7	Intergenic	0.95	0.000815	93.2	Activated	Concordant	Other		
+Lypla1	KO_vs_WT	-1.761	1.49e-07	205.9	Intergenic	-0.706	1.47e-11	2482.1	Repressed	Concordant	Other		
+Irf2bp2	KO_vs_WT	-1.811	7.83e-08	68.9	Intergenic	-0.65	2.21e-05	1413.8	Repressed	Concordant	Other		
+Abcb1b	KO_vs_WT	-1.209	0.0118	49.5	intron (NM_011076, intron 24 of 29)	-1.247	1.27e-15	393.6	Repressed	Concordant	Other		
+Calca	KO_vs_WT	-1.065	0.027	33.8	intron (NM_001305616, intron 3 of 3)	-1.391	1.45e-15	501.2	Repressed	Concordant	Other		
+Slc44a4	KO_vs_WT	-0.771	0.0368	95.4	intron (NM_145830, intron 24 of 26)	-1.685	2.47e-07	86	Repressed	Concordant	Other		
+Gbp3	KO_vs_WT	1.012	0.0427	29.3	Intergenic	1.438	1.92e-07	91.9	Activated	Concordant	Other		
+Tmem37	KO_vs_WT	-1.185	2.45e-05	142.5	Intergenic	-1.265	5.38e-08	199.3	Repressed	Concordant	Other		
+Lpar5	KO_vs_WT	-1.053	0.0339	39.3	TTS (NM_016845)	-1.391	0.00701	28.8	Repressed	Concordant	Other		
+Slc7a8	KO_vs_WT	-1.235	0.0108	28.3	Intergenic	-1.208	2.26e-05	166	Repressed	Concordant	Other		
+Anxa7	KO_vs_WT	-1.168	0.0338	30.2	intron (NM_001110794, intron 1 of 12)	-1.272	6.68e-36	3056.7	Repressed	Concordant	Other		
+Stk39	KO_vs_WT	1.308	0.00928	24.9	intron (NM_016866, intron 10 of 17)	1.132	1.61e-20	1350.7	Activated	Concordant	Other		
+Mbnl1	KO_vs_WT	-1.797	2.48e-05	45.1	intron (NM_001253709, intron 1 of 8)	-0.642	0.000223	360.8	Repressed	Concordant	Other		
+Nr1d2	KO_vs_WT	-1.251	0.0248	44.2	Intergenic	-1.188	3.91e-16	1291.7	Repressed	Concordant	Other		
+Ankrd33b	KO_vs_WT	-1.417	0.00685	25	Intergenic	-1.021	0.00211	165.2	Repressed	Concordant	Other		
+Rasl11b	KO_vs_WT	1.185	0.0186	23	intron (NM_001114660, intron 7 of 8)	1.249	1.34e-09	236.7	Activated	Concordant	Other		
+Vstm5	KO_vs_WT	-0.753	0.00887	205.6	promoter-TSS (NM_026955)	-1.679	0.00405	25	Repressed	Concordant	Other		
+Cask	KO_vs_WT	1.338	0.0341	15.8	Intergenic	1.085	1.66e-12	1369.7	Activated	Concordant	Other		
+Rgs17	KO_vs_WT	1.783	0.0049	11.9	intron (NM_019958, intron 1 of 4)	0.64	0.0119	132.3	Activated	Concordant	Other		
+Mdfic	KO_vs_WT	1.849	0.00282	15.2	Intergenic	0.573	0.0126	185.2	Activated	Concordant	Other		
+Mt2	KO_vs_WT	-0.996	0.0462	36	Intergenic	-1.423	9.33e-05	3365.8	Repressed	Concordant	Other		
+F630040K05Rik	KO_vs_WT	-1.231	0.000353	165.7	intron (NR_152153, intron 2 of 4)	-1.186	0.0146	33.8	Repressed	Concordant	Other		
+Pltp	KO_vs_WT	-1.085	0.00843	99.4	Intergenic	-1.33	1.99e-24	752.8	Repressed	Concordant	Other		
+Pdlim1	KO_vs_WT	-1.404	0.00302	35.6	intron (NM_016861, intron 1 of 6)	-1.007	2.76e-13	1150.6	Repressed	Concordant	Other		
+Rnasel	KO_vs_WT	-0.813	0.0368	64.5	promoter-TSS (NM_011882)	-1.594	0.00322	27.9	Repressed	Concordant	Other		
+Plk3	KO_vs_WT	-1.073	0.011	61.2	Intergenic	-1.331	4.66e-12	378.7	Repressed	Concordant	Other		
+Vcl	KO_vs_WT	-1.163	0.00134	430	exon (NM_009502, exon 1 of 21)	-1.235	8.83e-34	7872.7	Repressed	Concordant	Mechanosensitive	Mechano	
+Cers4	KO_vs_WT	-1.726	7.26e-05	40	Intergenic	-0.671	2.81e-08	1554.8	Repressed	Concordant	Other		
+Zfhx4	KO_vs_WT	1.021	0.00337	89.7	intron (NR_045905, intron 1 of 2)	1.374	1.46e-09	176.5	Activated	Concordant	Other		
+Chrdl1	KO_vs_WT	1.679	0.0139	13.2	intron (NM_001358592, intron 4 of 11)	0.713	0.0142	82.3	Activated	Concordant	Other		
+Slc37a1	KO_vs_WT	-1.319	0.00239	44.8	exon (NM_001242427, exon 12 of 20)	-1.066	9.35e-06	180.6	Repressed	Concordant	Other		
+Igsf11	KO_vs_WT	-1.398	0.00114	70.4	intron (NM_170599, intron 1 of 6)	-0.983	1.19e-06	203.5	Repressed	Concordant	Other		
+Mgat4a	KO_vs_WT	-1.754	0.00097	26.4	Intergenic	-0.623	0.000927	522.9	Repressed	Concordant	Other		
+Mycl	KO_vs_WT	1.214	0.00267	50.1	intron (NM_001303121, intron 2 of 2)	1.159	5.43e-30	2541.5	Activated	Concordant	Other		
+Efna5	KO_vs_WT	1.725	3.99e-08	97.8	Intergenic	0.646	0.000275	295.6	Activated	Concordant	Other		
+Abcd2	KO_vs_WT	1.02	0.00578	80.1	5' UTR (NM_001358967, exon 1 of 10)	1.346	0.00076	52	Activated	Concordant	Other		
+Ets1	KO_vs_WT	1.693	0.00729	14.7	intron (NM_001372534, intron 1 of 9)	0.669	0.000188	460.8	Activated	Concordant	Other		
+Brinp2	KO_vs_WT	-1.442	0.000764	42.3	Intergenic	-0.916	0.0109	65.4	Repressed	Concordant	Other		
+Magi2	KO_vs_WT	1.491	6.48e-05	54.7	intron (NM_001170746, intron 3 of 22)	0.866	0.00076	108	Activated	Concordant	Other		
+Pvt1	KO_vs_WT	-1.624	5.08e-05	64	Intergenic	-0.733	0.0263	73.6	Repressed	Concordant	Other		
+Gm3383	KO_vs_WT	-1.285	0.00122	53	Intergenic	-1.067	0.00538	45.4	Repressed	Concordant	Other		
+Kndc1	KO_vs_WT	-0.75	0.0443	116.7	intron (NM_177261, intron 9 of 30)	-1.599	3.1e-09	169.3	Repressed	Concordant	Other		
+Platr22	KO_vs_WT	-1.31	6.12e-05	202.7	promoter-TSS (NR_037986)	-1.032	1.54e-06	281	Repressed	Concordant	Other		
+Irf6	KO_vs_WT	-1.375	0.000145	63.5	intron (NM_016851, intron 2 of 7)	-0.963	8.52e-08	403.8	Repressed	Concordant	Other		
+Atp1b1	KO_vs_WT	-0.871	0.0244	580.7	promoter-TSS (NR_168342)	-1.466	2.72e-31	1637.4	Repressed	Concordant	Other		
+Arid3b	KO_vs_WT	1.183	0.0333	16.7	Intergenic	1.15	1.28e-27	3950.5	Activated	Concordant	Other		
+Ccser2	KO_vs_WT	-1.088	0.00327	84.5	intron (NM_028407, intron 7 of 7)	-1.244	1.2e-28	1080.1	Repressed	Concordant	Other		
+Frrs1	KO_vs_WT	-1.795	5.35e-05	35	intron (NM_009146, intron 9 of 16)	-0.535	0.000808	961.6	Repressed	Concordant	Other		
+Camk2b	KO_vs_WT	-1.068	0.0108	113.9	intron (NM_001174054, intron 1 of 20)	-1.259	2.22e-18	1024.1	Repressed	Concordant	Other		
+Glrx	KO_vs_WT	-1.147	0.0399	19.5	Intergenic	-1.18	3.8e-17	1014.7	Repressed	Concordant	Other		
+Per2	KO_vs_WT	-1.024	0.0158	339.2	promoter-TSS (NM_011066)	-1.302	3.58e-08	221.1	Repressed	Concordant	Other		
+Ntn1	KO_vs_WT	1.403	0.00578	21.5	intron (NM_008744, intron 2 of 6)	0.916	0.000304	290.5	Activated	Concordant	Other		
+Nrg1	KO_vs_WT	-1.056	0.00174	183.2	Intergenic	-1.262	5.83e-08	136.2	Repressed	Concordant	Other		
+Zswim8	KO_vs_WT	-0.878	0.00694	176.3	5' UTR (NM_001252082, exon 1 of 27)	-1.436	6.53e-42	3501.7	Repressed	Concordant	Other		
+Dnajc9	KO_vs_WT	-1.169	0.000995	156.7	5' UTR (NM_134081, exon 1 of 5)	-1.14	1.31e-32	6675.5	Repressed	Concordant	Other		
+Ap3m1	KO_vs_WT	-1.063	0.0058	504.4	promoter-TSS (NM_018829)	-1.244	8.38e-31	2822.6	Repressed	Concordant	Other		
+Cx3cl1	KO_vs_WT	0.9	0.0131	63.6	3' UTR (NM_009142, exon 3 of 3)	1.406	3.44e-09	306.6	Activated	Concordant	Other		
+Sec24c	KO_vs_WT	-1.199	0.000744	229.2	promoter-TSS (NM_172596)	-1.106	5.91e-35	6109.8	Repressed	Concordant	Other		
+Tkt	KO_vs_WT	-1.64	8.72e-07	103.3	Intergenic	-0.664	2.7e-15	28216	Repressed	Concordant	Other		
+Stk17b	KO_vs_WT	-1.542	0.00012	43.8	Intergenic	-0.761	3.39e-11	1461	Repressed	Concordant	Other		
+Ajuba	KO_vs_WT	-1.575	3e-06	84.2	intron (NM_010590, intron 1 of 7)	-0.723	1.76e-11	7717.8	Repressed	Concordant	Other		
+Atp6ap2	KO_vs_WT	-1.713	0.000312	38.5	intron (NM_027439, intron 8 of 8)	-0.585	7.87e-06	1732.5	Repressed	Concordant	Other		
+Kctd6	KO_vs_WT	-1.325	0.000561	136.5	intron (NM_001305937, intron 1 of 2)	-0.973	2.33e-12	676.1	Repressed	Concordant	Other		
+Fam178b	KO_vs_WT	-1.189	0.00553	54.5	Intergenic	-1.107	0.000135	164.6	Repressed	Concordant	Other		
+Bmpr1a	KO_vs_WT	-1.461	0.00928	19	intron (NM_009758, intron 1 of 12)	-0.834	1.32e-19	6271.6	Repressed	Concordant	Other		
+Slc4a4	KO_vs_WT	0.92	0.0324	34.8	intron (NM_001359211, intron 1 of 26)	1.375	2.56e-14	247.8	Activated	Concordant	Other		
+Mettl6	KO_vs_WT	-1.089	0.00382	184.2	promoter-TSS (NM_001359846)	-1.205	5.72e-23	1675.2	Repressed	Concordant	Other		
+Lmod1	KO_vs_WT	-0.743	0.0455	68.9	exon (NM_053106, exon 1 of 3)	-1.55	0.00065	44.2	Repressed	Concordant	Other		
+Crocc2	KO_vs_WT	-1.305	0.00126	134	intron (NM_001310428, intron 15 of 31)	-0.987	0.0126	52.1	Repressed	Concordant	Other		
+Tbc1d2	KO_vs_WT	-1.285	0.000454	59.4	intron (NM_198664, intron 2 of 12)	-1.007	2.38e-08	296.5	Repressed	Concordant	Other		
+D630045J12Rik	KO_vs_WT	1.707	0.0157	16.8	intron (NM_194061, intron 1 of 19)	0.58	0.000238	595.5	Activated	Concordant	Other		
+Tbc1d4	KO_vs_WT	-1.369	0.000254	64.2	intron (NM_001081278, intron 1 of 18)	-0.915	4.85e-08	294.1	Repressed	Concordant	Other		
+Fam124a	KO_vs_WT	-1.058	0.00685	205.5	intron (NM_001243857, intron 1 of 3)	-1.223	0.000164	78.5	Repressed	Concordant	Other		
+Snhg14	KO_vs_WT	-1.284	0.0213	19.4	Intergenic	-0.997	9.6e-17	3939.7	Repressed	Concordant	Other		
+St6gal1	KO_vs_WT	1.441	0.00764	18.3	intron (NM_001252505, intron 1 of 7)	0.838	3.21e-16	1827.5	Activated	Concordant	Other		
+Hoxb4	KO_vs_WT	0.996	0.0374	32.8	exon (NM_010459, exon 2 of 2)	1.279	0.014	21.8	Activated	Concordant	Other		
+Adarb2	KO_vs_WT	-1.626	0.00111	23.8	Intergenic	-0.644	0.00263	219.8	Repressed	Concordant	Other		
+Ncoa4	KO_vs_WT	-0.978	0.00178	253.2	promoter-TSS (NM_001033988)	-1.282	1.82e-16	403.1	Repressed	Concordant	Other		
+Pcyt1b	KO_vs_WT	-1.539	0.0126	17.2	intron (NM_177546, intron 1 of 7)	-0.717	9.74e-09	1207.8	Repressed	Concordant	Other		
+Ptges	KO_vs_WT	-1.575	7.42e-05	56	Intergenic	-0.68	0.0205	88.3	Repressed	Concordant	Other		
+Kcnk12	KO_vs_WT	-1.375	0.00188	36.9	Intergenic	-0.878	0.0354	32.6	Repressed	Concordant	Other		
+C130074G19Rik	KO_vs_WT	-0.871	0.00257	340.2	exon (NM_178692, exon 1 of 2)	-1.379	9.02e-09	201.3	Repressed	Concordant	Other		
+Tmem30b	KO_vs_WT	-1.306	0.0195	18.1	Intergenic	-0.943	2.02e-05	200.2	Repressed	Concordant	Other		
+Adgrl2	KO_vs_WT	1.634	0.000157	32.8	Intergenic	0.612	6.53e-09	5061.1	Activated	Concordant	Other		
+Susd2	KO_vs_WT	-0.956	0.0064	85	intron (NM_027890, intron 1 of 14)	-1.29	0.00018	58.5	Repressed	Concordant	Other		
+Gm5424	KO_vs_WT	-1.142	0.0334	28.8	intron (NR_002687, intron 9 of 15)	-1.102	0.0323	17.6	Repressed	Concordant	Other		
+Slc39a14	KO_vs_WT	-1.539	1.68e-05	72.2	intron (NM_001135151, intron 1 of 9)	-0.704	2.39e-07	2064.7	Repressed	Concordant	Other		
+Mllt3	KO_vs_WT	1.701	0.00613	15.7	Intergenic	0.536	0.000303	576.6	Activated	Concordant	Other		
+Mecom	KO_vs_WT	1.31	0.000564	50.3	intron (NM_001370769, intron 1 of 15)	0.925	0.000329	102.6	Activated	Concordant	Other		
+F3	KO_vs_WT	-0.811	0.0467	65.1	Intergenic	-1.424	0.00716	480.3	Repressed	Concordant	Other		
+Flnb	KO_vs_WT	-0.96	0.000931	316	exon (NM_001081427, exon 1 of 46)	-1.274	3.93e-24	18696.3	Repressed	Concordant	Other		
+Hspb1	KO_vs_WT	-0.836	0.0149	269.6	intron (NM_013560, intron 1 of 2)	-1.398	7.31e-26	1125.2	Repressed	Concordant	Other		
+Slc16a2	KO_vs_WT	1.609	0.00136	32.1	Intergenic	0.623	0.000175	1143.4	Activated	Concordant	Other		
+Ptpn14	KO_vs_WT	-1.464	0.000451	40.5	intron (NM_008976, intron 3 of 18)	-0.764	2.25e-07	3036.4	Repressed	Concordant	Other		
+Pdhb	KO_vs_WT	-1.121	0.000476	132.9	intron (NM_001360313, intron 7 of 17)	-1.106	1.39e-31	5372.3	Repressed	Concordant	Other		
+Ang	KO_vs_WT	-1.227	6.58e-05	236.4	promoter-TSS (NM_001161731)	-0.998	0.0486	15	Repressed	Concordant	Other		
+Firre	KO_vs_WT	-1.584	1.29e-05	73.7	intron (NR_015505, intron 5 of 19)	-0.641	1.55e-06	4106.7	Repressed	Concordant	Other		
+Hnf1b	KO_vs_WT	-1.124	0.00728	61.2	intron (NM_001291268, intron 6 of 8)	-1.1	5.03e-05	246.7	Repressed	Concordant	Other		
+Dmtn	KO_vs_WT	-1.684	4.54e-10	779.4	TTS (NM_008004)	-0.538	0.00333	1357	Repressed	Concordant	Other		
+Mcam	KO_vs_WT	-0.99	0.0344	58.6	intron (NM_007619, intron 2 of 15)	-1.231	3.24e-11	491.8	Repressed	Concordant	Other		
+Slc4a5	KO_vs_WT	1.709	8.32e-06	44.7	Intergenic	0.51	0.0126	436.8	Activated	Concordant	Other		
+Slc22a23	KO_vs_WT	1.591	0.0418	10.6	intron (NM_001382849, intron 3 of 9)	0.625	0.000114	888.9	Activated	Concordant	Other		
+Cltb	KO_vs_WT	-1.159	0.000441	114.2	intron (NM_028870, intron 1 of 4)	-1.056	2.27e-07	423.3	Repressed	Concordant	Other		
+Parg	KO_vs_WT	-1.156	0.00194	179.2	promoter-TSS (NM_016897)	-1.055	6.66e-31	3255.6	Repressed	Concordant	Other		
+1700102P08Rik	KO_vs_WT	-1.254	0.0109	30.3	intron (NM_011678, intron 19 of 21)	-0.952	0.0445	22.1	Repressed	Concordant	Other		
+Lrig1	KO_vs_WT	1.17	0.00766	39.1	Intergenic	1.036	1.32e-15	1075	Activated	Concordant	Other		
+Phlda3	KO_vs_WT	-1.239	0.0104	30.3	Intergenic	-0.964	1.18e-12	1973	Repressed	Concordant	Other		
+Mfap2	KO_vs_WT	1.454	0.00312	32.6	promoter-TSS (NR_161285)	0.747	0.00011	229.7	Activated	Concordant	Other		
+Gria4	KO_vs_WT	1.16	0.0365	25.3	intron (NM_019691, intron 3 of 16)	1.04	6.39e-05	118.7	Activated	Concordant	Other		
+Nicn1	KO_vs_WT	-1.401	0.0103	28.1	Intergenic	-0.79	9.4e-07	444.9	Repressed	Concordant	Other		
+Gdpd5	KO_vs_WT	-1.032	0.00328	81.9	intron (NM_001362167, intron 2 of 18)	-1.149	0.00506	310.7	Repressed	Concordant	Other		
+Itgb4	KO_vs_WT	-1.157	0.00747	41.9	intron (NM_020483, intron 5 of 10)	-1.024	0.000581	106.3	Repressed	Concordant	Other		
+Zmat4	KO_vs_WT	-1.438	0.000101	73	intron (NM_001277239, intron 2 of 7)	-0.743	0.000583	206.3	Repressed	Concordant	Other		
+Tcf15	KO_vs_WT	-1.146	0.000213	132.3	Intergenic	-1.032	0.00526	641.3	Repressed	Concordant	Other		
+Ildr1	KO_vs_WT	-1.252	7.51e-05	204.3	exon (NM_001285791, exon 2 of 7)	-0.925	3.36e-07	261	Repressed	Concordant	Other		
+Slco4c1	KO_vs_WT	-1.094	0.00315	66.9	intron (NR_131964, intron 3 of 3)	-1.083	0.00647	87	Repressed	Concordant	Other		
+Adam23	KO_vs_WT	-1.506	0.000431	189.9	Intergenic	-0.668	2.92e-07	3194	Repressed	Concordant	Other		
+Il17rd	KO_vs_WT	-1.575	0.00056	137.6	intron (NM_134437, intron 1 of 12)	-0.596	2.64e-05	8161.2	Repressed	Concordant	Other		
+Mreg	KO_vs_WT	-1.36	2.78e-05	110.5	intron (NM_001005423, intron 2 of 4)	-0.806	8e-05	656.3	Repressed	Concordant	Other		
+Slc17a5	KO_vs_WT	-1.511	0.00111	34.4	intron (NM_172773, intron 1 of 10)	-0.655	0.000206	355.3	Repressed	Concordant	Other		
+Slc17a9	KO_vs_WT	-1.395	0.000513	75.3	intron (NM_183161, intron 1 of 12)	-0.766	0.00933	121.9	Repressed	Concordant	Other		
+Tpd52	KO_vs_WT	-1.312	0.0165	20.6	intron (NM_001025263, intron 1 of 6)	-0.848	2.88e-16	5509.1	Repressed	Concordant	Other		
+Fam13c	KO_vs_WT	-1.33	0.000776	88.1	Intergenic	-0.827	0.00159	121.4	Repressed	Concordant	Other		
+Tfeb	KO_vs_WT	-1.268	0.00164	61.5	Intergenic	-0.889	0.000273	148.2	Repressed	Concordant	Other		
+Irf1	KO_vs_WT	1.467	0.0016	26.7	intron (NR_033332, intron 3 of 3)	0.685	3.41e-09	2469.2	Activated	Concordant	Other		
+AI504432	KO_vs_WT	1.433	0.00497	37.8	Intergenic	0.715	0.0349	65.5	Activated	Concordant	Other		
+Plekha2	KO_vs_WT	-1.015	0.0154	57.6	intron (NM_031257, intron 1 of 11)	-1.133	5.28e-18	1751.5	Repressed	Concordant	Other		
+Efemp1	KO_vs_WT	1.353	0.00208	27.8	Intergenic	0.792	0.00163	135	Activated	Concordant	Other		
+Gng2	KO_vs_WT	-1.175	0.000143	207.9	promoter-TSS (NM_001285911)	-0.965	1.4e-20	2175.5	Repressed	Concordant	Other		
+Capn7	KO_vs_WT	-1.005	0.0183	271.8	promoter-TSS (NM_009796)	-1.134	1.38e-30	2389.5	Repressed	Concordant	Other		
+Gca	KO_vs_WT	-1.61	0.00558	22.9	intron (NM_145523, intron 3 of 7)	-0.525	0.00129	340.3	Repressed	Concordant	Other		
+Cdca7l	KO_vs_WT	1.316	0.0134	19.8	intron (NM_010060, intron 54 of 81)	0.818	1.71e-12	2104	Activated	Concordant	Other		
+Vrtn	KO_vs_WT	1.224	0.000459	146.7	intron (NM_001168589, intron 1 of 1)	0.906	2.86e-13	6043.7	Activated	Concordant	Other		
+Asah1	KO_vs_WT	-1.433	0.00527	102.4	Intergenic	-0.695	4.87e-12	3037.2	Repressed	Concordant	Other		
+Arhgap8	KO_vs_WT	-0.932	0.00743	113.7	non-coding (NR_040347, exon 3 of 3)	-1.192	4.02e-09	260.1	Repressed	Concordant	Other		
+Mfsd6	KO_vs_WT	-1.528	0.0212	16.4	Intergenic	-0.592	0.0273	130.8	Repressed	Concordant	Other		
+Trim25	KO_vs_WT	-1.267	0.00636	63.1	Intergenic	-0.853	3.09e-12	1308.2	Repressed	Concordant	Other		
+Tbc1d24	KO_vs_WT	-1.449	0.000936	49.3	promoter-TSS (NM_001163852)	-0.669	0.000367	446.7	Repressed	Concordant	Other		
+AA986860	KO_vs_WT	-0.688	0.041	122.8	promoter-TSS (NM_177604)	-1.429	0.000182	79.6	Repressed	Concordant	Other		
+Pawr	KO_vs_WT	-1.581	0.00206	22.8	intron (NM_054056, intron 2 of 6)	-0.535	5.46e-05	1942.7	Repressed	Concordant	Other		
+Tanc2	KO_vs_WT	-1.611	0.00359	28.4	intron (NM_181071, intron 3 of 25)	-0.505	0.00274	365.2	Repressed	Concordant	Other		
+Mgat3	KO_vs_WT	-1.446	0.000406	78.9	Intergenic	-0.66	0.00426	316.6	Repressed	Concordant	Other		
+Tbx4	KO_vs_WT	1.253	0.0285	20.6	Intergenic	0.852	0.0391	35.2	Activated	Concordant	Other		
+Epha1	KO_vs_WT	1.144	0.000563	243.5	intron (NM_023580, intron 1 of 17)	0.958	4.33e-12	3920.9	Activated	Concordant	Other		
+Usp3	KO_vs_WT	1.241	0.0426	20.4	Intergenic	0.86	2.06e-07	956.6	Activated	Concordant	Other		
+Slc7a7	KO_vs_WT	-1.456	2.69e-07	137.3	promoter-TSS (NM_001379498)	-0.644	1.74e-06	3976.4	Repressed	Concordant	Other		
+Slitrk3	KO_vs_WT	1.243	0.0031	33.4	Intergenic	0.854	0.0485	34.1	Activated	Concordant	Other		
+Panx1	KO_vs_WT	1.463	0.038	11.2	Intergenic	0.633	1.16e-05	666.9	Activated	Concordant	Other		
+Vdac2	KO_vs_WT	-1.129	0.00363	401.5	promoter-TSS (NM_011695)	-0.967	5.05e-24	16696.1	Repressed	Concordant	Other		
+Dcaf12l1	KO_vs_WT	-1.208	0.00122	78.8	Intergenic	-0.887	7.63e-08	493.1	Repressed	Concordant	Other		
+Elf1	KO_vs_WT	-1.088	0.00837	52.7	intron (NM_007920, intron 1 of 8)	-1.007	3.29e-10	558.9	Repressed	Concordant	Other		
+Mocs1	KO_vs_WT	1.579	0.0143	18.9	intron (NM_001008231, intron 17 of 25)	0.514	0.0011	384.7	Activated	Concordant	Other		
+Vcan	KO_vs_WT	1.176	0.0364	19.5	intron (NM_028012, intron 7 of 7)	0.916	4.39e-09	2221.9	Activated	Concordant	Other		
+Sdc4	KO_vs_WT	-0.803	0.027	99.1	intron (NM_011521, intron 2 of 4)	-1.284	1.57e-24	1020.3	Repressed	Concordant	Other		
+Dcp1a	KO_vs_WT	-0.987	0.0079	208.3	promoter-TSS (NM_133761)	-1.098	1.13e-28	2416.1	Repressed	Concordant	Other		
+Tspyl4	KO_vs_WT	1.036	0.0483	29.5	intron (NM_176968, intron 8 of 11)	1.047	9.04e-05	106.2	Activated	Concordant	Other		
+Fgf4	KO_vs_WT	-0.77	0.0498	63.9	3' UTR (NM_010202, exon 3 of 3)	-1.31	4.37e-18	1210.5	Repressed	Concordant	Other		
+Lrrc3b	KO_vs_WT	-1.246	0.0102	30	Intergenic	-0.834	0.00115	109.9	Repressed	Concordant	Other		
+Cldn34c1	KO_vs_WT	-0.927	0.00475	136.1	promoter-TSS (NM_001310654)	-1.149	0.0127	33.4	Repressed	Concordant	Other		
+Gch1	KO_vs_WT	-1.1	0.0107	38.2	Intergenic	-0.973	1.53e-05	192.8	Repressed	Concordant	Other		
+Fstl3	KO_vs_WT	-1.036	0.0265	302.2	intron (NM_031380, intron 3 of 4)	-1.035	0.0252	26.3	Repressed	Concordant	Other		
+Mturn	KO_vs_WT	1.211	0.0327	31.7	Intergenic	0.856	5.36e-07	408.4	Activated	Concordant	Other		
+Cd55	KO_vs_WT	-1.493	0.00119	36.8	Intergenic	-0.572	0.0444	156.3	Repressed	Concordant	Other		
+Gin1	KO_vs_WT	-1.546	0.00559	31.2	Intergenic	-0.516	0.00693	260.8	Repressed	Concordant	Other		
+Rpp25	KO_vs_WT	-1.207	0.0205	27.2	Intergenic	-0.854	5.77e-09	686.3	Repressed	Concordant	Other		
+Slc52a3	KO_vs_WT	-1.253	2.41e-05	299.3	Intergenic	-0.805	0.0448	26.9	Repressed	Concordant	Other		
+Rhbdl3	KO_vs_WT	1.374	0.00743	35.4	intron (NM_139228, intron 6 of 8)	0.681	0.00272	169.2	Activated	Concordant	Other		
+Fndc3b	KO_vs_WT	-1.356	0.000292	59.6	intron (NM_173182, intron 1 of 25)	-0.696	2.92e-05	544.5	Repressed	Concordant	Other		
+Renbp	KO_vs_WT	-1.208	0.00175	77.5	promoter-TSS (NM_001164704)	-0.842	3.6e-10	1316.9	Repressed	Concordant	Other		
+Fam149b	KO_vs_WT	-1.116	0.00146	317.6	promoter-TSS (NM_172379)	-0.933	2.61e-12	1083.9	Repressed	Concordant	Other		
+Ccdc66	KO_vs_WT	-0.908	0.00639	129.8	promoter-TSS (NM_177111)	-1.141	9.87e-13	726.9	Repressed	Concordant	Other		
+Foxa2	KO_vs_WT	-0.818	0.0397	65.5	Intergenic	-1.226	3.73e-08	328.8	Repressed	Concordant	Other		
+Sh3bp5	KO_vs_WT	-0.889	0.0126	207.6	exon (NM_011894, exon 1 of 9)	-1.153	1.66e-09	355.9	Repressed	Concordant	Other		
+Wnt9b	KO_vs_WT	0.937	0.0491	30.2	Intergenic	1.104	0.00441	51.5	Activated	Concordant	Other		
+Camk2d	KO_vs_WT	-1.232	0.039	25.7	intron (NM_001025438, intron 2 of 18)	-0.806	1.18e-06	414.1	Repressed	Concordant	Other		
+Fam136a	KO_vs_WT	1.46	0.00429	19.6	Intergenic	0.578	7.37e-09	4590.5	Activated	Concordant	Other		
+Ifitm1	KO_vs_WT	1.292	0.0172	19.4	Intergenic	0.745	6.34e-08	1986.6	Activated	Concordant	Other		
+Stac2	KO_vs_WT	-0.977	0.00822	92.5	Intergenic	-1.06	0.000945	98.5	Repressed	Concordant	Other		
+Rbm47	KO_vs_WT	-0.867	0.032	49.4	intron (NM_001127382, intron 2 of 7)	-1.169	1.86e-10	401.3	Repressed	Concordant	Other		
+Samd8	KO_vs_WT	-0.786	0.036	198.3	promoter-TSS (NM_001359953)	-1.247	2.11e-24	1266.3	Repressed	Concordant	Other		
+Ccnjl	KO_vs_WT	1.335	0.0228	21.5	intron (NM_001045530, intron 3 of 5)	0.697	2.04e-06	484.6	Activated	Concordant	Other		
+Pdzrn3	KO_vs_WT	1.513	0.0135	18.2	intron (NM_018884, intron 1 of 9)	0.518	0.00212	804.1	Activated	Concordant	Other		
+Zfp862-ps	KO_vs_WT	1.432	0.000983	51.3	exon (NM_173428, exon 79 of 103)	0.593	0.0018	467.6	Activated	Concordant	Other		
+Ppp3cb	KO_vs_WT	-1.132	0.0327	26.5	intron (NM_030180, intron 13 of 20)	-0.891	4.76e-17	4076.4	Repressed	Concordant	Other		
+Gpr37	KO_vs_WT	0.904	0.00658	309.4	5' UTR (NM_010338, exon 1 of 2)	1.116	0.0451	7.7	Activated	Concordant	Other		
+Prkcb	KO_vs_WT	-1.422	0.00477	31.6	intron (NM_008855, intron 2 of 16)	-0.597	0.00836	170.9	Repressed	Concordant	Other		
+Csf1	KO_vs_WT	1.195	0.0152	25.1	Intergenic	0.822	0.0232	51.5	Activated	Concordant	Other		
+Arf4	KO_vs_WT	-1.003	0.0104	273.4	promoter-TSS (NM_007479)	-1.012	1.37e-23	8029.7	Repressed	Concordant	Other		
+Piwil2	KO_vs_WT	-0.835	0.0234	92	intron (NM_001364321, intron 6 of 22)	-1.18	2.47e-05	176.9	Repressed	Concordant	Other		
+Clu	KO_vs_WT	-0.81	0.0202	179.6	5' UTR (NM_013492, exon 1 of 9)	-1.201	5.74e-09	654	Repressed	Concordant	Other		
+Neil2	KO_vs_WT	-0.993	0.00306	176.1	promoter-TSS (NM_201610)	-1.018	3.62e-07	229.5	Repressed	Concordant	Other		
+Ccdc162	KO_vs_WT	-0.805	0.0498	58.2	intron (NM_001358562, intron 4 of 47)	-1.205	0.033	16.4	Repressed	Concordant	Other		
+Slit3	KO_vs_WT	1.058	0.00242	78.6	intron (NM_011412, intron 1 of 35)	0.951	7.96e-08	1433.7	Activated	Concordant	Other		
+Foxo3	KO_vs_WT	-1.411	0.00639	35	intron (NM_001376967, intron 2 of 3)	-0.595	3.26e-08	2660	Repressed	Concordant	Other		
+Rft1	KO_vs_WT	-0.978	0.0101	97.5	promoter-TSS (NM_177815)	-1.028	1.01e-11	526.4	Repressed	Concordant	Other		
+Irgm1	KO_vs_WT	1.097	0.0087	40.1	Intergenic	0.908	1.32e-08	571	Activated	Concordant	Other		
+Lcp1	KO_vs_WT	-1.229	0.00145	101.9	intron (NM_008879, intron 2 of 16)	-0.773	0.0213	653.1	Repressed	Concordant	Other		
+Wsb2	KO_vs_WT	-1.25	0.00056	110.2	intron (NM_021539, intron 1 of 8)	-0.751	8.31e-09	1317.2	Repressed	Concordant	Other		
+Arhgap22	KO_vs_WT	-1.024	0.00372	205.8	Intergenic	-0.975	0.000132	181.5	Repressed	Concordant	Other		
+Gm19705	KO_vs_WT	-1.252	0.000246	84.2	promoter-TSS (NR_045324)	-0.747	0.0167	97.8	Repressed	Concordant	Other		
+Cyb5r1	KO_vs_WT	-1.379	2.96e-05	301.6	intron (NM_001355133, intron 1 of 8)	-0.618	1.39e-08	3072.3	Repressed	Concordant	Other		
+Sowahb	KO_vs_WT	-0.933	0.0271	70.4	Intergenic	-1.06	0.000409	118.6	Repressed	Concordant	Other		
+Ttyh3	KO_vs_WT	1.351	0.0125	25.4	Intergenic	0.64	2.14e-08	3452.6	Activated	Concordant	Other		
+Vill	KO_vs_WT	-0.883	0.0191	75.4	intron (NM_011700, intron 1 of 18)	-1.105	5.2e-08	234.4	Repressed	Concordant	Other		
+S1pr3	KO_vs_WT	0.907	0.0219	56.5	Intergenic	1.08	0.00792	42.4	Activated	Concordant	Other		
+Meis3	KO_vs_WT	0.95	0.0376	41.5	exon (NM_001347561, exon 9 of 9)	1.037	8.13e-10	371.4	Activated	Concordant	Other		
+Shank3	KO_vs_WT	0.907	0.0186	65.7	Intergenic	1.079	1.5e-09	537.8	Activated	Concordant	Other		
+Btd	KO_vs_WT	-1.131	2.72e-05	234.6	intron (NM_025295, intron 2 of 3)	-0.854	1.78e-08	488.7	Repressed	Concordant	Other		
+Atp11b	KO_vs_WT	-1.061	0.00303	76.7	Intergenic	-0.915	5.43e-17	2000	Repressed	Concordant	Other		
+Fam149a	KO_vs_WT	1.208	0.00731	31.5	promoter-TSS (NM_153535)	0.762	0.000269	211	Activated	Concordant	Other		
+Adamts7	KO_vs_WT	1.257	0.0193	21	intron (NM_194334, intron 9 of 12)	0.713	0.00199	260.2	Activated	Concordant	Other		
+Nt5dc2	KO_vs_WT	-1.105	0.00136	115.3	TTS (NM_138672)	-0.863	2.24e-26	12767.2	Repressed	Concordant	Other		
+Rpp14	KO_vs_WT	-1.206	6.19e-05	195.7	intron (NM_001348727, intron 1 of 5)	-0.761	3.11e-11	1851.9	Repressed	Concordant	Other		
+Actr8	KO_vs_WT	-1.016	0.00466	169.1	exon (NM_027493, exon 1 of 13)	-0.944	1.28e-21	2324.4	Repressed	Concordant	Other		
+Ppfibp2	KO_vs_WT	-0.78	0.0224	204.8	intron (NM_001163557, intron 1 of 25)	-1.18	1.36e-08	372.3	Repressed	Concordant	Other		
+Fam169b	KO_vs_WT	-0.811	0.0299	119.2	promoter-TSS (NR_040341)	-1.146	0.000192	90.1	Repressed	Concordant	Other		
+Fut11	KO_vs_WT	-1.089	0.00734	337	TTS (NM_172596)	-0.868	9.94e-13	820.3	Repressed	Concordant	Other		
+Rragc	KO_vs_WT	-1.199	0.000149	113.3	Intergenic	-0.75	9.72e-11	1445	Repressed	Concordant	Other		
+D030068K23Rik	KO_vs_WT	1.055	0.0024	83.3	promoter-TSS (NR_126329)	0.894	0.0417	25.4	Activated	Concordant	Other		
+Thbs2	KO_vs_WT	-1.301	0.0114	23.9	Intergenic	-0.645	0.0334	81	Repressed	Concordant	Other		
+Ophn1	KO_vs_WT	1.328	0.0108	31.2	intron (NM_001313755, intron 4 of 23)	0.611	0.00509	230.3	Activated	Concordant	Other		
+Sdc3	KO_vs_WT	1.016	0.0337	26	Intergenic	0.923	1.83e-07	270.7	Activated	Concordant	Other		
+Mapk8	KO_vs_WT	-1.079	0.0379	283.1	promoter-TSS (NM_001310454)	-0.854	2.08e-16	2379.7	Repressed	Concordant	Other		
+Cntn2	KO_vs_WT	-0.916	0.00411	171.3	intron (NM_177129, intron 1 of 22)	-1.015	7.75e-07	241	Repressed	Concordant	Other		
+Dph3	KO_vs_WT	-1.233	0.000374	305.7	promoter-TSS (NR_104305)	-0.698	1.57e-07	1512.5	Repressed	Concordant	Other		
+Syde2	KO_vs_WT	-1.315	0.00507	30.8	intron (NM_001166064, intron 4 of 6)	-0.612	1.04e-05	882.7	Repressed	Concordant	Other		
+Steap2	KO_vs_WT	-1.279	0.000223	135.6	Intergenic	-0.64	0.000113	591.5	Repressed	Concordant	Other		
+Rap2b	KO_vs_WT	-1.405	0.00148	55.2	Intergenic	-0.508	0.000468	637.3	Repressed	Concordant	Other		
+Pde12	KO_vs_WT	-1.112	0.00204	92.5	Intergenic	-0.798	4.55e-14	1755.6	Repressed	Concordant	Other		
+Spp1	KO_vs_WT	-0.792	0.0394	175.2	Intergenic	-1.118	8.92e-10	551.9	Repressed	Concordant	Other		
+Adcy2	KO_vs_WT	1.233	0.0494	18.8	intron (NM_153534, intron 2 of 24)	0.675	0.00978	128.4	Activated	Concordant	Other		
+Arhgef4	KO_vs_WT	-0.838	0.0226	186.4	5' UTR (NM_183019, exon 1 of 10)	-1.07	2.09e-05	149.3	Repressed	Concordant	Other		
+Mkx	KO_vs_WT	1.316	0.0282	14.5	Intergenic	0.587	0.00487	286.9	Activated	Concordant	Other		
+Bcat1	KO_vs_WT	1.088	0.0135	37.1	Intergenic	0.813	1.41e-16	6993.6	Activated	Concordant	Other		
+Ggta1	KO_vs_WT	-1.107	0.00102	104.2	intron (NM_001145821, intron 1 of 7)	-0.794	5.39e-07	909.3	Repressed	Concordant	Other		
+Pex26	KO_vs_WT	1.085	0.0272	25.6	3' UTR (NM_028730, exon 5 of 5)	0.811	3.76e-07	544.1	Activated	Concordant	Other		
+B3gnt5	KO_vs_WT	1.312	0.034	16.3	Intergenic	0.583	1.22e-06	1521.3	Activated	Concordant	Other		
+Nisch	KO_vs_WT	-1.05	0.000763	197.9	intron (NM_022656, intron 1 of 20)	-0.838	4.8e-18	21190.9	Repressed	Concordant	Other		
+Hexa	KO_vs_WT	-1.031	0.00602	137	5' UTR (NM_010421, exon 1 of 14)	-0.855	4.5e-15	1944.6	Repressed	Concordant	Other		
+Relt	KO_vs_WT	1.057	0.0445	20.8	intron (NM_177073, intron 1 of 10)	0.826	2.04e-05	738.1	Activated	Concordant	Other		
+Trim13	KO_vs_WT	-1.307	0.00459	61	non-coding (NR_028264, exon 7 of 7)	-0.576	0.000334	563	Repressed	Concordant	Other		
+Pitx2	KO_vs_WT	1.12	0.00945	41.5	Intergenic	0.761	2.79e-09	2027.8	Activated	Concordant	Other		
+Map7	KO_vs_WT	-1.204	0.000393	95.4	intron (NM_008635, intron 1 of 17)	-0.676	1.79e-07	957.7	Repressed	Concordant	Other		
+Ppfia4	KO_vs_WT	-1.369	0.00109	53.5	intron (NM_001374777, intron 1 of 28)	-0.508	0.018	369.1	Repressed	Concordant	Other		
+Lrrc4b	KO_vs_WT	0.87	0.0423	55.4	Intergenic	1.007	0.00176	77.1	Activated	Concordant	Other		
+Dtx1	KO_vs_WT	-0.898	0.0311	76.9	intron (NM_008052, intron 2 of 9)	-0.978	1.81e-09	652.4	Repressed	Concordant	Other		
+Cdk6	KO_vs_WT	-1.263	0.0287	19.6	intron (NM_009873, intron 2 of 7)	-0.611	1.55e-05	1181.4	Repressed	Concordant	Other		
+Susd6	KO_vs_WT	-1.055	0.0378	40.5	intron (NM_001242419, intron 1 of 6)	-0.815	2.77e-09	1640.2	Repressed	Concordant	Other		
+Ndrg1	KO_vs_WT	-1.223	0.000329	202.6	Intergenic	-0.646	0.0429	670.3	Repressed	Concordant	Other		
+Rasgef1b	KO_vs_WT	1.207	0.0435	19.4	intron (NR_030692, intron 2 of 3)	0.655	0.0249	104	Activated	Concordant	Other		
+Cfap43	KO_vs_WT	1.318	0.00132	37.1	intron (NM_027559, intron 8 of 37)	0.543	0.00178	352.5	Activated	Concordant	Other		
+Syt9	KO_vs_WT	-1.111	0.00164	164.6	Intergenic	-0.748	1.18e-08	996.6	Repressed	Concordant	Other		
+Cacna1d	KO_vs_WT	-1.118	0.00842	40.9	intron (NM_028981, intron 3 of 46)	-0.739	0.0311	52.7	Repressed	Concordant	Other		
+St8sia1	KO_vs_WT	1.052	0.0135	46.2	Intergenic	0.805	0.0171	54	Activated	Concordant	Other		
+Fignl1	KO_vs_WT	1.168	0.0149	32.3	exon (NM_001301866, exon 6 of 6)	0.687	3.31e-08	2063.8	Activated	Concordant	Other		
+Polr3a	KO_vs_WT	-0.896	0.016	100.6	promoter-TSS (NM_001081247)	-0.959	2.02e-23	2660.8	Repressed	Concordant	Other		
+Cspg5	KO_vs_WT	-1.011	0.0266	68.2	intron (NM_009211, intron 24 of 27)	-0.84	0.0406	33.7	Repressed	Concordant	Other		
+Bap1	KO_vs_WT	-1.025	0.0313	229.4	promoter-TSS (NM_027088)	-0.825	9.57e-22	6144.9	Repressed	Concordant	Other		
+Igsf10	KO_vs_WT	0.715	0.0231	135.5	promoter-TSS (NM_001162884)	1.132	9.61e-10	274.1	Activated	Concordant	Other		
+Tuba4a	KO_vs_WT	-0.752	0.0276	265.3	intron (NM_009447, intron 1 of 3)	-1.089	7.17e-25	4786.9	Repressed	Concordant	Other		
+Mpped1	KO_vs_WT	1.239	0.00152	52.2	Intergenic	0.598	0.0469	71.2	Activated	Concordant	Other		
+Des	KO_vs_WT	-0.712	0.0176	249.2	Intergenic	-1.125	6.09e-11	406.8	Repressed	Concordant	Other		
+Pptc7	KO_vs_WT	-1.306	0.0144	36.9	intron (NM_177242, intron 1 of 5)	-0.526	0.000285	770.9	Repressed	Concordant	Other		
+Lmna	KO_vs_WT	-0.931	0.0165	303.5	Intergenic	-0.898	3.52e-06	734.3	Repressed	Concordant	Mechanosensitive	Mechano	
+Plekha7	KO_vs_WT	-1.033	0.000414	256.9	intron (NM_001305185, intron 3 of 26)	-0.789	1.11e-14	2343.5	Repressed	Concordant	Other		
+Pura	KO_vs_WT	-1.19	0.00163	136.9	Intergenic	-0.629	2.63e-05	963.2	Repressed	Concordant	Other		
+Zcchc12	KO_vs_WT	0.954	0.0246	46.9	intron (NM_001358478, intron 1 of 3)	0.864	4.88e-05	190.6	Activated	Concordant	Other		
+Tiam1	KO_vs_WT	1.264	0.00445	35.4	intron (NM_009384, intron 16 of 27)	0.552	7.66e-05	1261	Activated	Concordant	Other		
+Hmgn3	KO_vs_WT	1.254	0.014	28.5	Intergenic	0.558	0.0386	109.7	Activated	Concordant	Other		
+Ephb6	KO_vs_WT	1.265	0.00998	22.2	Intergenic	0.547	0.00117	544.8	Activated	Concordant	Other		
+Npm3-ps1	KO_vs_WT	1.228	0.0498	16.1	Intergenic	0.583	0.0428	87.5	Activated	Concordant	Other		
+Mrps16	KO_vs_WT	-0.979	0.00663	325.6	promoter-TSS (NM_025440)	-0.822	2.33e-12	1718.7	Repressed	Concordant	Other		
+Plekhf1	KO_vs_WT	-1.105	0.00372	58.1	Intergenic	-0.687	0.000718	224.9	Repressed	Concordant	Other		
+Ube2e1	KO_vs_WT	-1.016	0.0171	83.3	Intergenic	-0.774	1.56e-08	2138.6	Repressed	Concordant	Other		
+Tspan14	KO_vs_WT	-0.886	0.00329	149.7	intron (NM_145928, intron 1 of 8)	-0.902	1.47e-16	2669.2	Repressed	Concordant	Other		
+Mapkapk3	KO_vs_WT	-1.085	0.00017	261.4	intron (NM_178907, intron 2 of 10)	-0.697	6.1e-10	1816.7	Repressed	Concordant	Other		
+Tcaf1	KO_vs_WT	1.054	0.000376	152.5	intron (NM_001355770, intron 1 of 9)	0.728	1.91e-10	1552.3	Activated	Concordant	Other		
+St14	KO_vs_WT	-1.26	0.000679	65.9	Intergenic	-0.521	1.6e-05	2725.6	Repressed	Concordant	Other		
+Cobll1	KO_vs_WT	-1.11	0.0135	97	intron (NM_001363076, intron 1 of 14)	-0.67	5.87e-05	412.5	Repressed	Concordant	Other		
+Pgm2	KO_vs_WT	-1.245	0.0294	18.8	Intergenic	-0.534	0.000337	3847.2	Repressed	Concordant	Other		
+Ap1s3	KO_vs_WT	-1.23	0.0225	24.2	Intergenic	-0.547	0.000262	482	Repressed	Concordant	Other		
+Mcl1	KO_vs_WT	-1.235	0.00248	97.3	Intergenic	-0.535	6.52e-08	11341.1	Repressed	Concordant	Other		
+Top2b	KO_vs_WT	-1.102	0.000385	155.8	Intergenic	-0.664	1.34e-09	5080.2	Repressed	Concordant	Other		
+Rwdd2a	KO_vs_WT	-1.078	0.0322	41.9	intron (NM_001198933, intron 12 of 13)	-0.687	0.00775	111.8	Repressed	Concordant	Other		
+Samd4	KO_vs_WT	-1.195	0.00295	102.3	intron (NM_028966, intron 2 of 11)	-0.568	0.0484	99.3	Repressed	Concordant	Other		
+Nudt18	KO_vs_WT	-0.998	0.00222	264.1	promoter-TSS (NM_001360475)	-0.764	0.000676	198.8	Repressed	Concordant	Other		
+Slc31a2	KO_vs_WT	-0.855	0.0136	132	Intergenic	-0.904	8.67e-05	163.5	Repressed	Concordant	Other		
+Ndst2	KO_vs_WT	-1.103	0.00507	175.1	promoter-TSS (NM_010811)	-0.643	5.63e-05	674.7	Repressed	Concordant	Other		
+Trh	KO_vs_WT	0.75	0.0273	103.1	Intergenic	0.996	3.73e-13	16393.7	Activated	Concordant	Other		
+Appl1	KO_vs_WT	-1.046	0.00814	393.3	intron (NM_145221, intron 1 of 21)	-0.694	3e-10	3669	Repressed	Concordant	Other		
+Chd2	KO_vs_WT	-1.146	0.0354	54.8	intron (NM_001081345, intron 2 of 38)	-0.582	3.62e-08	2311	Repressed	Concordant	Other		
+Chd7	KO_vs_WT	0.976	0.00891	88.3	Intergenic	0.75	1.04e-08	3774.3	Activated	Concordant	Other		
+Prkcd	KO_vs_WT	-0.933	0.0133	265.6	intron (NM_011103, intron 1 of 17)	-0.79	9.28e-14	1602.1	Repressed	Concordant	Other		
+Mctp2	KO_vs_WT	-1.007	0.00787	168.4	Intergenic	-0.714	0.00163	169.3	Repressed	Concordant	Other		
+Ahdc1	KO_vs_WT	-1.061	0.00587	52.2	intron (NM_146155, intron 6 of 6)	-0.655	7.28e-06	2336.7	Repressed	Concordant	Other		
+Cabp7	KO_vs_WT	1.129	0.0146	35	Intergenic	0.579	0.0399	159.7	Activated	Concordant	Other		
+Platr4	KO_vs_WT	-0.83	0.0055	169.7	Intergenic	-0.875	0.013	65.2	Repressed	Concordant	Other		
+Pex11g	KO_vs_WT	-0.838	0.0124	119.7	promoter-TSS (NM_001368378)	-0.866	0.00254	114	Repressed	Concordant	Other		
+Rerg	KO_vs_WT	1.131	0.00681	48.8	intron (NM_181988, intron 2 of 4)	0.569	0.0127	254.5	Activated	Concordant	Other		
+Npl	KO_vs_WT	-0.746	0.0172	146.4	promoter-TSS (NM_028749)	-0.95	0.0068	984.5	Repressed	Concordant	Other		
+Flnc	KO_vs_WT	1.151	0.000568	257	intron (NM_001081185, intron 1 of 47)	0.542	6.6e-05	3267	Activated	Concordant	Other		
+Tmem63a	KO_vs_WT	-1.164	0.00105	98.7	intron (NM_144794, intron 1 of 22)	-0.529	9.17e-06	1013.4	Repressed	Concordant	Other		
+Sh3pxd2b	KO_vs_WT	1.112	0.0321	22.7	intron (NM_177364, intron 2 of 12)	0.574	0.000527	1184	Activated	Concordant	Other		
+Ppp1r3b	KO_vs_WT	-1.1	0.0108	41.1	TTS (NM_177741)	-0.58	0.0367	129.7	Repressed	Concordant	Other		
+Klf9	KO_vs_WT	-0.812	0.00625	518.7	Intergenic	-0.866	1.08e-12	1803.3	Repressed	Concordant	Other		
+Lgr6	KO_vs_WT	-0.775	0.0244	107.6	intron (NR_153383, intron 36 of 36)	-0.902	0.0252	30.1	Repressed	Concordant	Other		
+Pmm1	KO_vs_WT	-0.854	0.0431	100.4	Intergenic	-0.823	3.27e-14	5157.4	Repressed	Concordant	Other		
+Dgke	KO_vs_WT	-1.02	0.0219	48.8	Intergenic	-0.655	0.0464	650.8	Repressed	Concordant	Other		
+Cnrip1	KO_vs_WT	1.017	0.00278	105	exon (NM_029861, exon 1 of 3)	0.652	0.0262	72.4	Activated	Concordant	Other		
+Evi5	KO_vs_WT	-1.092	0.0394	27.8	intron (NM_007964, intron 1 of 17)	-0.577	1.12e-06	1387.5	Repressed	Concordant	Other		
+Myrf	KO_vs_WT	-0.947	0.00478	212.6	intron (NM_198114, intron 5 of 19)	-0.717	7.31e-09	3059.9	Repressed	Concordant	Other		
+Ell2	KO_vs_WT	-1.149	0.000752	224	Intergenic	-0.514	1.43e-06	2162.5	Repressed	Concordant	Other		
+Adgra2	KO_vs_WT	0.927	0.0259	40.3	Intergenic	0.733	0.0236	125.5	Activated	Concordant	Other		
+Rpl15	KO_vs_WT	-0.88	0.00938	490.1	promoter-TSS (NM_001316712)	-0.775	7.78e-10	18583.8	Repressed	Concordant	Other		
+Malat1	KO_vs_WT	-1.071	0.0143	50.3	Intergenic	-0.582	1.29e-06	8597.4	Repressed	Concordant	Other		
+Pyurf	KO_vs_WT	0.994	0.0338	34.5	Intergenic	0.658	0.00148	261.6	Activated	Concordant	Other		
+Gadd45b	KO_vs_WT	-0.891	0.00593	181.2	Intergenic	-0.76	0.00898	104.8	Repressed	Concordant	Other		
+Plcxd1	KO_vs_WT	-1.011	0.03	35.1	Intergenic	-0.64	0.000944	227.2	Repressed	Concordant	Other		
+Myo18a	KO_vs_WT	-0.92	0.00682	109	intron (NM_011586, intron 1 of 39)	-0.725	6.65e-08	1919.9	Repressed	Concordant	Other		
+Tapbpl	KO_vs_WT	0.911	0.0107	86.7	TTS (NM_001286753)	0.734	0.00386	146.5	Activated	Concordant	Other		
+Kdm6b	KO_vs_WT	1.076	0.0491	18.7	intron (NM_001081330, intron 39 of 85)	0.568	0.000739	1871.6	Activated	Concordant	Other		
+Saysd1	KO_vs_WT	-0.972	0.0191	47.8	Intergenic	-0.663	3.37e-05	458.1	Repressed	Concordant	Other		
+Tob2	KO_vs_WT	-1.111	0.00329	53	Intergenic	-0.517	0.00185	900	Repressed	Concordant	Other		
+Hspg2	KO_vs_WT	-1.1	0.000663	245.1	intron (NM_008305, intron 1 of 96)	-0.525	0.000944	8591	Repressed	Concordant	Other		
+Slc6a6	KO_vs_WT	1.109	0.00713	37.5	intron (NM_009320, intron 2 of 14)	0.514	8.48e-06	7133.9	Activated	Concordant	Other		
+Ahr	KO_vs_WT	-0.907	0.0325	45.7	Intergenic	-0.714	5.48e-06	552.8	Repressed	Concordant	Other		
+Map2k7	KO_vs_WT	-0.96	0.00111	345.5	promoter-TSS (NM_001291777)	-0.656	1.81e-10	2505.2	Repressed	Concordant	Other		
+Rbm43	KO_vs_WT	0.976	0.0443	31.4	Intergenic	0.639	0.0032	188.7	Activated	Concordant	Other		
+Dyrk3	KO_vs_WT	-1.054	0.00965	100.2	Intergenic	-0.56	3.13e-07	1650.8	Repressed	Concordant	Other		
+Has2	KO_vs_WT	0.99	0.0107	61.7	promoter-TSS (NM_008216)	0.624	6.8e-06	899.4	Activated	Concordant	Other		
+Sema3f	KO_vs_WT	0.995	0.0186	42.5	intron (NM_001379496, intron 2 of 17)	0.615	0.00544	356.8	Activated	Concordant	Other		
+Rec8	KO_vs_WT	-0.785	0.0094	166.4	5' UTR (NM_020002, exon 1 of 20)	-0.823	3.89e-05	384	Repressed	Concordant	Other		
+Itpr3	KO_vs_WT	-0.934	0.0221	52.3	intron (NM_080553, intron 1 of 57)	-0.673	1.41e-05	1439	Repressed	Concordant	Other		
+Adgrb2	KO_vs_WT	1.076	0.0488	29	exon (NM_001199696, exon 5 of 29)	0.527	0.00367	640.4	Activated	Concordant	Other		
+Slco4a1	KO_vs_WT	-0.965	0.00873	85.9	intron (NR_149314, intron 1 of 11)	-0.625	0.0124	141.6	Repressed	Concordant	Other		
+Arid5b	KO_vs_WT	-0.922	0.00489	475.2	intron (NM_023598, intron 4 of 9)	-0.667	0.000172	600.3	Repressed	Concordant	Other		
+Atp2a3	KO_vs_WT	-1.066	0.00914	53.2	Intergenic	-0.523	0.0142	251.5	Repressed	Concordant	Other		
+Colec12	KO_vs_WT	1.066	0.0127	34.1	intron (NM_130449, intron 2 of 9)	0.522	0.000738	590.1	Activated	Concordant	Other		
+Arl8a	KO_vs_WT	-0.956	0.0041	137.6	exon (NM_026823, exon 5 of 7)	-0.621	1.55e-06	1178.2	Repressed	Concordant	Other		
+Evi5l	KO_vs_WT	-0.825	0.0209	509	promoter-TSS (NM_001346730)	-0.751	0.000707	162.5	Repressed	Concordant	Other		
+Elf4	KO_vs_WT	-1.026	0.006	79.4	intron (NM_019680, intron 1 of 8)	-0.547	0.0133	163	Repressed	Concordant	Other		
+Nek4	KO_vs_WT	-0.827	0.0469	133.6	5' UTR (NM_011849, exon 1 of 15)	-0.745	1.1e-07	920.7	Repressed	Concordant	Other		
+Hes6	KO_vs_WT	-0.916	0.00869	356.6	intron (NM_001360900, intron 1 of 3)	-0.654	1.18e-09	2096.7	Repressed	Concordant	Other		
+Pfkfb2	KO_vs_WT	-0.949	0.0116	328.2	promoter-TSS (NR_027859)	-0.621	0.00456	155.6	Repressed	Concordant	Other		
+Adrb3	KO_vs_WT	-0.894	0.0102	243.2	Intergenic	-0.669	0.0371	68.4	Repressed	Concordant	Other		
+Limd2	KO_vs_WT	1.014	0.0289	35.5	intron (NM_011947, intron 6 of 15)	0.541	2.39e-07	4805.4	Activated	Concordant	Other		
+Egln3	KO_vs_WT	-1.004	0.009	105.7	Intergenic	-0.55	4.79e-05	1701.1	Repressed	Concordant	Other		
+Dennd2a	KO_vs_WT	0.964	0.0403	38.7	intron (NM_172477, intron 1 of 18)	0.589	6.03e-08	1991.1	Activated	Concordant	Other		
+Palm3	KO_vs_WT	-0.821	0.0211	202.4	intron (NM_028877, intron 1 of 6)	-0.73	1.33e-06	818.1	Repressed	Concordant	Other		
+D930048N14Rik	KO_vs_WT	-0.724	0.0327	110.1	intron (NM_145974, intron 1 of 4)	-0.825	0.00155	188.6	Repressed	Concordant	Other		
+Amotl2	KO_vs_WT	-1.04	0.00268	123.3	Intergenic	-0.506	0.00228	4690.1	Repressed	Concordant	Other	Mechano	
+Snapc2	KO_vs_WT	-0.884	0.0207	268.4	exon (NM_133968, exon 1 of 5)	-0.661	3.61e-06	674.3	Repressed	Concordant	Other		
+Vegfc	KO_vs_WT	0.941	0.019	48.9	Intergenic	0.603	0.0352	96.9	Activated	Concordant	Other		
+Cacnb1	KO_vs_WT	-0.776	0.049	97.4	intron (NM_145121, intron 4 of 13)	-0.762	0.000217	272.5	Repressed	Concordant	Other		
+Nceh1	KO_vs_WT	-1.012	0.0212	38.2	intron (NM_178772, intron 1 of 4)	-0.521	0.000603	405.1	Repressed	Concordant	Other		
+Gli1	KO_vs_WT	-0.872	0.012	125	intron (NM_010296, intron 5 of 12)	-0.657	0.0035	512.9	Repressed	Concordant	Other		
+Kdsr	KO_vs_WT	-1.009	0.000437	491.6	intron (NM_001316750, intron 1 of 8)	-0.519	6.95e-05	1196.3	Repressed	Concordant	Other		
+Spcs1	KO_vs_WT	-0.892	0.00688	271.1	promoter-TSS (NM_026911)	-0.636	1.37e-07	2730.4	Repressed	Concordant	Other		
+Hbegf	KO_vs_WT	-0.884	0.0226	58.4	Intergenic	-0.639	0.00717	174.5	Repressed	Concordant	Other		
+6330403K07Rik	KO_vs_WT	0.826	0.008	146.6	exon (NM_134022, exon 1 of 2)	0.669	0.00511	157.2	Activated	Concordant	Other		
+Qsox1	KO_vs_WT	-0.838	0.0145	314.4	exon (NM_001024945, exon 1 of 12)	-0.656	0.00011	643.7	Repressed	Concordant	Other		
+Cand2	KO_vs_WT	0.949	0.0449	29.1	Intergenic	0.515	2.26e-05	3513.2	Activated	Concordant	Other		
+Lad1	KO_vs_WT	-0.909	0.0379	45.1	Intergenic	-0.543	0.00416	697.9	Repressed	Concordant	Other		
+Stard13	KO_vs_WT	0.802	0.0198	113.1	promoter-TSS (NM_146258)	0.634	0.0152	127.4	Activated	Concordant	Other		
+Sh3d19	KO_vs_WT	-0.883	0.0147	206.4	promoter-TSS (NM_001082414)	-0.534	6.39e-05	1972.1	Repressed	Concordant	Other		
+Mrc2	KO_vs_WT	0.805	0.0111	117.7	intron (NM_008626, intron 15 of 29)	0.604	4.84e-05	1059.5	Activated	Concordant	Other		
+2500002B13Rik	KO_vs_WT	-0.787	0.0394	69	promoter-TSS (NR_126556)	-0.61	0.0194	105.7	Repressed	Concordant	Other		
+Jup	KO_vs_WT	-0.818	0.0164	118.1	intron (NM_010593, intron 1 of 13)	-0.571	2.58e-06	3107.1	Repressed	Concordant	Other		
+Steap3	KO_vs_WT	-0.828	0.00617	176.1	promoter-TSS (NM_133186)	-0.551	0.00251	379.4	Repressed	Concordant	Other		
+Atp6v1h	KO_vs_WT	-0.862	0.00497	228.2	Intergenic	-0.514	7.48e-06	2319.5	Repressed	Concordant	Other		
+Rnf122	KO_vs_WT	0.808	0.0149	138.4	exon (NM_175136, exon 6 of 6)	0.557	2.43e-05	661.4	Activated	Concordant	Other		
+Adam11	KO_vs_WT	0.789	0.0469	56.7	Intergenic	0.574	0.00641	193.4	Activated	Concordant	Other		
+Tgm2	KO_vs_WT	-0.805	0.0177	252.8	Intergenic	-0.554	0.0181	201.6	Repressed	Concordant	Other		
+Atp6ap1	KO_vs_WT	-0.789	0.0462	103.8	promoter-TSS (NM_018794)	-0.568	4e-07	2374.9	Repressed	Concordant	Other		
+Sft2d2	KO_vs_WT	-0.808	0.0234	243.1	non-coding (NR_151712, exon 1 of 9)	-0.532	5.71e-05	1628.6	Repressed	Concordant	Other		
+Acot11	KO_vs_WT	-0.653	0.0458	233.8	Intergenic	-0.682	0.019	77.7	Repressed	Concordant	Other		
+Pm20d1	KO_vs_WT	-0.699	0.0467	142.7	promoter-TSS (NM_178079)	-0.621	0.00438	177.3	Repressed	Concordant	Other		
+Azin2	KO_vs_WT	-0.789	0.0399	51.6	intron (NM_172875, intron 10 of 10)	-0.528	0.00157	455.9	Repressed	Concordant	Other		
+Ercc5	KO_vs_WT	-0.737	0.045	301.8	5' UTR (NM_011729, exon 1 of 15)	-0.58	2.54e-07	1750	Repressed	Concordant	Other		
+Jade1	KO_vs_WT	-0.793	0.033	98	intron (NM_172303, intron 2 of 10)	-0.515	0.000142	6033.9	Repressed	Concordant	Other		
+Tead4	KO_vs_WT	-0.733	0.0434	72.6	intron (NM_011567, intron 1 of 11)	-0.559	0.0124	198.3	Repressed	Concordant	Mechanosensitive	Mechano	
+4930447C04Rik	KO_vs_WT	-0.727	0.019	178.6	Intergenic	-0.565	0.0231	401.5	Repressed	Concordant	Other		
+Msgn1	KO_vs_WT	-1.345	0.00541	32.1	Intergenic	9.001	3.54e-24	220.9	Post-transcriptional	Discordant	Other		
+Peg13	KO_vs_WT	1.286	0.0334	15.5	intron (NM_001164641, intron 17 of 17)	-7.051	9.57e-19	78.1	Primed (open, not expressed)	Discordant	Other		
+Rgs5	KO_vs_WT	-1.026	0.0337	29	Intergenic	6.501	3.33e-14	44.4	Post-transcriptional	Discordant	Other		
+Crh	KO_vs_WT	-1.77	0.00955	18.6	Intergenic	4.525	2.89e-06	14.4	Post-transcriptional	Discordant	Other		
+Wnt5a	KO_vs_WT	-1.188	0.00102	92.5	TTS (NM_009524)	4.555	1.62e-14	588.3	Post-transcriptional	Discordant	Other		
+Amer3	KO_vs_WT	-1.834	9.53e-05	32.8	Intergenic	3.825	4.66e-12	45.6	Post-transcriptional	Discordant	Other		
+Cxcr4	KO_vs_WT	-2.167	2.46e-06	32.4	Intergenic	3.457	2.9e-07	159.7	Post-transcriptional	Discordant	Other		
+4932441J04Rik	KO_vs_WT	-1.881	0.000218	61	Intergenic	3.519	0.000221	11.8	Post-transcriptional	Discordant	Other		
+Adra2a	KO_vs_WT	-1.807	0.00482	24	intron (NM_019658, intron 4 of 8)	3.027	1.62e-14	86.6	Post-transcriptional	Discordant	Other		
+Kif26b	KO_vs_WT	-1.685	9.98e-05	40.4	intron (NM_027188, intron 11 of 11)	3.001	8.08e-08	35.7	Post-transcriptional	Discordant	Other		
+1810041H14Rik	KO_vs_WT	1.416	0.0237	11.9	Intergenic	-3.239	0.00179	10.8	Primed (open, not expressed)	Discordant	Other		
+Dock9	KO_vs_WT	2.957	1.11e-05	15	intron (NM_134074, intron 1 of 52)	-1.678	1.01e-40	1223.2	Primed (open, not expressed)	Discordant	Other		
+Ano3	KO_vs_WT	1.32	0.014	24.1	exon (NM_001378593, exon 59 of 73)	-3.23	9.88e-15	80.7	Primed (open, not expressed)	Discordant	Other		
+Rftn1	KO_vs_WT	-1.472	0.00114	40.2	intron (NM_181397, intron 7 of 9)	2.977	2.42e-48	686.1	Post-transcriptional	Discordant	Other		
+Vwc2	KO_vs_WT	-0.993	0.0169	137.4	Intergenic	3.42	1.7e-05	16.7	Post-transcriptional	Discordant	Other		
+Bmp4	KO_vs_WT	-2.045	7.02e-10	173.4	Intergenic	2.356	2e-35	355.5	Post-transcriptional	Discordant	Other	Stemness	
+Nrp2	KO_vs_WT	-1.759	1.08e-08	181.4	Intergenic	2.616	2.84e-83	1481.6	Post-transcriptional	Discordant	Other		
+Gfra2	KO_vs_WT	-0.873	0.00684	373.2	promoter-TSS (NM_008115)	3.324	3.88e-13	56.3	Post-transcriptional	Discordant	Other		
+Lgals3	KO_vs_WT	-1.768	3.48e-06	64.3	intron (NM_001145953, intron 1 of 5)	2.336	1.34e-28	216	Post-transcriptional	Discordant	Other		
+Tfap2a	KO_vs_WT	-1.213	0.00508	76.7	Intergenic	2.853	2.59e-25	117.1	Post-transcriptional	Discordant	Other		
+Nalcn	KO_vs_WT	2.163	3.11e-10	78	intron (NM_177393, intron 1 of 43)	-1.898	1.4e-07	75.6	Primed (open, not expressed)	Discordant	Other		
+Lzts1	KO_vs_WT	-1.71	1.48e-05	47.7	intron (NM_001370971, intron 1 of 3)	2.274	2.94e-24	357.6	Post-transcriptional	Discordant	Other		
+Gsc	KO_vs_WT	-1.305	0.00236	50.5	Intergenic	2.678	7.19e-07	373.8	Post-transcriptional	Discordant	Other		
+Nupr1	KO_vs_WT	1.122	0.0295	26.1	promoter-TSS (NM_019738)	-2.832	1.18e-08	40.8	Primed (open, not expressed)	Discordant	Other		
+Plbd1	KO_vs_WT	1.599	0.0103	14.5	intron (NM_025806, intron 6 of 10)	-2.332	6.16e-08	375.8	Primed (open, not expressed)	Discordant	Other		
+Chit1	KO_vs_WT	-0.834	0.0398	83.5	Intergenic	3.051	0.0015	8.8	Post-transcriptional	Discordant	Other		
+B930095G15Rik	KO_vs_WT	2.185	5.78e-05	19.2	exon (NM_134082, exon 18 of 27)	-1.699	7.36e-09	83.2	Primed (open, not expressed)	Discordant	Other		
+Prdm14	KO_vs_WT	-1.898	2.75e-09	179.2	Intergenic	1.937	3.79e-08	96	Post-transcriptional	Discordant	Other		
+Prlr	KO_vs_WT	1.708	0.00222	16.6	Intergenic	-2.122	5.75e-12	100.9	Primed (open, not expressed)	Discordant	Other		
+Gata2	KO_vs_WT	-1.075	0.000863	153.5	Intergenic	2.746	1.57e-24	204.3	Post-transcriptional	Discordant	Other		
+En1	KO_vs_WT	-1.355	0.00114	44.6	Intergenic	2.444	2.02e-15	130.7	Post-transcriptional	Discordant	Other		
+Mgll	KO_vs_WT	-1.103	0.047	20.1	Intergenic	2.68	1.64e-08	44	Post-transcriptional	Discordant	Other		
+Hs3st4	KO_vs_WT	1.752	0.044	7.3	Intergenic	-1.934	0.00518	16.1	Primed (open, not expressed)	Discordant	Other		
+Stk24	KO_vs_WT	2.251	0.00022	19.6	Intergenic	-1.419	1.63e-37	4415.3	Primed (open, not expressed)	Discordant	Other		
+Olfml3	KO_vs_WT	-1.143	0.000532	186.1	Intergenic	2.518	0.000392	14.3	Post-transcriptional	Discordant	Other		
+Slco5a1	KO_vs_WT	-1.375	0.0166	41.6	intron (NM_172841, intron 5 of 8)	2.241	9.22e-27	315.3	Post-transcriptional	Discordant	Other		
+Tnfrsf19	KO_vs_WT	-1.036	0.0039	128.2	5' UTR (NM_013869, exon 1 of 10)	2.566	2.22e-61	2149.8	Post-transcriptional	Discordant	Other		
+Tbx3	KO_vs_WT	-1.599	0.000548	31.5	intron (NR_166476, intron 1 of 3)	1.961	1.84e-08	882	Post-transcriptional	Discordant	Other	Stemness;Lineage	
+Scrn1	KO_vs_WT	2.605	5.54e-08	39.1	intron (NM_027268, intron 1 of 7)	-0.947	1.09e-05	248.9	Primed (open, not expressed)	Discordant	Other		
+Dnah6	KO_vs_WT	1.373	0.0154	19.7	Intergenic	-2.175	0.000538	18.4	Primed (open, not expressed)	Discordant	Other		
+Sema3d	KO_vs_WT	-1.698	7.71e-06	82.9	Intergenic	1.834	0.00255	20.1	Post-transcriptional	Discordant	Other		
+Fn1	KO_vs_WT	-1.097	0.00112	131.5	intron (NM_001276413, intron 5 of 43)	2.427	2.71e-85	21452.6	Post-transcriptional	Discordant	Other	ECM	
+Gc	KO_vs_WT	1.496	0.00622	21.6	Intergenic	-2.027	0.0146	10.3	Primed (open, not expressed)	Discordant	Other		
+Six3os1	KO_vs_WT	-1.007	0.00235	84.2	Intergenic	2.514	0.002	12.7	Post-transcriptional	Discordant	Other		
+Gm27239	KO_vs_WT	-1.897	7.64e-06	62.1	Intergenic	1.606	0.038	6.5	Post-transcriptional	Discordant	Other		
+Loxl4	KO_vs_WT	-0.961	0.0327	38.8	Intergenic	2.523	5.14e-09	38.4	Post-transcriptional	Discordant	Other		
+Col13a1	KO_vs_WT	-1.468	3.09e-06	132.5	intron (NM_001304757, intron 2 of 37)	2.009	3.47e-06	41.7	Post-transcriptional	Discordant	Other		
+Cacna1c	KO_vs_WT	-1.88	3.46e-07	111	intron (NM_001256000, intron 5 of 46)	1.592	0.000483	41.4	Post-transcriptional	Discordant	Other		
+Acta2	KO_vs_WT	2.853	3.78e-11	38.2	intron (NM_007392, intron 1 of 8)	-0.606	3.46e-08	7651.5	Primed (open, not expressed)	Discordant	Other		
+Piezo2	KO_vs_WT	-1.483	0.000965	71.4	Intergenic	1.94	3.07e-17	498.4	Post-transcriptional	Discordant	Mechanosensitive	Mechano	
+Wnt7b	KO_vs_WT	1.73	0.00327	20.8	intron (NM_001163633, intron 2 of 3)	-1.688	0.00183	22.9	Primed (open, not expressed)	Discordant	Other		
+Gm27204	KO_vs_WT	-0.845	0.0298	56.5	intron (NM_010890, intron 24 of 28)	2.543	0.000334	15.1	Post-transcriptional	Discordant	Other		
+Sgce	KO_vs_WT	2.783	7.36e-06	21.4	intron (NM_011360, intron 4 of 10)	-0.6	0.000865	500.8	Primed (open, not expressed)	Discordant	Other		
+A330035P11Rik	KO_vs_WT	1.473	0.00515	29.1	Intergenic	-1.909	3.3e-07	60.2	Primed (open, not expressed)	Discordant	Other		
+Heg1	KO_vs_WT	-1.463	0.000569	52.9	intron (NM_001083902, intron 7 of 11)	1.879	4.62e-14	153.2	Post-transcriptional	Discordant	Other		
+Tinagl1	KO_vs_WT	1.103	0.023	40.9	Intergenic	-2.229	0.00343	380	Primed (open, not expressed)	Discordant	Other		
+S100a10	KO_vs_WT	-1.523	0.00145	110.9	Intergenic	1.794	2.93e-09	2572.6	Post-transcriptional	Discordant	Other		
+Tmtc4	KO_vs_WT	1.995	0.00129	13.5	Intergenic	-1.32	1.01e-16	565.5	Primed (open, not expressed)	Discordant	Other		
+Zfp750	KO_vs_WT	1.475	0.0047	23.3	intron (NM_029878, intron 14 of 38)	-1.836	0.000263	35.3	Primed (open, not expressed)	Discordant	Other		
+Cdx4	KO_vs_WT	-1.115	0.0192	93.5	Intergenic	2.164	0.000199	21.8	Post-transcriptional	Discordant	Other		
+Zfp521	KO_vs_WT	-1.979	1.48e-05	51.5	intron (NM_001360804, intron 5 of 7)	1.277	7.4e-21	618.2	Post-transcriptional	Discordant	Other		
+Ism2	KO_vs_WT	-1.048	0.0475	24.9	intron (NM_011479, intron 10 of 11)	2.178	3.3e-13	149	Post-transcriptional	Discordant	Other		
+Slc15a1	KO_vs_WT	0.993	0.0282	35.7	Intergenic	-2.229	9.49e-05	30.6	Primed (open, not expressed)	Discordant	Other		
+Rasgef1a	KO_vs_WT	1.172	0.00112	87.4	Intergenic	-2.049	7.49e-05	30.5	Primed (open, not expressed)	Discordant	Other		
+Edn2	KO_vs_WT	1.331	0.000854	43.5	Intergenic	-1.888	0.0208	10	Primed (open, not expressed)	Discordant	Other		
+Fam83b	KO_vs_WT	2.346	1.17e-06	28.7	Intergenic	-0.869	0.00111	110.5	Primed (open, not expressed)	Discordant	Other		
+Lrp2	KO_vs_WT	1.919	0.000384	18	intron (NM_001081088, intron 1 of 78)	-1.292	2.22e-22	11724.4	Primed (open, not expressed)	Discordant	Other		
+Ache	KO_vs_WT	0.934	0.0242	73.5	Intergenic	-2.274	0.00121	27.4	Primed (open, not expressed)	Discordant	Other		
+Eva1a	KO_vs_WT	1.752	0.00456	14.9	Intergenic	-1.451	9.47e-06	114.7	Primed (open, not expressed)	Discordant	Other		
+Kcnf1	KO_vs_WT	-2.133	1.83e-07	69.3	Intergenic	1.057	0.0214	28.2	Post-transcriptional	Discordant	Other		
+Ptgs2	KO_vs_WT	-0.966	0.0153	110	Intergenic	2.212	2.33e-05	29.9	Post-transcriptional	Discordant	Other		
+Gbx2	KO_vs_WT	-1.359	6.25e-06	224.9	intron (NM_178119, intron 16 of 17)	1.814	2.22e-13	227.6	Post-transcriptional	Discordant	Other		
+Cdh20	KO_vs_WT	-0.962	0.0102	98.5	Intergenic	2.196	6.72e-05	28.8	Post-transcriptional	Discordant	Other		
+Gtf2a1l	KO_vs_WT	0.707	0.0389	178.6	intron (NM_023630, intron 6 of 8)	-2.437	0.00349	14.2	Primed (open, not expressed)	Discordant	Other		
+Kctd1	KO_vs_WT	-1.582	0.00114	29	intron (NR_045372, intron 4 of 4)	1.531	3.37e-06	84.1	Post-transcriptional	Discordant	Other		
+Col3a1	KO_vs_WT	-1.295	0.000499	93.8	Intergenic	1.817	0.0031	19.3	Post-transcriptional	Discordant	Other		
+Cubn	KO_vs_WT	1.617	0.0262	9.8	TTS (NM_010067)	-1.473	1.06e-06	5564.5	Primed (open, not expressed)	Discordant	Other		
+Pcca	KO_vs_WT	1.816	5.6e-06	43.8	Intergenic	-1.263	1.53e-26	1262.7	Primed (open, not expressed)	Discordant	Other		
+Cbln4	KO_vs_WT	1.528	0.00153	33.7	Intergenic	-1.54	0.00408	34.5	Primed (open, not expressed)	Discordant	Other		
+Fgfr4	KO_vs_WT	1.25	0.0141	27.2	intron (NM_008011, intron 7 of 17)	-1.816	4.14e-09	119.8	Primed (open, not expressed)	Discordant	Other		
+Popdc3	KO_vs_WT	-1.469	0.00436	42.2	Intergenic	1.588	0.00693	15.3	Post-transcriptional	Discordant	Other		
+Smad6	KO_vs_WT	-1.288	0.00994	31.5	intron (NM_008542, intron 3 of 3)	1.765	5.33e-17	516.3	Post-transcriptional	Discordant	Other		
+Maf	KO_vs_WT	2.328	1.25e-06	26.6	Intergenic	-0.71	0.0253	154.3	Primed (open, not expressed)	Discordant	Other		
+Ugt8a	KO_vs_WT	1.976	1.53e-05	32.7	Intergenic	-1.044	7.31e-09	360.8	Primed (open, not expressed)	Discordant	Other		
+Dnah10	KO_vs_WT	1.091	0.0381	20.7	exon (NM_019536, exon 13 of 79)	-1.925	0.00733	12.9	Primed (open, not expressed)	Discordant	Other		
+Tmem114	KO_vs_WT	-1.474	0.00485	23.2	Intergenic	1.535	0.0171	16.5	Post-transcriptional	Discordant	Other		
+Fgf14	KO_vs_WT	1.768	4.43e-10	182.3	promoter-TSS (NM_010201)	-1.232	0.000557	79.7	Primed (open, not expressed)	Discordant	Other		
+Eps8	KO_vs_WT	1.929	4.15e-08	65.7	intron (NM_007945, intron 18 of 21)	-1.049	1.19e-20	1131	Primed (open, not expressed)	Discordant	Other		
+Ctsh	KO_vs_WT	1.666	0.00807	13	exon (NM_011245, exon 15 of 27)	-1.277	0.0017	1679.6	Primed (open, not expressed)	Discordant	Other		
+Hsf4	KO_vs_WT	0.9	0.011	120.3	exon (NM_001256042, exon 3 of 13)	-2.035	9.24e-05	29.5	Primed (open, not expressed)	Discordant	Other		
+Bcas1	KO_vs_WT	1.935	0.000154	20.6	intron (NM_029815, intron 4 of 12)	-0.991	0.00798	49.4	Primed (open, not expressed)	Discordant	Other		
+Gpx2	KO_vs_WT	1.577	0.0342	11.4	intron (NR_154884, intron 2 of 2)	-1.348	0.00914	25.6	Primed (open, not expressed)	Discordant	Other		
+Col11a1	KO_vs_WT	-1.988	0.00337	15.6	Intergenic	0.927	2.99e-05	151.8	Post-transcriptional	Discordant	Other		
+Lypd6b	KO_vs_WT	1.838	0.00356	14.8	intron (NM_027990, intron 4 of 9)	-1.054	2.26e-05	142.2	Primed (open, not expressed)	Discordant	Other		
+Sp5	KO_vs_WT	-0.806	0.0233	97.7	intron (NM_177376, intron 30 of 34)	2.085	0.000851	2112.4	Post-transcriptional	Discordant	Other		
+Nhsl1	KO_vs_WT	-1.991	0.000114	24.2	intron (NM_173390, intron 3 of 6)	0.891	1.59e-06	576.8	Post-transcriptional	Discordant	Other		
+Arhgef38	KO_vs_WT	1.382	0.000438	57.4	promoter-TSS (NM_001368752)	-1.496	0.0153	14	Primed (open, not expressed)	Discordant	Other		
+Fezf2	KO_vs_WT	-1.068	0.0413	25.9	Intergenic	1.802	0.0154	10.2	Post-transcriptional	Discordant	Other		
+Syne1	KO_vs_WT	2.014	0.0122	9.3	intron (NM_001347711, intron 94 of 145)	-0.842	0.00666	84.5	Primed (open, not expressed)	Discordant	Mechanosensitive		
+Npbwr1	KO_vs_WT	-1.153	0.0133	31.8	Intergenic	1.702	0.0338	5	Post-transcriptional	Discordant	Other		
+Ggact	KO_vs_WT	1.078	0.0061	140.9	promoter-TSS (NM_145466)	-1.766	6.9e-10	165.9	Primed (open, not expressed)	Discordant	Other		
+Prrg4	KO_vs_WT	1.466	0.0407	10.9	Intergenic	-1.373	1.31e-18	597.7	Primed (open, not expressed)	Discordant	Other		
+Btn2a2	KO_vs_WT	-0.886	0.0395	57.6	Intergenic	1.952	0.000337	28.8	Post-transcriptional	Discordant	Other		
+Atp2c2	KO_vs_WT	1.703	0.00033	27.9	intron (NM_023395, intron 6 of 6)	-1.122	0.026	20.1	Primed (open, not expressed)	Discordant	Other		
+Gem	KO_vs_WT	-1.628	0.000476	57.9	Intergenic	1.188	0.000624	83.5	Post-transcriptional	Discordant	Other		
+Vash1	KO_vs_WT	-1.572	0.0023	28	Intergenic	1.243	3.59e-07	152.1	Post-transcriptional	Discordant	Other		
+Slc38a6	KO_vs_WT	1.821	0.0364	8.1	intron (NM_001037717, intron 8 of 15)	-0.993	5e-09	291.3	Primed (open, not expressed)	Discordant	Other		
+Neurod1	KO_vs_WT	0.989	0.0123	87	Intergenic	-1.824	2.03e-07	72.8	Primed (open, not expressed)	Discordant	Other		
+Crispld1	KO_vs_WT	-1.486	0.00257	32	Intergenic	1.327	3.31e-10	277.9	Post-transcriptional	Discordant	Other		
+Epha7	KO_vs_WT	-1.579	0.00805	16	Intergenic	1.23	3.91e-14	294	Post-transcriptional	Discordant	Other		
+Reln	KO_vs_WT	-1.973	0.00157	32.7	Intergenic	0.834	0.00238	151.6	Post-transcriptional	Discordant	Other		
+Prox1	KO_vs_WT	-1.719	0.000101	38.4	intron (NM_001360827, intron 4 of 4)	1.075	1.54e-05	193.4	Post-transcriptional	Discordant	Other		
+Farp1	KO_vs_WT	1.88	0.00413	11.5	intron (NM_134082, intron 1 of 26)	-0.907	1.89e-14	1976.9	Primed (open, not expressed)	Discordant	Other		
+Cyp39a1	KO_vs_WT	-2.017	4.83e-05	29.9	intron (NM_018887, intron 7 of 11)	0.765	6.47e-05	258.9	Post-transcriptional	Discordant	Other		
+BC034090	KO_vs_WT	-1.187	0.000325	105.8	intron (NM_001370865, intron 3 of 9)	1.589	4.55e-14	225.4	Post-transcriptional	Discordant	Other		
+Platr27	KO_vs_WT	1.789	0.00343	14	Intergenic	-0.983	0.0422	23.2	Primed (open, not expressed)	Discordant	Other		
+Cyb5r2	KO_vs_WT	0.956	0.00246	155.9	intron (NM_177216, intron 1 of 8)	-1.803	0.00197	21.3	Primed (open, not expressed)	Discordant	Other		
+Calcrl	KO_vs_WT	-1.297	0.00952	28.1	Intergenic	1.461	0.00266	30	Post-transcriptional	Discordant	Other		
+Nfib	KO_vs_WT	-1.478	0.00348	34.6	intron (NM_008687, intron 8 of 8)	1.277	7.33e-10	278.4	Post-transcriptional	Discordant	Other		
+H2-M5	KO_vs_WT	-1.237	0.000374	173.7	non-coding (NR_160897, exon 1 of 6)	1.514	6.31e-05	69.5	Post-transcriptional	Discordant	Other		
+Cdh3	KO_vs_WT	1.498	0.00124	38.5	exon (NM_007665, exon 7 of 16)	-1.247	2.53e-16	1284.7	Primed (open, not expressed)	Discordant	Other		
+Irx5	KO_vs_WT	-1.309	0.0213	24.3	Intergenic	1.425	4.55e-06	137.5	Post-transcriptional	Discordant	Other		
+Zscan2	KO_vs_WT	-1.628	0.0166	16	Intergenic	1.102	0.000284	113.8	Post-transcriptional	Discordant	Other		
+Col14a1	KO_vs_WT	-1.445	0.00646	29.9	Intergenic	1.28	0.00134	49.5	Post-transcriptional	Discordant	Other		
+Fzd3	KO_vs_WT	-1.999	0.000349	51.5	intron (NM_021458, intron 2 of 6)	0.72	6.83e-06	495.4	Post-transcriptional	Discordant	Other		
+Spon1	KO_vs_WT	1.933	2.36e-05	28.5	intron (NM_145584, intron 5 of 15)	-0.784	9.07e-09	1160.1	Primed (open, not expressed)	Discordant	Other		
+Mkrn2os	KO_vs_WT	0.984	0.0339	40.5	TTS (NM_001101431)	-1.718	0.000177	45.5	Primed (open, not expressed)	Discordant	Other		
+Zeb1	KO_vs_WT	-1.361	0.00928	25.9	intron (NM_001360981, intron 3 of 8)	1.335	1.33e-12	282.7	Post-transcriptional	Discordant	Other		
+Zfp709	KO_vs_WT	1.875	0.00634	12	Intergenic	-0.819	0.000933	147.8	Primed (open, not expressed)	Discordant	Other		
+Stk31	KO_vs_WT	1.669	0.0103	16.4	Intergenic	-1.019	0.000433	113.2	Primed (open, not expressed)	Discordant	Other		
+Plagl1	KO_vs_WT	1.891	1.81e-05	87.6	promoter-TSS (NR_131912)	-0.791	0.00141	220.3	Primed (open, not expressed)	Discordant	Other		
+Igfbp3	KO_vs_WT	-1.496	0.00135	46.2	Intergenic	1.177	0.000521	2604.9	Post-transcriptional	Discordant	Other		
+Gdf10	KO_vs_WT	-0.79	0.0498	149.6	promoter-TSS (NM_145741)	1.882	0.00599	11.6	Post-transcriptional	Discordant	Other		
+Nuak1	KO_vs_WT	-1.216	0.000349	103.8	intron (NM_001004363, intron 1 of 6)	1.456	5.49e-15	654.6	Post-transcriptional	Discordant	Other		
+Abcg1	KO_vs_WT	1.738	0.00165	18.4	Intergenic	-0.93	5.21e-06	372.9	Primed (open, not expressed)	Discordant	Other		
+Sox11	KO_vs_WT	-1.857	9.22e-05	32.9	Intergenic	0.803	4.51e-13	4521	Post-transcriptional	Discordant	Other		
+Ptprt	KO_vs_WT	-1.994	9.32e-07	53.1	intron (NM_021464, intron 1 of 29)	0.663	0.00212	161.8	Post-transcriptional	Discordant	Other		
+Dlg2	KO_vs_WT	1.281	0.000352	69.9	intron (NM_011807, intron 2 of 22)	-1.375	0.00156	36.9	Primed (open, not expressed)	Discordant	Other		
+Mfap3l	KO_vs_WT	1.689	0.000992	23.5	Intergenic	-0.961	1.96e-08	551.3	Primed (open, not expressed)	Discordant	Other		
+Trpv3	KO_vs_WT	0.933	0.00392	133.5	exon (NM_145099, exon 7 of 18)	-1.711	0.0342	6.3	Primed (open, not expressed)	Discordant	Other		
+Scube2	KO_vs_WT	0.941	0.0387	33.8	intron (NM_020052, intron 3 of 21)	-1.699	2.22e-07	93.9	Primed (open, not expressed)	Discordant	Other		
+Adk	KO_vs_WT	1.54	0.0241	11	intron (NM_134079, intron 3 of 10)	-1.095	6.68e-36	6775.9	Primed (open, not expressed)	Discordant	Other		
+Eda2r	KO_vs_WT	1.26	0.0308	18.8	Intergenic	-1.372	8.93e-19	1435.6	Primed (open, not expressed)	Discordant	Other		
+Cpa2	KO_vs_WT	1.251	0.0289	18.8	exon (NM_001024698, exon 8 of 11)	-1.378	1.13e-05	88.5	Primed (open, not expressed)	Discordant	Other		
+Tmem163	KO_vs_WT	-1.721	0.000216	40.7	intron (NM_028135, intron 6 of 7)	0.907	0.00713	58.1	Post-transcriptional	Discordant	Other		
+B3gnt2	KO_vs_WT	1.801	0.00493	13.5	Intergenic	-0.823	0.0435	38.8	Primed (open, not expressed)	Discordant	Other		
+Bambi	KO_vs_WT	-1.457	0.00266	49.1	Intergenic	1.166	1.55e-10	870	Post-transcriptional	Discordant	Other		
+Foxi3	KO_vs_WT	2.093	0.000569	18.1	Intergenic	-0.525	0.00487	729.5	Primed (open, not expressed)	Discordant	Other		
+Amer2	KO_vs_WT	-0.886	0.0256	161	exon (NM_001164705, exon 1 of 2)	1.73	3.07e-05	50.3	Post-transcriptional	Discordant	Other		
+Dpysl4	KO_vs_WT	-0.887	0.0229	86	intron (NM_028708, intron 19 of 19)	1.725	2e-07	102.3	Post-transcriptional	Discordant	Other		
+Myl3	KO_vs_WT	1.491	0.00322	37.9	promoter-TSS (NM_010859)	-1.114	2.11e-08	208.3	Primed (open, not expressed)	Discordant	Other		
+Ctnnd2	KO_vs_WT	-1.735	0.00372	27.2	Intergenic	0.867	1.68e-05	246.9	Post-transcriptional	Discordant	Other		
+Habp2	KO_vs_WT	1.274	0.00576	27.1	Intergenic	-1.326	2.06e-06	118.3	Primed (open, not expressed)	Discordant	Other		
+Hmcn1	KO_vs_WT	-1.546	0.00721	21.1	Intergenic	1.044	2.44e-07	195.5	Post-transcriptional	Discordant	Other		
+Galnt6	KO_vs_WT	1.067	0.0082	79.6	promoter-TSS (NM_001161767)	-1.519	0.000284	66.9	Primed (open, not expressed)	Discordant	Other		
+Ror2	KO_vs_WT	-1.186	4.87e-05	144.6	intron (NM_013846, intron 1 of 8)	1.399	4.37e-14	707.1	Post-transcriptional	Discordant	Other		
+Palld	KO_vs_WT	2.045	5.81e-08	58.9	intron (NM_001293772, intron 10 of 21)	-0.535	0.000914	996.9	Primed (open, not expressed)	Discordant	Other		
+Clybl	KO_vs_WT	0.766	0.0251	244.8	promoter-TSS (NM_029556)	-1.813	9.9e-34	1389.5	Primed (open, not expressed)	Discordant	Other		
+2610528J11Rik	KO_vs_WT	1.17	0.00141	56.5	intron (NM_025572, intron 1 of 2)	-1.399	3.37e-09	226.9	Primed (open, not expressed)	Discordant	Other		
+Tmem184a	KO_vs_WT	1.342	0.00737	35.2	promoter-TSS (NM_144914)	-1.227	2.76e-06	129.9	Primed (open, not expressed)	Discordant	Other		
+Pdgfrl	KO_vs_WT	-0.815	0.014	258.1	intron (NM_026840, intron 2 of 5)	1.742	1.28e-27	348.3	Post-transcriptional	Discordant	Other		
+Dpysl2	KO_vs_WT	-1.977	1.34e-08	72.6	intron (NM_009955, intron 3 of 13)	0.568	6.06e-06	743.8	Post-transcriptional	Discordant	Other		
+Prss8	KO_vs_WT	1.578	0.000948	25.9	TTS (NM_133351)	-0.964	3.47e-11	573.4	Primed (open, not expressed)	Discordant	Other		
+Arhgef26	KO_vs_WT	-1.026	0.0222	70.2	Intergenic	1.514	1.44e-10	369.1	Post-transcriptional	Discordant	Other		
+Ackr3	KO_vs_WT	-1.461	0.000179	65.8	Intergenic	1.075	0.000245	136.3	Post-transcriptional	Discordant	Other		
+Plxna2	KO_vs_WT	-1.413	0.00178	34.8	Intergenic	1.12	0.00654	503.2	Post-transcriptional	Discordant	Other		
+Triml1	KO_vs_WT	1.83	3.14e-05	33.9	Intergenic	-0.7	0.00726	154.1	Primed (open, not expressed)	Discordant	Other		
+Tspan9	KO_vs_WT	1.942	3.81e-05	26.5	intron (NM_001379133, intron 1 of 9)	-0.575	0.000226	1169.3	Primed (open, not expressed)	Discordant	Other		
+Car4	KO_vs_WT	1.657	0.000994	22.9	intron (NM_007607, intron 1 of 7)	-0.859	1.2e-07	2629	Primed (open, not expressed)	Discordant	Other		
+Car7	KO_vs_WT	1.241	0.0228	20.8	TTS (NM_001301165)	-1.272	0.000229	90.9	Primed (open, not expressed)	Discordant	Other		
+Nrxn1	KO_vs_WT	-1.448	0.000199	65.6	Intergenic	1.05	0.00585	49.6	Post-transcriptional	Discordant	Other		
+Pou2f3	KO_vs_WT	1.237	0.0255	19.9	intron (NM_011139, intron 2 of 12)	-1.26	0.0266	18.7	Primed (open, not expressed)	Discordant	Other		
+Cftr	KO_vs_WT	1.635	0.00143	22.1	intron (NM_021050, intron 4 of 26)	-0.854	0.0302	52	Primed (open, not expressed)	Discordant	Other		
+Samd9l	KO_vs_WT	-1.276	0.027	18.9	Intergenic	1.213	0.000944	56.2	Post-transcriptional	Discordant	Other		
+Snca	KO_vs_WT	1.853	1.96e-05	59.3	Intergenic	-0.63	0.0452	86.7	Primed (open, not expressed)	Discordant	Other		
+Wnt6	KO_vs_WT	-1.648	5.08e-05	48.8	intron (NM_009526, intron 1 of 3)	0.832	0.0198	103.1	Post-transcriptional	Discordant	Other		
+Cldn4	KO_vs_WT	0.806	0.0284	69.8	Intergenic	-1.673	1.12e-43	1065.7	Primed (open, not expressed)	Discordant	Other		
+Dtna	KO_vs_WT	1.611	0.0102	13.7	promoter-TSS (NM_001285807)	-0.866	5.88e-05	292.7	Primed (open, not expressed)	Discordant	Other		
+Cpeb2	KO_vs_WT	1.163	0.0118	62.6	Intergenic	-1.311	7.06e-09	242.5	Primed (open, not expressed)	Discordant	Other		
+Rbms1	KO_vs_WT	-1.879	1.11e-08	151.6	intron (NM_020296, intron 1 of 13)	0.591	2.35e-08	1931.7	Post-transcriptional	Discordant	Other		
+Slc15a2	KO_vs_WT	-1.865	0.000146	41.1	Intergenic	0.605	0.000139	512.9	Post-transcriptional	Discordant	Other		
+Hes1	KO_vs_WT	-1.262	0.00187	45.9	Intergenic	1.193	3.01e-22	1697.4	Post-transcriptional	Discordant	Other		
+Myo6	KO_vs_WT	1.013	0.0493	31.2	intron (NM_001039546, intron 1 of 32)	-1.439	3.51e-30	1528.4	Primed (open, not expressed)	Discordant	Other		
+Psat1	KO_vs_WT	-1.933	3.7e-07	55.6	Intergenic	0.512	3.68e-05	9544.7	Post-transcriptional	Discordant	Other		
+Atp1a2	KO_vs_WT	-1.235	0.0135	32.9	intron (NM_178405, intron 13 of 22)	1.207	3.35e-09	223.4	Post-transcriptional	Discordant	Other		
+Podxl	KO_vs_WT	1.76	0.000156	30.2	intron (NM_013791, intron 12 of 17)	-0.681	2.87e-06	10135.1	Primed (open, not expressed)	Discordant	Other		
+Tgfbi	KO_vs_WT	-1.592	0.00352	26.2	intron (NR_155548, intron 2 of 16)	0.848	0.0137	85.4	Post-transcriptional	Discordant	Other		
+Dusp6	KO_vs_WT	-1.149	0.00207	63.8	Intergenic	1.29	7.22e-23	5028.9	Post-transcriptional	Discordant	Other		
+Mir124a-1hg	KO_vs_WT	-1.23	0.000157	109.7	Intergenic	1.203	0.0357	35.1	Post-transcriptional	Discordant	Other		
+Pdzk1	KO_vs_WT	1.132	0.0336	23.9	intron (NM_001146001, intron 1 of 8)	-1.298	5.5e-08	140.6	Primed (open, not expressed)	Discordant	Other		
+Gnb4	KO_vs_WT	-1.337	0.0111	27.9	Intergenic	1.086	4.24e-15	734.7	Post-transcriptional	Discordant	Other		
+Snai3	KO_vs_WT	1.07	0.0152	45.7	Intergenic	-1.331	7.22e-08	114.5	Primed (open, not expressed)	Discordant	Other		
+B4galnt2	KO_vs_WT	1.11	0.046	19.6	Intergenic	-1.287	0.000152	83.3	Primed (open, not expressed)	Discordant	Other		
+Gm5141	KO_vs_WT	-1.466	0.00263	36.6	Intergenic	0.93	0.0119	77.1	Post-transcriptional	Discordant	Other		
+Alox5	KO_vs_WT	1.178	0.000525	102.7	exon (NM_009662, exon 1 of 14)	-1.215	8.6e-08	144.4	Primed (open, not expressed)	Discordant	Other		
+Gsn	KO_vs_WT	1.412	0.0172	15.9	Intergenic	-0.973	0.00366	708.6	Primed (open, not expressed)	Discordant	Other		
+Dpep3	KO_vs_WT	1.128	0.0318	23.5	exon (NM_176913, exon 11 of 12)	-1.243	0.0466	11.1	Primed (open, not expressed)	Discordant	Other		
+Mfap5	KO_vs_WT	1.129	0.000677	100.9	Intergenic	-1.234	0.0276	16.2	Primed (open, not expressed)	Discordant	Other		
+Eno2	KO_vs_WT	1.099	0.000149	238.5	intron (NM_001302642, intron 1 of 9)	-1.26	3.05e-07	186.9	Primed (open, not expressed)	Discordant	Other		
+Pik3c2b	KO_vs_WT	-1.172	0.000287	114.6	intron (NM_001099276, intron 12 of 32)	1.184	6.19e-09	277.6	Post-transcriptional	Discordant	Other		
+Gabrg3	KO_vs_WT	1.622	0.0186	16.1	intron (NM_008074, intron 3 of 9)	-0.727	0.023	63.8	Primed (open, not expressed)	Discordant	Other		
+Pdgfc	KO_vs_WT	-1.685	0.00111	55.9	Intergenic	0.647	0.00499	193.2	Post-transcriptional	Discordant	Other		
+Ncam1	KO_vs_WT	-1.181	0.00187	64.3	intron (NM_010875, intron 1 of 15)	1.146	9.45e-06	185.2	Post-transcriptional	Discordant	Other		
+Phc2	KO_vs_WT	-1.34	0.00303	37.6	intron (NM_001195130, intron 1 of 14)	0.987	9.24e-14	2382.3	Post-transcriptional	Discordant	Other		
+Kdm4c	KO_vs_WT	1.621	0.00213	23.6	Intergenic	-0.705	6.17e-09	2428.7	Primed (open, not expressed)	Discordant	Other		
+Dppa3	KO_vs_WT	1.334	0.0192	16.5	Intergenic	-0.991	6.01e-05	133.5	Primed (open, not expressed)	Discordant	Other	Stemness	
+Dnah8	KO_vs_WT	-1.337	0.0157	19.9	promoter-TSS (NR_045287)	0.987	2.34e-05	427.8	Post-transcriptional	Discordant	Other		
+Cyyr1	KO_vs_WT	1.755	0.00138	21.6	intron (NM_144853, intron 1 of 3)	-0.567	0.014	176.4	Primed (open, not expressed)	Discordant	Other		
+Ctsd	KO_vs_WT	1.689	0.00105	20.2	Intergenic	-0.63	1.62e-07	8696.3	Primed (open, not expressed)	Discordant	Other		
+Zyg11a	KO_vs_WT	-1.237	0.0434	19.7	intron (NM_001167936, intron 6 of 13)	1.081	2.86e-05	160.5	Post-transcriptional	Discordant	Other		
+Slc43a2	KO_vs_WT	1.445	0.0072	23.1	exon (NM_001004157, exon 11 of 11)	-0.865	8.37e-11	731.1	Primed (open, not expressed)	Discordant	Other		
+Gli2	KO_vs_WT	-1.627	7.65e-08	366.8	Intergenic	0.68	3.19e-05	1134.2	Post-transcriptional	Discordant	Other		
+Prep	KO_vs_WT	-1.789	0.00201	26.5	Intergenic	0.518	4.17e-05	3788	Post-transcriptional	Discordant	Other		
+Zic5	KO_vs_WT	1.12	0.000566	85.8	Intergenic	-1.177	8.43e-23	3114.6	Primed (open, not expressed)	Discordant	Other		
+Far2	KO_vs_WT	1.207	0.000239	135.4	promoter-TSS (NM_178797)	-1.088	5.53e-05	161.7	Primed (open, not expressed)	Discordant	Other		
+Rpph1	KO_vs_WT	-1.26	3.31e-05	377.4	promoter-TSS (NR_002142)	1.032	0.0427	114.3	Post-transcriptional	Discordant	Other		
+Chd9	KO_vs_WT	1.416	0.00231	28.1	intron (NM_177224, intron 2 of 39)	-0.874	1.67e-11	3470.7	Primed (open, not expressed)	Discordant	Other		
+Pde10a	KO_vs_WT	-1.084	0.0342	32.4	intron (NM_001290707, intron 1 of 22)	1.204	1.44e-07	188.4	Post-transcriptional	Discordant	Other		
+Dab2	KO_vs_WT	1.212	0.00234	81.9	Intergenic	-1.072	8.87e-05	4122	Primed (open, not expressed)	Discordant	Other		
+Synj2	KO_vs_WT	1.369	0.0167	18	intron (NM_001357667, intron 12 of 24)	-0.911	0.000364	146.5	Primed (open, not expressed)	Discordant	Other		
+She	KO_vs_WT	-1.555	7.32e-06	78.8	intron (NM_172530, intron 2 of 5)	0.725	0.00673	152	Post-transcriptional	Discordant	Other		
+Pdk4	KO_vs_WT	1.012	0.0338	31.5	Intergenic	-1.251	3.54e-05	78.6	Primed (open, not expressed)	Discordant	Other		
+Dock4	KO_vs_WT	-1.588	0.000251	50.2	intron (NM_172803, intron 8 of 52)	0.668	0.00511	198.2	Post-transcriptional	Discordant	Other		
+Mansc1	KO_vs_WT	0.895	0.0469	31.3	intron (NM_026345, intron 2 of 3)	-1.361	0.00116	42.4	Primed (open, not expressed)	Discordant	Other		
+Ddit4	KO_vs_WT	1.683	0.000228	27.1	Intergenic	-0.572	0.000113	5842.4	Primed (open, not expressed)	Discordant	Other		
+Tmem47	KO_vs_WT	-1.568	5.5e-05	52.2	Intergenic	0.68	4.6e-09	1398.6	Post-transcriptional	Discordant	Other		
+Snx20	KO_vs_WT	1.091	0.00532	52.7	Intergenic	-1.156	0.0216	24.2	Primed (open, not expressed)	Discordant	Other		
+Rasd2	KO_vs_WT	1.123	0.00116	91.7	Intergenic	-1.121	6.51e-11	335	Primed (open, not expressed)	Discordant	Other		
+Kif5c	KO_vs_WT	1.722	0.00285	16.9	intron (NM_008449, intron 8 of 25)	-0.521	5.23e-06	1234.9	Primed (open, not expressed)	Discordant	Other		
+Aff3	KO_vs_WT	1.649	0.00686	20.7	intron (NM_001290814, intron 1 of 21)	-0.591	1.84e-05	1029.1	Primed (open, not expressed)	Discordant	Other		
+Gpr19	KO_vs_WT	1.31	0.0018	37.3	promoter-TSS (NM_001362052)	-0.926	1.71e-09	887.2	Primed (open, not expressed)	Discordant	Other		
+Dusp26	KO_vs_WT	1.061	0.0251	27.6	Intergenic	-1.171	0.000196	73.4	Primed (open, not expressed)	Discordant	Other		
+Tmeff2	KO_vs_WT	1.173	0.0498	18	Intergenic	-1.054	0.00479	48.1	Primed (open, not expressed)	Discordant	Other		
+Tbx20	KO_vs_WT	-0.881	0.0219	90.6	Intergenic	1.326	0.000193	76.7	Post-transcriptional	Discordant	Other		
+Rbl2	KO_vs_WT	1.453	0.0101	18.5	intron (NM_001310530, intron 36 of 37)	-0.74	0.00181	134	Primed (open, not expressed)	Discordant	Other		
+Sox13	KO_vs_WT	-1.264	1.64e-05	183.9	Intergenic	0.928	1.08e-14	1504	Post-transcriptional	Discordant	Other		
+Kcnq3	KO_vs_WT	1.434	0.00893	19.4	intron (NM_152923, intron 1 of 14)	-0.747	0.000194	263.7	Primed (open, not expressed)	Discordant	Other		
+Nptxr	KO_vs_WT	1.348	0.0403	18.7	intron (NM_001013360, intron 4 of 7)	-0.83	2.05e-05	385	Primed (open, not expressed)	Discordant	Other		
+Ptprj	KO_vs_WT	-1.608	0.000909	35.5	intron (NM_001135657, intron 6 of 25)	0.569	0.00156	446.7	Post-transcriptional	Discordant	Other		
+Hrk	KO_vs_WT	1.048	0.0132	40.6	intron (NM_007545, intron 1 of 1)	-1.127	0.000296	71.9	Primed (open, not expressed)	Discordant	Other		
+Aoah	KO_vs_WT	1.155	0.0119	30	Intergenic	-1.016	0.0128	44.8	Primed (open, not expressed)	Discordant	Other		
+Echdc2	KO_vs_WT	-1.532	0.0277	17.4	Intergenic	0.636	1.99e-08	1196	Post-transcriptional	Discordant	Other		
+Fam171b	KO_vs_WT	1.65	0.000507	25.6	intron (NM_175514, intron 1 of 7)	-0.517	0.00119	614.4	Primed (open, not expressed)	Discordant	Other		
+Gm3629	KO_vs_WT	1.054	0.041	448.4	Intergenic	-1.11	0.000145	79.2	Primed (open, not expressed)	Discordant	Other		
+Amigo2	KO_vs_WT	-1.224	0.0105	30.5	intron (NM_172293, intron 3 of 5)	0.935	3.6e-06	220.8	Post-transcriptional	Discordant	Other		
+Irf2	KO_vs_WT	-0.858	0.0265	63.8	intron (NR_152560, intron 7 of 7)	1.297	0.00136	70.5	Post-transcriptional	Discordant	Other		
+Sh2d4a	KO_vs_WT	1.248	0.0355	18.2	Intergenic	-0.906	0.0342	28.3	Primed (open, not expressed)	Discordant	Other		
+Anks1b	KO_vs_WT	1.208	0.00142	89.4	intron (NM_001359241, intron 17 of 25)	-0.944	0.0368	26.1	Primed (open, not expressed)	Discordant	Other		
+Mest	KO_vs_WT	0.825	0.0491	67.9	promoter-TSS (NM_001252293)	-1.321	2.79e-26	4684.9	Primed (open, not expressed)	Discordant	Other		
+Prph	KO_vs_WT	0.982	0.0318	40	intron (NM_013639, intron 4 of 7)	-1.162	1.48e-07	187.3	Primed (open, not expressed)	Discordant	Other		
+Grb10	KO_vs_WT	1.146	0.0401	18.1	intron (NM_001370603, intron 1 of 17)	-0.988	1.25e-11	4015.1	Primed (open, not expressed)	Discordant	Other		
+Enpp5	KO_vs_WT	1.237	0.0435	14.1	TTS (NM_001329621)	-0.888	6.98e-05	330.1	Primed (open, not expressed)	Discordant	Other		
+Cldn6	KO_vs_WT	1.089	0.0131	36.6	intron (NM_018777, intron 1 of 2)	-1.02	3.18e-15	5969.8	Primed (open, not expressed)	Discordant	Other		
+Dnajc15	KO_vs_WT	-1.593	0.000952	30.3	intron (NM_025384, intron 3 of 5)	0.513	0.00693	816.8	Post-transcriptional	Discordant	Other		
+Sox1	KO_vs_WT	-1.133	0.0134	32.6	Intergenic	0.962	0.0244	467.8	Post-transcriptional	Discordant	Other		
+Vgll3	KO_vs_WT	1.159	0.0301	22.5	exon (NM_001368761, exon 3 of 4)	-0.924	0.0265	43.5	Primed (open, not expressed)	Discordant	Other		
+Map2k6	KO_vs_WT	-1.487	4.23e-05	62.7	Intergenic	0.586	3.2e-05	548.3	Post-transcriptional	Discordant	Other		
+Slc45a4	KO_vs_WT	1.345	0.0165	18.4	intron (NM_001033219, intron 1 of 7)	-0.724	4.58e-08	1921.3	Primed (open, not expressed)	Discordant	Other		
+Pbx1	KO_vs_WT	-1.545	3.7e-06	101.9	intron (NM_183355, intron 2 of 8)	0.52	2.45e-08	3718.9	Post-transcriptional	Discordant	Other		
+Cotl1	KO_vs_WT	1.037	0.0201	51.9	Intergenic	-1.02	7.61e-15	3030.1	Primed (open, not expressed)	Discordant	Other		
+Glp1r	KO_vs_WT	1.315	0.0025	31.2	intron (NM_013811, intron 88 of 92)	-0.738	0.0355	41.6	Primed (open, not expressed)	Discordant	Other		
+Sec14l4	KO_vs_WT	1.33	0.0183	19.2	Intergenic	-0.722	0.0271	79	Primed (open, not expressed)	Discordant	Other		
+D16Ertd472e	KO_vs_WT	-1.54	0.000175	43.9	Intergenic	0.511	0.00918	236.6	Post-transcriptional	Discordant	Other		
+Fbxo15	KO_vs_WT	1.363	0.00144	30.4	Intergenic	-0.683	1.07e-06	597.9	Primed (open, not expressed)	Discordant	Other		
+Slc28a1	KO_vs_WT	1.108	0.0397	26.2	intron (NM_001004184, intron 8 of 17)	-0.936	0.00186	100.1	Primed (open, not expressed)	Discordant	Other		
+Prss23	KO_vs_WT	1.333	0.0207	17.1	exon (NM_001360752, exon 1 of 2)	-0.703	0.0485	35.4	Primed (open, not expressed)	Discordant	Other		
+Nrep	KO_vs_WT	-1.372	0.0182	20.6	Intergenic	0.662	8.85e-08	1133.6	Post-transcriptional	Discordant	Other		
+Nfatc2	KO_vs_WT	1.055	0.0389	32.5	Intergenic	-0.976	0.000345	131.1	Primed (open, not expressed)	Discordant	Other		
+Lamb1	KO_vs_WT	1.01	0.0276	32	Intergenic	-1.016	0.0051	11786.7	Primed (open, not expressed)	Discordant	Other		
+Hpn	KO_vs_WT	1.315	0.00227	72.8	3' UTR (NM_011322, exon 6 of 6)	-0.707	0.000139	398.9	Primed (open, not expressed)	Discordant	Other		
+Etnk2	KO_vs_WT	-1.256	5.26e-05	172.6	intron (NM_175443, intron 2 of 7)	0.765	0.00119	170.1	Post-transcriptional	Discordant	Other		
+Flrt3	KO_vs_WT	1.202	0.00507	39.6	intron (NM_001013802, intron 6 of 18)	-0.818	3.62e-06	881.4	Primed (open, not expressed)	Discordant	Other		
+Rhd	KO_vs_WT	1.3	0.00265	37.7	intron (NM_011270, intron 1 of 9)	-0.72	0.0259	66.8	Primed (open, not expressed)	Discordant	Other		
+Thy1	KO_vs_WT	1.349	0.0162	17.2	Intergenic	-0.669	0.000605	359.3	Primed (open, not expressed)	Discordant	Other		
+Uvrag	KO_vs_WT	1.512	0.0112	23.1	intron (NM_026384, intron 7 of 7)	-0.506	0.000262	808.1	Primed (open, not expressed)	Discordant	Other		
+Elk3	KO_vs_WT	-1.149	0.00239	57.4	intron (NM_001322265, intron 2 of 4)	0.863	2.36e-05	335.3	Post-transcriptional	Discordant	Other		
+Cry1	KO_vs_WT	1.353	0.0105	20.5	Intergenic	-0.654	6.86e-10	2061.5	Primed (open, not expressed)	Discordant	Other		
+Naa60	KO_vs_WT	-1.447	0.000447	38.1	intron (NR_153801, intron 3 of 3)	0.55	8.1e-05	754.7	Post-transcriptional	Discordant	Other		
+Sycp3	KO_vs_WT	0.808	0.0345	142.7	intron (NM_011517, intron 1 of 8)	-1.187	1.57e-08	308.6	Primed (open, not expressed)	Discordant	Other		
+Dok5	KO_vs_WT	-1.179	0.000508	107.9	Intergenic	0.814	0.000848	164.6	Post-transcriptional	Discordant	Other		
+Irs1	KO_vs_WT	-1.244	0.018	21.9	intron (NM_010570, intron 1 of 1)	0.741	0.0116	214.6	Post-transcriptional	Discordant	Other		
+Psme2	KO_vs_WT	-1.26	0.000459	478.1	promoter-TSS (NM_001029855)	0.721	2.43e-10	2130.8	Post-transcriptional	Discordant	Other		
+Tle3	KO_vs_WT	-1.377	0.000941	59.8	intron (NM_009389, intron 4 of 19)	0.591	8.67e-05	3043.4	Post-transcriptional	Discordant	Other		
+Prdx6	KO_vs_WT	-1.407	0.000813	45.8	Intergenic	0.56	3.64e-07	12016.3	Post-transcriptional	Discordant	Other		
+Scara5	KO_vs_WT	-0.929	0.024	50.4	intron (NM_001168318, intron 2 of 7)	1.038	0.0248	24.6	Post-transcriptional	Discordant	Other		
+Tcn2	KO_vs_WT	1.215	0.00791	36	Intergenic	-0.751	1.01e-06	1096.1	Primed (open, not expressed)	Discordant	Other		
+Rassf3	KO_vs_WT	1.289	0.00065	64.2	Intergenic	-0.662	4.66e-07	1619.5	Primed (open, not expressed)	Discordant	Other		
+Ticam2	KO_vs_WT	1.033	0.00423	71.6	promoter-TSS (NM_173394)	-0.914	0.0421	25.2	Primed (open, not expressed)	Discordant	Other		
+Epha4	KO_vs_WT	-0.83	0.0108	150.2	Intergenic	1.112	3.41e-17	892.6	Post-transcriptional	Discordant	Other		
+Ocln	KO_vs_WT	1.275	0.0106	25.8	Intergenic	-0.667	1.25e-05	602.1	Primed (open, not expressed)	Discordant	Other		
+Prodh	KO_vs_WT	-1.302	0.000951	79.5	intron (NM_011172, intron 2 of 13)	0.639	1.96e-07	809.3	Post-transcriptional	Discordant	Other		
+Ptprm	KO_vs_WT	-1.269	0.00166	43.7	intron (NM_001357625, intron 1 of 32)	0.67	0.0371	94.4	Post-transcriptional	Discordant	Other		
+Nr3c1	KO_vs_WT	1.388	0.00232	25.3	intron (NM_001361073, intron 20 of 21)	-0.549	3.67e-05	863.2	Primed (open, not expressed)	Discordant	Other		
+Stard10	KO_vs_WT	1.39	0.0255	18.4	intron (NM_019990, intron 2 of 6)	-0.547	2.64e-05	1091.1	Primed (open, not expressed)	Discordant	Other		
+Psmg4	KO_vs_WT	-1.373	9.65e-05	96.5	Intergenic	0.555	0.00201	495.3	Post-transcriptional	Discordant	Other		
+Zmynd15	KO_vs_WT	0.808	0.0213	79.8	non-coding (NR_151496, exon 1 of 7)	-1.119	0.00916	37.7	Primed (open, not expressed)	Discordant	Other		
+Boc	KO_vs_WT	-1.334	0.0118	20.4	Intergenic	0.591	0.0274	141.7	Post-transcriptional	Discordant	Other		
+Pde4b	KO_vs_WT	1.384	0.0345	13.2	intron (NM_001374780, intron 14 of 14)	-0.529	0.00703	225.2	Primed (open, not expressed)	Discordant	Other		
+Scnn1a	KO_vs_WT	1.042	0.00361	124.1	5' UTR (NM_011324, exon 1 of 12)	-0.862	0.00959	74.5	Primed (open, not expressed)	Discordant	Other		
+Klf2	KO_vs_WT	-1.014	0.00283	244.7	Intergenic	0.888	0.0178	1459.9	Post-transcriptional	Discordant	Mechanosensitive	Stemness	
+Scpep1	KO_vs_WT	1.353	0.00353	26.9	Intergenic	-0.549	5.41e-07	3477.9	Primed (open, not expressed)	Discordant	Other		
+Dact2	KO_vs_WT	1.358	0.0123	19.9	Intergenic	-0.534	0.000433	768.6	Primed (open, not expressed)	Discordant	Other		
+Lxn	KO_vs_WT	-1.242	0.00452	40.7	intron (NM_138591, intron 9 of 17)	0.649	0.0169	141.3	Post-transcriptional	Discordant	Other		
+Anpep	KO_vs_WT	-1.178	0.00408	52.2	intron (NM_009682, intron 5 of 5)	0.712	3.85e-05	428.1	Post-transcriptional	Discordant	Other		
+Cmpk2	KO_vs_WT	-1.028	0.0248	34.1	Intergenic	0.858	0.0116	47.4	Post-transcriptional	Discordant	Other		
+Cadps2	KO_vs_WT	1.327	0.00229	35.4	intron (NM_001252107, intron 1 of 13)	-0.556	0.0208	127.2	Primed (open, not expressed)	Discordant	Other		
+Snx25	KO_vs_WT	1.352	0.0126	19.5	intron (NM_001372342, intron 3 of 18)	-0.531	0.00143	485.1	Primed (open, not expressed)	Discordant	Other		
+Rassf6	KO_vs_WT	1.189	0.026	19.7	Intergenic	-0.693	0.0106	92.9	Primed (open, not expressed)	Discordant	Other		
+Tnfaip2	KO_vs_WT	-0.902	0.0394	39.6	Intergenic	0.98	0.014	34.9	Post-transcriptional	Discordant	Other		
+Pard6b	KO_vs_WT	1.355	0.00258	38	Intergenic	-0.522	2.77e-06	1584.2	Primed (open, not expressed)	Discordant	Other		
+Dennd2c	KO_vs_WT	-1.311	0.000661	71.4	intron (NM_001384113, intron 1 of 18)	0.557	3.14e-05	1071.8	Post-transcriptional	Discordant	Other		
+Mical1	KO_vs_WT	-1.287	0.00986	29.7	Intergenic	0.58	1.15e-06	811	Post-transcriptional	Discordant	Other		
+Pck2	KO_vs_WT	-1.307	0.00316	43.8	Intergenic	0.56	0.000207	1242.4	Post-transcriptional	Discordant	Other		
+Synpo	KO_vs_WT	-1.115	0.000314	114.9	Intergenic	0.751	0.0469	31.8	Post-transcriptional	Discordant	Other		
+Pik3cb	KO_vs_WT	1.247	0.0289	18.4	Intergenic	-0.615	3.42e-05	746.8	Primed (open, not expressed)	Discordant	Other		
+Casd1	KO_vs_WT	-1.299	0.024	27.5	intron (NM_001130190, intron 10 of 11)	0.563	5.96e-06	1078.3	Post-transcriptional	Discordant	Other		
+Plekha1	KO_vs_WT	0.999	0.00674	62.8	Intergenic	-0.854	2.37e-22	6306.5	Primed (open, not expressed)	Discordant	Other		
+Tmcc2	KO_vs_WT	-1.332	0.000989	48.3	intron (NM_001311107, intron 2 of 4)	0.52	0.00171	456.6	Post-transcriptional	Discordant	Other		
+Tec	KO_vs_WT	1.138	0.00111	86.2	Intergenic	-0.714	0.00748	158.3	Primed (open, not expressed)	Discordant	Other		
+Irx1	KO_vs_WT	-0.953	0.0357	42.2	Intergenic	0.897	0.0282	41.4	Post-transcriptional	Discordant	Other		
+Rgl3	KO_vs_WT	1.024	0.025	31.4	exon (NM_023622, exon 7 of 19)	-0.825	2.15e-05	306.1	Primed (open, not expressed)	Discordant	Other		
+Fhod3	KO_vs_WT	-1.256	0.000977	75.6	intron (NM_001289655, intron 3 of 25)	0.59	0.00155	393.5	Post-transcriptional	Discordant	Other		
+Neurl1a	KO_vs_WT	-1.264	0.00593	33.9	intron (NM_001163480, intron 3 of 5)	0.582	0.000476	562.4	Post-transcriptional	Discordant	Other		
+Marveld3	KO_vs_WT	1.216	0.00843	30.4	Intergenic	-0.623	0.000677	310.8	Primed (open, not expressed)	Discordant	Other		
+Notch4	KO_vs_WT	-1.201	0.0011	86.4	promoter-TSS (NM_010929)	0.634	0.0135	140.8	Post-transcriptional	Discordant	Other		
+Trim36	KO_vs_WT	-0.826	0.0314	52.2	Intergenic	1.009	0.00111	122.7	Post-transcriptional	Discordant	Other		
+Id1	KO_vs_WT	-0.855	0.00905	135.9	Intergenic	0.968	0.00103	3106.5	Post-transcriptional	Discordant	Other	Stemness	
+Tacstd2	KO_vs_WT	0.936	0.00423	288.7	exon (NM_020047, exon 1 of 1)	-0.884	0.024	40.8	Primed (open, not expressed)	Discordant	Other		
+Sdc1	KO_vs_WT	-1.104	0.0331	22.7	Intergenic	0.706	7.8e-10	2786.7	Post-transcriptional	Discordant	Other		
+Lgalsl	KO_vs_WT	-0.753	0.0266	101.6	Intergenic	1.056	6.73e-14	927.9	Post-transcriptional	Discordant	Other		
+Arhgap27	KO_vs_WT	1.141	0.00942	35.6	intron (NM_001205236, intron 3 of 17)	-0.667	0.00013	377	Primed (open, not expressed)	Discordant	Other		
+Cda	KO_vs_WT	1.117	0.0173	42.5	intron (NM_028176, intron 1 of 3)	-0.684	0.000765	240.2	Primed (open, not expressed)	Discordant	Other		
+Hebp2	KO_vs_WT	-1.21	0.0025	64.6	intron (NM_001033258, intron 14 of 33)	0.588	0.00706	227.3	Post-transcriptional	Discordant	Other		
+Kctd15	KO_vs_WT	-1.109	0.00042	241.9	intron (NM_175140, intron 2 of 3)	0.68	5.57e-06	976.3	Post-transcriptional	Discordant	Other		
+Anxa3	KO_vs_WT	-1.041	0.0449	52.8	intron (NM_013470, intron 2 of 12)	0.74	2.58e-06	357	Post-transcriptional	Discordant	Other		
+Hdac9	KO_vs_WT	0.987	0.0198	45.7	5' UTR (NM_024124, exon 1 of 12)	-0.789	0.021	52.2	Primed (open, not expressed)	Discordant	Other		
+Tmsb4x	KO_vs_WT	-0.926	0.0361	55.5	Intergenic	0.843	8.58e-15	2924.9	Post-transcriptional	Discordant	Other		
+Fignl2	KO_vs_WT	-1.014	0.00313	129.7	Intergenic	0.75	1.14e-06	1106	Post-transcriptional	Discordant	Other		
+Pllp	KO_vs_WT	0.955	0.0452	29.8	intron (NM_026385, intron 1 of 3)	-0.807	0.00427	110.8	Primed (open, not expressed)	Discordant	Other		
+Alpl	KO_vs_WT	-1.172	0.00834	45.6	intron (NM_007431, intron 1 of 11)	0.586	1.66e-06	3005.8	Post-transcriptional	Discordant	Other		
+Lrp1	KO_vs_WT	-1.254	5.82e-05	142.6	exon (NM_008512, exon 12 of 89)	0.502	0.000603	3917.8	Post-transcriptional	Discordant	Other		
+Kcnk1	KO_vs_WT	1.203	0.000344	90.4	Intergenic	-0.55	8.57e-06	3310.8	Primed (open, not expressed)	Discordant	Other		
+Fam174b	KO_vs_WT	1.097	0.0384	26.1	intron (NM_001162532, intron 2 of 2)	-0.655	0.0386	115.7	Primed (open, not expressed)	Discordant	Other		
+Cd82	KO_vs_WT	0.985	0.0309	34.3	Intergenic	-0.759	0.0259	97.5	Primed (open, not expressed)	Discordant	Other		
+Ftsj1	KO_vs_WT	-1.236	0.0047	92.9	3' UTR (NM_133991, exon 13 of 13)	0.506	2e-04	852.3	Post-transcriptional	Discordant	Other		
+Ccdc112	KO_vs_WT	-1.175	0.0249	22	Intergenic	0.566	0.00874	305	Post-transcriptional	Discordant	Other		
+Hsd17b11	KO_vs_WT	1.046	0.00956	43.6	Intergenic	-0.686	4.93e-09	2348.7	Primed (open, not expressed)	Discordant	Other		
+Prom2	KO_vs_WT	1.063	0.0458	23.1	Intergenic	-0.663	0.0191	91.9	Primed (open, not expressed)	Discordant	Other		
+Dhrs3	KO_vs_WT	1.047	0.0206	41.2	Intergenic	-0.678	1.24e-05	391.6	Primed (open, not expressed)	Discordant	Other		
+Fbxo2	KO_vs_WT	1.075	0.0259	27.8	Intergenic	-0.649	0.00252	184.2	Primed (open, not expressed)	Discordant	Other		
+Spata24	KO_vs_WT	-1.116	0.021	31.7	intron (NM_029669, intron 7 of 7)	0.599	0.00633	188.9	Post-transcriptional	Discordant	Other		
+Stmn1	KO_vs_WT	-1.092	0.00915	148.6	Intergenic	0.621	3.47e-10	6765.3	Post-transcriptional	Discordant	Other		
+Tmem51	KO_vs_WT	1.106	0.0272	31	3' UTR (NM_144531, exon 14 of 14)	-0.607	0.00065	416.9	Primed (open, not expressed)	Discordant	Other		
+Tef	KO_vs_WT	1.022	0.037	52	promoter-TSS (NM_153484)	-0.69	8.4e-09	1798.4	Primed (open, not expressed)	Discordant	Other		
+Adprh	KO_vs_WT	-0.991	0.0212	54	TTS (NM_007414)	0.72	7.86e-10	1938.1	Post-transcriptional	Discordant	Other		
+Slc35a3	KO_vs_WT	1.204	0.0394	16.7	3' UTR (NM_001081326, exon 34 of 34)	-0.502	0.00176	606.1	Primed (open, not expressed)	Discordant	Other		
+Rgs11	KO_vs_WT	0.907	0.0447	33.3	exon (NM_001081069, exon 4 of 17)	-0.798	0.00292	139.3	Primed (open, not expressed)	Discordant	Other		
+Sfn	KO_vs_WT	0.79	0.0474	88.4	Intergenic	-0.914	6.09e-06	545.4	Primed (open, not expressed)	Discordant	Other		
+Bmp7	KO_vs_WT	-0.88	0.0174	154.6	intron (NM_007557, intron 6 of 6)	0.816	0.00184	156.4	Post-transcriptional	Discordant	Other		
+Gadd45a	KO_vs_WT	1.105	0.00181	65.1	Intergenic	-0.588	1.16e-05	889	Primed (open, not expressed)	Discordant	Other		
+Cntfr	KO_vs_WT	-0.949	0.00939	80.2	intron (NM_001136056, intron 4 of 9)	0.732	3.13e-07	984.1	Post-transcriptional	Discordant	Other		
+Miat	KO_vs_WT	0.939	0.044	36.5	Intergenic	-0.742	0.000176	595	Primed (open, not expressed)	Discordant	Other		
+Cdh1	KO_vs_WT	0.937	0.0229	59.8	intron (NM_009864, intron 2 of 15)	-0.742	1.39e-18	17963.5	Primed (open, not expressed)	Discordant	Other		
+Ttc39b	KO_vs_WT	-1.004	0.00185	145.2	intron (NM_027238, intron 1 of 19)	0.671	1.17e-06	668.9	Post-transcriptional	Discordant	Other		
+Plcd1	KO_vs_WT	-1.173	0.00195	56.9	intron (NR_121571, intron 2 of 14)	0.501	0.0127	291.3	Post-transcriptional	Discordant	Other		
+Mmp14	KO_vs_WT	-1.087	0.00014	331.1	intron (NM_008608, intron 1 of 9)	0.581	7.4e-05	1781.3	Post-transcriptional	Discordant	Other		
+Usp43	KO_vs_WT	1.053	0.0125	45.9	intron (NM_001291049, intron 14 of 14)	-0.603	0.0147	127.3	Primed (open, not expressed)	Discordant	Other		
+Ggt1	KO_vs_WT	0.938	0.0112	61.2	promoter-TSS (NM_001305992)	-0.702	0.0198	86.4	Primed (open, not expressed)	Discordant	Other		
+Shf	KO_vs_WT	-0.966	0.0138	62.2	intron (NM_001374011, intron 6 of 6)	0.671	7.33e-05	326.9	Post-transcriptional	Discordant	Other		
+Adamts14	KO_vs_WT	-0.767	0.0143	209.1	intron (NM_001081127, intron 4 of 21)	0.869	0.0317	42	Post-transcriptional	Discordant	Other		
+Wnt4	KO_vs_WT	0.969	0.0347	46.7	intron (NM_009523, intron 1 of 4)	-0.665	0.0363	95.3	Primed (open, not expressed)	Discordant	Other		
+Fstl1	KO_vs_WT	-1.089	0.000507	110	intron (NM_008047, intron 2 of 10)	0.543	1.92e-07	2908.9	Post-transcriptional	Discordant	Other		
+Col9a2	KO_vs_WT	1.016	0.0152	83.4	intron (NM_007741, intron 26 of 31)	-0.615	0.0214	158.5	Primed (open, not expressed)	Discordant	Other		
+Tmcc3	KO_vs_WT	0.995	0.0405	24.1	intron (NM_001359762, intron 1 of 4)	-0.632	0.00159	226.6	Primed (open, not expressed)	Discordant	Other		
+Fam72a	KO_vs_WT	-1.08	0.00753	56.3	Intergenic	0.544	0.0165	180.7	Post-transcriptional	Discordant	Other		
+Acvrl1	KO_vs_WT	-0.758	0.0428	101.8	Intergenic	0.863	0.049	22.1	Post-transcriptional	Discordant	Other		
+Lpar6	KO_vs_WT	-0.926	0.0267	141.4	5' UTR (NM_175116, exon 1 of 1)	0.691	0.000223	398.8	Post-transcriptional	Discordant	Other		
+Nrsn1	KO_vs_WT	0.997	0.0365	29.8	Intergenic	-0.609	0.0378	81.8	Primed (open, not expressed)	Discordant	Other		
+Slc23a2	KO_vs_WT	1.037	0.0142	38.2	Intergenic	-0.564	4.36e-06	1812.7	Primed (open, not expressed)	Discordant	Other		
+Sema4c	KO_vs_WT	-0.968	0.00868	79.1	intron (NM_001372416, intron 14 of 16)	0.63	3.91e-08	1399	Post-transcriptional	Discordant	Other		
+Cldn7	KO_vs_WT	1.032	0.00691	60.4	promoter-TSS (NM_016887)	-0.563	0.000189	1597.8	Primed (open, not expressed)	Discordant	Other		
+Tmem260	KO_vs_WT	-1.043	0.00312	207.6	promoter-TSS (NR_132324)	0.545	0.0155	263.3	Post-transcriptional	Discordant	Other		
+Jph1	KO_vs_WT	1	0.0142	43.7	intron (NM_020604, intron 3 of 4)	-0.584	0.000174	913.4	Primed (open, not expressed)	Discordant	Other		
+Lipt1	KO_vs_WT	-0.815	0.038	93	promoter-TSS (NM_001377029)	0.758	0.0024	159.5	Post-transcriptional	Discordant	Other		
+Nxph4	KO_vs_WT	-0.879	0.0308	69.5	intron (NM_008512, intron 41 of 88)	0.693	0.0235	88.7	Post-transcriptional	Discordant	Other		
+Cmtm6	KO_vs_WT	-0.997	0.0143	51.1	3' UTR (NM_026036, exon 4 of 4)	0.572	1.19e-06	2056.2	Post-transcriptional	Discordant	Other		
+B4galnt4	KO_vs_WT	-0.934	0.0428	47.1	exon (NM_177897, exon 3 of 20)	0.63	2.32e-07	1373.9	Post-transcriptional	Discordant	Other		
+Zbtb10	KO_vs_WT	-1.054	0.0354	74.6	Intergenic	0.503	0.00453	447	Post-transcriptional	Discordant	Other		
+Hif3a	KO_vs_WT	0.902	0.0278	121.2	intron (NM_001162950, intron 1 of 14)	-0.645	0.000157	1099.8	Primed (open, not expressed)	Discordant	Other		
+Aida	KO_vs_WT	-0.979	0.00376	405.6	promoter-TSS (NM_181732)	0.565	2.33e-06	1386.7	Post-transcriptional	Discordant	Other		
+Dusp28	KO_vs_WT	-0.981	0.0193	377.6	exon (NM_175118, exon 1 of 2)	0.559	0.0232	144.1	Post-transcriptional	Discordant	Other		
+Cdh4	KO_vs_WT	-0.787	0.0313	100.8	intron (NM_001316723, intron 2 of 5)	0.729	0.000746	187.5	Post-transcriptional	Discordant	Other		
+Pkia	KO_vs_WT	-0.973	0.0248	52.3	Intergenic	0.538	0.0016	358.8	Post-transcriptional	Discordant	Other		
+Fam83g	KO_vs_WT	0.984	0.0203	40.9	TTS (NM_001033227)	-0.523	0.000442	466.6	Primed (open, not expressed)	Discordant	Other		
+Fam53b	KO_vs_WT	-0.73	0.013	217.2	intron (NM_001381859, intron 4 of 4)	0.759	1.27e-10	826.9	Post-transcriptional	Discordant	Other		
+Nenf	KO_vs_WT	-0.93	0.00791	124.6	intron (NM_025424, intron 1 of 3)	0.557	0.000476	513.2	Post-transcriptional	Discordant	Other		
+Dyrk1b	KO_vs_WT	-0.941	0.0448	44.9	Intergenic	0.533	0.00146	404.3	Post-transcriptional	Discordant	Other		
+Myc	KO_vs_WT	-0.88	0.0226	110.1	Intergenic	0.593	6.34e-05	1382.8	Post-transcriptional	Discordant	Other		
+Msi1	KO_vs_WT	-0.871	0.0297	53.8	intron (NM_001376960, intron 9 of 14)	0.597	1.1e-06	1408.2	Post-transcriptional	Discordant	Other		
+Ggt7	KO_vs_WT	0.907	0.0465	47	exon (NM_001362898, exon 2 of 15)	-0.55	0.00822	188.2	Primed (open, not expressed)	Discordant	Other		
+Jam2	KO_vs_WT	-0.842	0.0239	242.8	intron (NM_023844, intron 1 of 9)	0.613	0.00589	226.3	Post-transcriptional	Discordant	Other		
+Acaa2	KO_vs_WT	-0.945	0.0484	36.5	intron (NM_177470, intron 8 of 9)	0.504	0.000159	808.1	Post-transcriptional	Discordant	Other		
+Nr4a1	KO_vs_WT	-0.946	0.00708	93.3	intron (NM_010444, intron 1 of 6)	0.501	0.00855	794.4	Post-transcriptional	Discordant	Other		
+Tnk1	KO_vs_WT	0.895	0.0299	46.2	promoter-TSS (NM_031880)	-0.545	0.000964	319.8	Primed (open, not expressed)	Discordant	Other		
+Gpc1	KO_vs_WT	-0.89	0.0356	443.8	exon (NM_016696, exon 1 of 9)	0.548	1.54e-07	3943.1	Post-transcriptional	Discordant	Other		
+Bbc3	KO_vs_WT	0.876	0.0412	117.6	Intergenic	-0.561	5.51e-06	1456.7	Primed (open, not expressed)	Discordant	Other		
+Msn	KO_vs_WT	-0.848	0.0452	45.8	intron (NM_010833, intron 1 of 12)	0.589	3.32e-10	4928.6	Post-transcriptional	Discordant	Other		
+Wfs1	KO_vs_WT	0.891	0.043	45.5	Intergenic	-0.541	0.000608	500.1	Primed (open, not expressed)	Discordant	Other		
+Mal2	KO_vs_WT	0.75	0.039	122.1	exon (NM_178920, exon 1 of 4)	-0.681	0.000119	257.4	Primed (open, not expressed)	Discordant	Other		
+Adcy7	KO_vs_WT	0.853	0.0425	46.6	intron (NM_001109756, intron 9 of 27)	-0.57	0.00334	213.2	Primed (open, not expressed)	Discordant	Other		
+Ksr2	KO_vs_WT	0.838	0.0302	51.2	intron (NM_001312914, intron 3 of 19)	-0.557	0.0444	140.1	Primed (open, not expressed)	Discordant	Other		
+Hsd17b7	KO_vs_WT	-0.817	0.00426	403.4	promoter-TSS (NR_040438)	0.566	1.84e-05	1340.1	Post-transcriptional	Discordant	Other		
+Slc6a15	KO_vs_WT	0.806	0.0232	109.6	Intergenic	-0.574	0.000989	611.6	Primed (open, not expressed)	Discordant	Other		
+Tasp1	KO_vs_WT	-0.796	0.021	190.3	intron (NM_001159640, intron 12 of 13)	0.571	0.00165	487.5	Post-transcriptional	Discordant	Other		
+Zfp423	KO_vs_WT	-0.805	0.0063	188.7	Intergenic	0.541	5.34e-05	1392.6	Post-transcriptional	Discordant	Other		
+Hspa12b	KO_vs_WT	-0.788	0.0357	95.6	intron (NM_028306, intron 10 of 12)	0.55	0.0367	99.7	Post-transcriptional	Discordant	Other		
+S100a11	KO_vs_WT	-0.743	0.0368	192.6	intron (NM_016740, intron 1 of 2)	0.535	0.00787	453.9	Post-transcriptional	Discordant	Other		
+Zfp41	KO_vs_WT	-0.76	0.0238	133.1	Intergenic	0.516	3.22e-05	1106.9	Post-transcriptional	Discordant	Other		
+Igfbp5	KO_vs_WT	-0.686	0.0298	138.7	intron (NM_010518, intron 1 of 3)	0.507	0.00538	445.6	Post-transcriptional	Discordant	Other		
+Smyd3	KO_vs_WT	-3.63	9.73e-13	43.6	intron (NM_027188, intron 8 of 11)	-0.477	0.000139	794.9	Stable	Stable	Other		
+Gls	KO_vs_WT	-3.064	3.83e-12	55.8	Intergenic	-0.273	0.0271	2972.1	Stable	Stable	Other		
+Pcmtd1	KO_vs_WT	-2.718	8.67e-09	82	Intergenic	-0.487	0.000498	2175.3	Stable	Stable	Other		
+Tmem106b	KO_vs_WT	2.743	9.86e-08	29	Intergenic	-0.324	0.0117	1425.9	Stable	Stable	Other		
+Tdrd3	KO_vs_WT	-2.549	1.35e-18	199.8	intron (NM_001253755, intron 3 of 11)	0.497	5.87e-05	1064.4	Stable	Stable	Other		
+Twf1	KO_vs_WT	-2.604	9.36e-09	38.1	intron (NM_008971, intron 6 of 8)	-0.338	0.00646	1736.2	Stable	Stable	Other		
+Frmd6	KO_vs_WT	-2.51	7.92e-05	28.9	Intergenic	0.375	0.0161	613.4	Stable	Stable	Other		
+Disp1	KO_vs_WT	-2.543	1.13e-08	49.1	intron (NM_026866, intron 9 of 9)	0.334	0.0326	551.5	Stable	Stable	Other		
+Atg7	KO_vs_WT	2.547	4.69e-06	19.2	intron (NR_166516, intron 6 of 18)	0.303	0.018	817.3	Stable	Stable	Other		
+Mad2l1	KO_vs_WT	2.469	6.97e-08	34.7	Intergenic	0.373	0.000195	6648.6	Stable	Stable	Other		
+Dclk2	KO_vs_WT	-2.413	5.52e-08	87.7	intron (NM_001195498, intron 2 of 17)	-0.424	0.000825	1071	Stable	Stable	Other		
+Tex2	KO_vs_WT	2.358	6.62e-07	38.3	Intergenic	-0.454	0.00638	572.3	Stable	Stable	Other		
+Galnt11	KO_vs_WT	-2.292	6.24e-11	99.1	intron (NM_001081383, intron 57 of 58)	0.45	0.000338	749.9	Stable	Stable	Other		
+Nek7	KO_vs_WT	-2.256	8.72e-07	33.9	intron (NM_021605, intron 1 of 9)	-0.439	0.000293	1301.9	Stable	Stable	Other		
+Pea15a	KO_vs_WT	-2.168	3.39e-15	208.5	exon (NM_009813, exon 9 of 11)	0.478	8.96e-06	2742.6	Stable	Stable	Other		
+Tiparp	KO_vs_WT	-2.184	9.96e-09	53.1	Intergenic	-0.451	0.00515	2544.9	Stable	Stable	Other		
+Ralgapa2	KO_vs_WT	-2.127	4.89e-06	40.7	intron (NM_001033348, intron 1 of 40)	-0.478	0.000205	1205.2	Stable	Stable	Other		
+Il6st	KO_vs_WT	-2.127	1.36e-09	110.5	Intergenic	0.444	0.000381	1863.2	Stable	Stable	Other		
+Enpp2	KO_vs_WT	2.146	5.9e-06	23.5	promoter-TSS (NM_015744)	-0.415	0.000124	1762.3	Stable	Stable	Other		
+Degs1	KO_vs_WT	-2.106	4.54e-10	192.1	Intergenic	-0.444	8.77e-05	4599.7	Stable	Stable	Other		
+Ar	KO_vs_WT	2.011	4.18e-05	37.1	intron (NM_013476, intron 2 of 7)	0.496	0.0497	110.8	Stable	Stable	Other		
+Kcnj3	KO_vs_WT	2.19	0.00165	14	Intergenic	0.302	0.0414	1224.5	Stable	Stable	Other		
+Neat1	KO_vs_WT	-2.051	5.63e-05	41.4	non-coding (NR_131212, exon 1 of 1)	-0.433	0.0204	463.1	Stable	Stable	Other		
+Agtpbp1	KO_vs_WT	-2.003	1.94e-05	41	Intergenic	-0.475	0.00157	633.9	Stable	Stable	Other		
+Sh3kbp1	KO_vs_WT	2.026	0.000554	17.5	intron (NM_001135728, intron 1 of 12)	0.45	0.0145	336.2	Stable	Stable	Other		
+Ccnd3	KO_vs_WT	-2.075	2.19e-06	39.6	intron (NM_001081635, intron 4 of 6)	-0.386	0.00219	3116.8	Stable	Stable	Other		
+E2f8	KO_vs_WT	-1.984	0.000562	24.4	intron (NM_001360812, intron 4 of 12)	-0.457	0.000433	1089.7	Stable	Stable	Other		
+Bcar3	KO_vs_WT	-2.002	1.11e-10	120.2	intron (NM_001355264, intron 1 of 9)	-0.432	0.00143	1020.4	Stable	Stable	Other		
+Sema3e	KO_vs_WT	1.985	1.41e-05	35.4	Intergenic	0.414	0.0232	709.1	Stable	Stable	Other		
+Ube2e2	KO_vs_WT	-1.972	0.000752	29.2	intron (NM_001360327, intron 3 of 5)	-0.427	0.00289	599.8	Stable	Stable	Other		
+Cycs	KO_vs_WT	2.036	0.000262	15.9	Intergenic	0.359	0.00306	2721.4	Stable	Stable	Other		
+Tmsb10	KO_vs_WT	1.916	0.000385	18.9	Intergenic	0.445	0.000283	19085.7	Stable	Stable	Other		
+Tsen15	KO_vs_WT	-1.989	3.74e-06	43.1	Intergenic	0.36	0.00494	1012.4	Stable	Stable	Other		
+Rps6ka6	KO_vs_WT	1.873	6.18e-05	23.5	Intergenic	0.47	4.51e-06	6112.6	Stable	Stable	Other		
+Znrf2	KO_vs_WT	1.944	0.000134	25	Intergenic	0.378	0.00599	1623.1	Stable	Stable	Other		
+Ammecr1l	KO_vs_WT	-1.992	7.38e-06	60.8	Intergenic	-0.313	0.0318	944.7	Stable	Stable	Other		
+Kif5b	KO_vs_WT	-2.018	0.000212	50.6	Intergenic	-0.285	0.00262	6506.6	Stable	Stable	Other		
+Cxcl12	KO_vs_WT	1.949	1.93e-08	89.8	3' UTR (NM_013655, exon 4 of 4)	0.349	0.00331	2211.3	Stable	Stable	Other		
+Bub3	KO_vs_WT	1.87	9.29e-05	29	Intergenic	0.425	7.28e-05	5782.9	Stable	Stable	Other		
+Clmn	KO_vs_WT	1.813	0.000419	25.3	Intergenic	-0.481	0.00732	441.1	Stable	Stable	Other		
+Zfp398	KO_vs_WT	1.863	0.0121	10.8	intron (NM_027477, intron 2 of 5)	-0.425	0.0419	268.7	Stable	Stable	Other		
+Atp10a	KO_vs_WT	1.98	2.26e-05	46.9	Intergenic	0.297	0.033	1082.2	Stable	Stable	Other		
+Cdkl5	KO_vs_WT	1.869	0.0378	5.8	Intergenic	0.391	0.0417	280.8	Stable	Stable	Other		
+Ddah1	KO_vs_WT	-1.771	0.000115	33.7	intron (NM_026993, intron 1 of 5)	-0.487	0.000545	757.8	Stable	Stable	Other		
+Shcbp1	KO_vs_WT	-1.865	1.22e-07	89.2	Intergenic	-0.391	0.000263	1816.2	Stable	Stable	Other		
+Spred2	KO_vs_WT	1.941	0.00222	14	Intergenic	0.306	0.026	2343.2	Stable	Stable	Other		
+Pde4d	KO_vs_WT	1.92	0.00509	16.2	intron (NM_011056, intron 1 of 16)	0.326	0.0195	759	Stable	Stable	Other		
+Zfp414	KO_vs_WT	-1.871	4.45e-05	123.6	intron (NM_053214, intron 21 of 27)	-0.368	0.0477	512.5	Stable	Stable	Other		
+Fah	KO_vs_WT	1.815	0.0247	9	intron (NM_001384188, intron 2 of 2)	0.417	0.00221	891.4	Stable	Stable	Other		
+9530068E07Rik	KO_vs_WT	1.743	0.00148	16.7	Intergenic	0.483	3.11e-05	1177.9	Stable	Stable	Other		
+Llph	KO_vs_WT	1.775	0.00015	27.6	Intergenic	0.451	0.000164	1468.9	Stable	Stable	Other		
+Plcg2	KO_vs_WT	1.874	4.43e-09	102.3	Intergenic	-0.352	0.000278	3850.1	Stable	Stable	Other		
+Arrdc1	KO_vs_WT	1.776	5.86e-05	40.9	intron (NM_178408, intron 1 of 7)	-0.446	0.0143	397.9	Stable	Stable	Other		
+Lpar4	KO_vs_WT	1.827	0.0124	8.8	Intergenic	0.395	0.0122	1414.3	Stable	Stable	Other		
+Sema6a	KO_vs_WT	1.927	0.000802	16.7	Intergenic	0.294	0.0327	2360.3	Stable	Stable	Other		
+Sertad2	KO_vs_WT	1.788	8.62e-05	37.8	Intergenic	-0.424	0.00123	821.3	Stable	Stable	Other		
+Ankrd16	KO_vs_WT	1.72	0.00219	19.3	Intergenic	-0.492	0.000739	665.3	Stable	Stable	Other		
+Elp4	KO_vs_WT	-1.855	0.000227	25.8	intron (NM_023876, intron 2 of 9)	0.349	0.00693	766.5	Stable	Stable	Other		
+Exoc4	KO_vs_WT	-1.803	0.00827	14.9	intron (NM_009148, intron 2 of 17)	-0.395	0.000245	4499.9	Stable	Stable	Other		
+Basp1	KO_vs_WT	-1.793	0.00369	17.8	intron (NM_027395, intron 1 of 1)	0.402	0.000385	6929.3	Stable	Stable	Other		
+Lpp	KO_vs_WT	1.807	2.86e-06	52.6	Intergenic	-0.388	0.00366	1409.9	Stable	Stable	Other		
+Srd5a1	KO_vs_WT	1.697	0.00206	23.3	exon (NM_175283, exon 2 of 5)	-0.497	0.00814	353.6	Stable	Stable	Other		
+Itpr1	KO_vs_WT	1.7	6e-05	38.4	intron (NM_010585, intron 4 of 61)	0.478	1.68e-05	2289.3	Stable	Stable	Other		
+Dlg5	KO_vs_WT	-1.677	1.83e-07	211.3	Intergenic	-0.487	2.52e-05	3173.7	Stable	Stable	Other		
+Ndufaf5	KO_vs_WT	-1.749	1.33e-05	61.4	intron (NM_027093, intron 7 of 10)	0.41	0.0167	389.4	Stable	Stable	Other		
+Bcorl1	KO_vs_WT	1.738	0.0119	13.7	intron (NM_178782, intron 9 of 14)	0.419	0.0292	860.6	Stable	Stable	Other		
+Chst15	KO_vs_WT	-1.779	2.08e-05	36.3	Intergenic	-0.371	0.00768	1492	Stable	Stable	Other		
+Desi2	KO_vs_WT	-1.712	0.000826	30	intron (NM_024282, intron 1 of 4)	-0.437	0.000389	1828	Stable	Stable	Other		
+Bpgm	KO_vs_WT	1.728	0.0303	8.8	intron (NM_001363710, intron 2 of 2)	0.419	0.000776	1267.3	Stable	Stable	Other		
+Trim32	KO_vs_WT	1.653	0.00698	15.6	intron (NM_019514, intron 18 of 21)	0.492	6.31e-05	1278.7	Stable	Stable	Other		
+Parp11	KO_vs_WT	1.707	0.000435	27.7	Intergenic	0.437	0.0163	487	Stable	Stable	Other		
+Itm2b	KO_vs_WT	-1.71	0.000107	37.1	Intergenic	-0.43	0.00025	3161.9	Stable	Stable	Other		
+Asap2	KO_vs_WT	-1.777	2.84e-06	78.6	intron (NM_001135192, intron 1 of 28)	0.362	0.00478	1122.2	Stable	Stable	Other		
+Gprc5b	KO_vs_WT	-1.716	2.32e-05	47.7	intron (NM_001081446, intron 8 of 8)	0.422	0.00226	867.8	Stable	Stable	Other		
+Dennd1b	KO_vs_WT	-1.747	7.86e-06	89.4	Intergenic	-0.367	0.0172	792	Stable	Stable	Other		
+Atmin	KO_vs_WT	-1.693	1.62e-08	132.6	intron (NM_028131, intron 8 of 11)	-0.406	0.000125	2465.3	Stable	Stable	Other		
+Dcbld1	KO_vs_WT	-1.701	0.000866	35.7	intron (NM_025705, intron 4 of 10)	-0.398	0.0153	656.2	Stable	Stable	Other		
+Met	KO_vs_WT	1.703	0.0189	12.6	Intergenic	0.391	0.00358	677.8	Stable	Stable	Other		
+Ndrg3	KO_vs_WT	-1.664	5.96e-05	53.2	intron (NM_001355394, intron 1 of 15)	0.43	0.00942	767.5	Stable	Stable	Other		
+Als2	KO_vs_WT	-1.684	0.00178	20.4	intron (NM_146109, intron 1 of 12)	-0.409	0.000241	2302.6	Stable	Stable	Other		
+Zfp462	KO_vs_WT	-1.706	0.000631	91.4	intron (NM_172867, intron 1 of 12)	-0.361	0.0289	2595.9	Stable	Stable	Other		
+Tmem135	KO_vs_WT	1.641	0.000488	28	intron (NM_028343, intron 6 of 14)	-0.422	0.0044	814.3	Stable	Stable	Other		
+Rims4	KO_vs_WT	1.66	0.000479	28.5	intron (NM_183023, intron 1 of 5)	-0.4	0.021	418.1	Stable	Stable	Other		
+Hint1	KO_vs_WT	1.607	0.00404	17.3	Intergenic	0.442	0.00429	8313.1	Stable	Stable	Other		
+Lamtor3	KO_vs_WT	1.589	0.0452	11	intron (NM_001033155, intron 3 of 7)	-0.454	0.00262	957.8	Stable	Stable	Other		
+Rcor2	KO_vs_WT	-1.677	0.000225	76.3	Intergenic	0.365	0.00239	4267.8	Stable	Stable	Other		
+Mast4	KO_vs_WT	-1.562	0.000398	40	Intergenic	0.475	0.00228	408.8	Stable	Stable	Other		
+Robo1	KO_vs_WT	1.543	0.000892	29.8	Intergenic	0.494	0.000654	1276.7	Stable	Stable	Other		
+Cnbp	KO_vs_WT	1.777	0.00368	16.4	Intergenic	0.259	0.0105	26775.1	Stable	Stable	Other		
+Prdx4	KO_vs_WT	1.632	0.00194	19.5	Intergenic	0.402	0.00538	3309.3	Stable	Stable	Other		
+Clcn3	KO_vs_WT	1.651	0.0149	11.3	intron (NM_173876, intron 4 of 11)	-0.373	0.00056	3889.2	Stable	Stable	Other		
+Ank3	KO_vs_WT	1.663	0.00682	14.1	intron (NM_170688, intron 10 of 42)	-0.36	0.00571	1287.8	Stable	Stable	Other		
+Phf3	KO_vs_WT	-1.552	6.44e-05	75	intron (NM_001081080, intron 1 of 14)	-0.466	1.61e-06	4801	Stable	Stable	Other		
+Ddr1	KO_vs_WT	-1.639	9.69e-05	47.8	Intergenic	-0.379	0.00103	2409.1	Stable	Stable	Other		
+Fign	KO_vs_WT	1.533	0.032	10.9	Intergenic	0.483	0.00759	279.3	Stable	Stable	Other		
+Tln2	KO_vs_WT	-1.619	0.00049	62.4	intron (NM_001081242, intron 1 of 57)	0.385	0.0029	1800.1	Stable	Stable	Other		
+Atf6	KO_vs_WT	-1.682	9.45e-07	168.3	Intergenic	-0.319	0.0203	952.8	Stable	Stable	Other		
+Aga	KO_vs_WT	1.5	0.000568	33.9	Intergenic	-0.498	0.018	273.5	Stable	Stable	Other		
+Cndp2	KO_vs_WT	-1.514	0.0168	19.5	intron (NM_023149, intron 5 of 11)	-0.478	1.3e-05	3356.7	Stable	Stable	Other		
+Extl3	KO_vs_WT	-1.585	7.86e-05	65.1	3' UTR (NM_018788, exon 7 of 7)	0.404	0.0088	2441.2	Stable	Stable	Other		
+Gdap1l1	KO_vs_WT	1.521	0.00267	22.7	Intergenic	-0.468	0.0217	213.6	Stable	Stable	Other		
+Serinc5	KO_vs_WT	1.484	0.0268	12.5	intron (NM_172588, intron 2 of 11)	-0.496	0.000104	1782.6	Stable	Stable	Other		
+Smg7	KO_vs_WT	-1.703	2.84e-05	114.4	Intergenic	-0.276	0.0156	3544.6	Stable	Stable	Other		
+Ostf1	KO_vs_WT	-1.6	0.0014	42.1	intron (NM_017375, intron 1 of 9)	-0.377	0.00817	828.4	Stable	Stable	Other		
+Sec11c	KO_vs_WT	1.523	0.0143	15.1	Intergenic	-0.447	0.00694	339.8	Stable	Stable	Other		
+Yaf2	KO_vs_WT	1.573	0.0224	10.8	intron (NR_028315, intron 2 of 4)	0.392	0.0177	1210.9	Stable	Stable	Other		
+Stx3	KO_vs_WT	1.465	0.000556	37.6	intron (NM_152220, intron 1 of 10)	-0.493	7.18e-07	4941.9	Stable	Stable	Other		
+Adgra3	KO_vs_WT	1.518	0.0223	13.8	Intergenic	0.432	2.65e-06	3845.9	Stable	Stable	Other		
+Wdr11	KO_vs_WT	1.685	0.00206	23	Intergenic	0.263	0.0481	1458.2	Stable	Stable	Other		
+Vrk2	KO_vs_WT	1.54	0.0382	11.2	intron (NM_027260, intron 5 of 12)	0.407	0.0476	231.9	Stable	Stable	Other		
+Bcl2l13	KO_vs_WT	1.617	0.000516	26.1	Intergenic	0.326	0.00115	4345.7	Stable	Stable	Other		
+Zfp746	KO_vs_WT	1.648	0.000178	36.6	intron (NR_152250, intron 1 of 4)	0.287	0.0243	1333.5	Stable	Stable	Other		
+Glrx5	KO_vs_WT	-1.547	0.000109	43.9	Intergenic	0.385	0.00196	2544.5	Stable	Stable	Other		
+Stim2	KO_vs_WT	-1.572	0.0123	16.6	intron (NM_001081103, intron 1 of 11)	0.36	0.0115	683.4	Stable	Stable	Other		
+Ptgfrn	KO_vs_WT	-1.602	0.0224	14.7	Intergenic	0.327	0.0318	3087.1	Stable	Stable	Other		
+Herc1	KO_vs_WT	1.646	0.00478	19.6	Intergenic	-0.283	0.0199	3332.5	Stable	Stable	Other		
+Trim33	KO_vs_WT	1.503	0.0142	15.6	Intergenic	-0.426	4.54e-05	4110.9	Stable	Stable	Other		
+Dnajc13	KO_vs_WT	-1.547	0.00251	22.7	Intergenic	-0.38	0.00103	4229.6	Stable	Stable	Other		
+Bckdha	KO_vs_WT	-1.503	0.00487	25.6	intron (NM_007533, intron 1 of 8)	0.419	0.000411	1752.1	Stable	Stable	Other		
+Grhl2	KO_vs_WT	1.448	0.0278	13.5	Intergenic	-0.468	0.00371	820.3	Stable	Stable	Other		
+Stc2	KO_vs_WT	1.506	0.000351	47.1	Intergenic	-0.405	0.0136	759.1	Stable	Stable	Other		
+Ank	KO_vs_WT	-1.439	0.0102	22.1	intron (NM_020332, intron 1 of 11)	-0.471	0.0013	589.3	Stable	Stable	Other		
+Fxyd6	KO_vs_WT	-1.52	0.000104	200.7	Intergenic	0.39	0.000132	4030.8	Stable	Stable	Other		
+Tcf4	KO_vs_WT	1.566	0.00137	20.4	intron (NM_001361128, intron 5 of 19)	0.334	0.00481	1616.6	Stable	Stable	Other		
+Galnt3	KO_vs_WT	1.483	0.000884	33.2	intron (NM_015736, intron 7 of 10)	-0.415	0.00491	519.2	Stable	Stable	Other		
+Acsl4	KO_vs_WT	1.53	8.24e-05	42.6	Intergenic	-0.366	0.00101	5432.5	Stable	Stable	Other		
+Bcl9	KO_vs_WT	1.427	0.012	17.4	Intergenic	0.463	0.00019	2205.6	Stable	Stable	Other		
+Snx19	KO_vs_WT	1.532	0.000599	34.1	Intergenic	0.358	0.00413	914.5	Stable	Stable	Other		
+Steap1	KO_vs_WT	1.421	0.00804	27.7	Intergenic	-0.468	0.02	268.7	Stable	Stable	Other		
+Tspan3	KO_vs_WT	1.422	0.0499	11.8	Intergenic	0.465	4e-05	3094.2	Stable	Stable	Other		
+Stxbp6	KO_vs_WT	1.408	0.0449	13.4	Intergenic	-0.474	0.0116	255.3	Stable	Stable	Other		
+Plcg1	KO_vs_WT	-1.618	0.000686	30.5	intron (NM_021280, intron 2 of 33)	0.263	0.0283	3680	Stable	Stable	Other		
+Spata13	KO_vs_WT	-1.476	0.000341	45.3	intron (NM_001033272, intron 1 of 12)	0.405	0.000175	3010.1	Stable	Stable	Other		
+Mmp2	KO_vs_WT	1.545	0.00108	25.8	Intergenic	0.334	0.00156	2118.8	Stable	Stable	Other		
+Sfi1	KO_vs_WT	1.436	0.0123	19.6	intron (NM_001363224, intron 8 of 28)	-0.434	0.0218	435.7	Stable	Stable	Other		
+Nde1	KO_vs_WT	-1.552	0.000602	30.3	3' UTR (NM_013607, exon 42 of 42)	0.315	0.00145	3311.5	Stable	Stable	Other		
+Plxdc2	KO_vs_WT	-1.473	1.69e-06	103	intron (NM_001310455, intron 29 of 38)	-0.388	0.00332	785.1	Stable	Stable	Other		
+Agpat4	KO_vs_WT	-1.389	9.09e-06	160.6	intron (NM_026644, intron 2 of 8)	-0.471	0.000874	1125.3	Stable	Stable	Other		
+Pign	KO_vs_WT	-1.425	6.15e-05	74.5	intron (NM_013784, intron 30 of 30)	-0.426	0.0017	796	Stable	Stable	Other		
+Upf3b	KO_vs_WT	1.47	0.000291	49.9	Intergenic	-0.376	0.0135	1247.8	Stable	Stable	Other		
+Ints6	KO_vs_WT	-1.357	0.000328	753.4	5' UTR (NM_008715, exon 1 of 19)	-0.481	0.00113	1590.2	Stable	Stable	Other		
+Dppa2	KO_vs_WT	-1.392	0.00204	39.3	Intergenic	-0.446	0.0321	676.2	Stable	Stable	Other		
+Gas2l3	KO_vs_WT	-1.407	0.000159	56	Intergenic	-0.428	0.00378	964.8	Stable	Stable	Other		
+Lhfpl2	KO_vs_WT	1.447	0.0402	11.3	Intergenic	0.383	0.0245	528.8	Stable	Stable	Other		
+Fam110a	KO_vs_WT	-1.379	0.000101	62.2	intron (NM_146127, intron 1 of 1)	0.449	0.0331	317.7	Stable	Stable	Other		
+Mgmt	KO_vs_WT	1.452	0.00892	20.6	Intergenic	-0.373	0.0464	314.2	Stable	Stable	Other		
+Snx17	KO_vs_WT	-1.516	0.0106	26.6	intron (NM_153680, intron 3 of 14)	0.308	0.00413	2031.6	Stable	Stable	Other		
+Myo5a	KO_vs_WT	-1.426	0.00589	37.1	intron (NM_010864, intron 1 of 40)	-0.396	0.000226	2652.4	Stable	Stable	Other		
+Cd2ap	KO_vs_WT	-1.506	0.000368	48.8	Intergenic	-0.314	0.00267	3347.6	Stable	Stable	Other		
+Ldhb	KO_vs_WT	1.557	0.00684	18.1	Intergenic	-0.262	0.0423	9510.4	Stable	Stable	Other		
+Cars2	KO_vs_WT	1.498	0.000373	36	intron (NM_024248, intron 6 of 14)	-0.32	0.0165	866	Stable	Stable	Other		
+Rap1gap	KO_vs_WT	-1.334	0.00146	90.6	Intergenic	-0.484	0.0161	374.9	Stable	Stable	Other		
+Krt18	KO_vs_WT	1.403	0.036	12.2	Intergenic	-0.412	0.0204	3336.2	Stable	Stable	Other		
+Mocs3	KO_vs_WT	-1.464	0.00994	19.7	Intergenic	0.349	0.0293	417.9	Stable	Stable	Other		
+Marcksl1	KO_vs_WT	-1.345	0.000158	109.1	Intergenic	0.467	2.82e-07	16076.6	Stable	Stable	Other		
+Iqsec1	KO_vs_WT	1.464	1.43e-05	59.5	promoter-TSS (NM_001134384)	-0.347	0.0122	1384.5	Stable	Stable	Other		
+Nodal	KO_vs_WT	1.421	0.00598	19.6	Intergenic	-0.389	0.0126	2716.8	Stable	Stable	Other		
+Manba	KO_vs_WT	-1.416	0.000727	47.9	intron (NM_027288, intron 13 of 16)	-0.392	0.011	621.9	Stable	Stable	Other		
+Pianp	KO_vs_WT	1.331	6.1e-05	117.5	exon (NM_001145926, exon 3 of 6)	-0.476	0.0133	324.9	Stable	Stable	Other		
+Timm44	KO_vs_WT	-1.379	0.00892	26.5	3' UTR (NM_010485, exon 6 of 6)	-0.428	7.01e-05	2526.8	Stable	Stable	Other		
+Slc10a7	KO_vs_WT	-1.458	0.0123	19.7	intron (NR_104094, intron 4 of 9)	-0.347	0.0198	975.4	Stable	Stable	Other		
+C1galt1	KO_vs_WT	1.523	0.0237	11.8	Intergenic	-0.278	0.0348	1284.7	Stable	Stable	Other		
+Atrnl1	KO_vs_WT	1.35	0.0333	13.7	intron (NM_181415, intron 24 of 28)	0.45	0.00401	880.2	Stable	Stable	Other		
+Ralgds	KO_vs_WT	-1.48	0.000289	56.2	Intergenic	-0.32	0.0488	957.5	Stable	Stable	Other		
+Fbxo34	KO_vs_WT	-1.511	0.000492	37.7	intron (NR_027414, intron 4 of 5)	-0.285	0.0137	1395.9	Stable	Stable	Other		
+Cdk14	KO_vs_WT	1.4	0.0448	12.4	intron (NM_011074, intron 2 of 14)	0.392	0.0219	368.6	Stable	Stable	Other		
+Rplp1	KO_vs_WT	-1.471	0.00131	36.3	Intergenic	0.317	0.0163	58939.4	Stable	Stable	Other		
+Atic	KO_vs_WT	-1.513	7.43e-05	57.3	Intergenic	0.274	0.00251	12890.8	Stable	Stable	Other		
+Rab28	KO_vs_WT	-1.446	0.0425	11.8	intron (NM_027295, intron 4 of 6)	0.333	0.0138	1041.1	Stable	Stable	Other		
+Magt1	KO_vs_WT	-1.507	0.00454	21.3	intron (NM_001377003, intron 7 of 9)	-0.271	0.0343	1363.7	Stable	Stable	Other		
+Rffl	KO_vs_WT	1.416	0.00484	21.4	exon (NM_001164569, exon 8 of 8)	-0.362	0.0125	715.2	Stable	Stable	Other		
+Ncoa2	KO_vs_WT	-1.506	0.0182	16.6	Intergenic	0.27	0.0325	1766.1	Stable	Stable	Other		
+Fzd5	KO_vs_WT	-1.305	0.000114	265.1	3' UTR (NM_022721, exon 2 of 2)	-0.465	0.0058	1012.9	Stable	Stable	Other		
+Pop4	KO_vs_WT	-1.471	0.000517	52.6	Intergenic	0.288	0.0199	2331.1	Stable	Stable	Other		
+Stox2	KO_vs_WT	1.3	0.00126	49.6	Intergenic	0.457	0.00467	960.3	Stable	Stable	Other		
+Tjp2	KO_vs_WT	-1.429	0.00131	48.8	intron (NM_011597, intron 1 of 22)	-0.327	0.00152	6088	Stable	Stable	Other		
+Igsf3	KO_vs_WT	-1.269	0.0261	19.5	intron (NM_207205, intron 2 of 10)	0.485	0.00184	991.3	Stable	Stable	Other		
+Usp38	KO_vs_WT	1.499	0.000754	41.5	Intergenic	-0.253	0.0462	1564.7	Stable	Stable	Other		
+Eci2	KO_vs_WT	-1.41	0.00898	22.9	Intergenic	0.341	0.00909	867.9	Stable	Stable	Other		
+Swap70	KO_vs_WT	1.338	0.0114	25.8	Intergenic	-0.412	2.27e-05	3035.1	Stable	Stable	Other		
+Acap2	KO_vs_WT	-1.455	0.000478	74.1	Intergenic	-0.291	0.0271	1544.6	Stable	Stable	Other		
+Sdc2	KO_vs_WT	1.394	0.000642	43	intron (NM_008304, intron 1 of 4)	0.352	0.034	566.5	Stable	Stable	Other		
+Tgif1	KO_vs_WT	-1.251	0.00073	328.7	Intergenic	0.489	0.000269	3025	Stable	Stable	Other		
+Prkci	KO_vs_WT	-1.455	0.000273	58.9	intron (NM_008857, intron 1 of 17)	-0.28	0.0223	3857.8	Stable	Stable	Other		
+Tubgcp4	KO_vs_WT	1.296	0.0473	15.3	intron (NM_001290830, intron 16 of 26)	0.439	0.000936	794.4	Stable	Stable	Other		
+Aebp2	KO_vs_WT	1.274	0.00163	52.1	Intergenic	-0.459	4.89e-05	3081.1	Stable	Stable	Other		
+Shroom2	KO_vs_WT	-1.412	0.0291	15.6	intron (NM_172441, intron 1 of 9)	-0.32	0.0271	1582.7	Stable	Stable	Other		
+Esco2	KO_vs_WT	-1.3	9.6e-05	239.7	promoter-TSS (NM_028039)	-0.429	0.000869	1787.4	Stable	Stable	Other		
+Tamm41	KO_vs_WT	1.469	0.00303	23.2	Intergenic	0.26	0.0287	1703.9	Stable	Stable	Other		
+Lysmd3	KO_vs_WT	-1.282	0.0253	54.4	Intergenic	-0.445	0.00142	636.3	Stable	Stable	Other		
+Prex2	KO_vs_WT	-1.315	0.000317	174.8	intron (NM_029525, intron 37 of 39)	-0.412	0.018	424.7	Stable	Stable	Other		
+Eif4a2	KO_vs_WT	-1.406	0.00126	68.4	Intergenic	-0.31	0.0127	10262.4	Stable	Stable	Other		
+F11r	KO_vs_WT	-1.297	0.000143	91.8	exon (NM_172647, exon 3 of 10)	-0.415	9.34e-05	2473.7	Stable	Stable	Other		
+Arid1b	KO_vs_WT	-1.249	0.0408	22.7	intron (NM_001085355, intron 2 of 19)	0.461	6.69e-05	1984.3	Stable	Stable	Other		
+Syt7	KO_vs_WT	-1.233	0.00998	31.8	intron (NM_001373944, intron 1 of 11)	0.477	0.00489	433.2	Stable	Stable	Other		
+Fam3c	KO_vs_WT	1.436	0.00269	32.7	Intergenic	-0.272	0.0491	2156.8	Stable	Stable	Other		
+Lurap1l	KO_vs_WT	1.216	0.0077	31.9	Intergenic	-0.49	0.0244	204.3	Stable	Stable	Other		
+Tpgs2	KO_vs_WT	1.389	0.0323	13	intron (NM_001289655, intron 5 of 25)	0.314	0.0495	764.7	Stable	Stable	Other		
+Vwa8	KO_vs_WT	-1.369	0.00351	34.4	intron (NM_027906, intron 1 of 44)	-0.334	0.0174	976.5	Stable	Stable	Other		
+Sall4	KO_vs_WT	1.332	0.0323	17.1	Intergenic	0.37	0.00386	7328.4	Stable	Stable	Other		
+Arl15	KO_vs_WT	-1.229	2.59e-05	222	intron (NM_172595, intron 1 of 4)	-0.467	0.000506	961.7	Stable	Stable	Other		
+Arhgef10l	KO_vs_WT	-1.246	0.000588	166	intron (NM_001112722, intron 1 of 27)	0.445	0.0426	308.4	Stable	Stable	Other		
+Emg1	KO_vs_WT	1.366	0.0165	17.6	intron (NR_149320, intron 1 of 11)	0.324	0.00237	6194.4	Stable	Stable	Other		
+Abcg2	KO_vs_WT	1.381	0.00321	31.4	Intergenic	0.308	0.00361	4793.2	Stable	Stable	Other		
+Arhgef19	KO_vs_WT	-1.246	0.00436	41	Intergenic	-0.44	0.0218	421.6	Stable	Stable	Other		
+Prkar1a	KO_vs_WT	-1.417	0.000181	67.6	Intergenic	0.264	0.0141	5860.7	Stable	Stable	Other		
+Sacs	KO_vs_WT	-1.203	0.00219	583.5	intron (NM_172809, intron 2 of 9)	0.478	0.00132	715.4	Stable	Stable	Other		
+Rabl2	KO_vs_WT	1.301	0.000251	113.8	Intergenic	0.379	0.0479	351.1	Stable	Stable	Other		
+Bach2	KO_vs_WT	1.221	0.00423	61.1	Intergenic	0.455	0.0353	192.5	Stable	Stable	Other		
+Rxrg	KO_vs_WT	-1.247	0.0107	25.1	Intergenic	0.422	0.0225	347.2	Stable	Stable	Other		
+Supt4a	KO_vs_WT	1.249	0.0262	26.3	intron (NM_001363437, intron 2 of 8)	0.418	0.0012	2562.6	Stable	Stable	Other		
+Klhl24	KO_vs_WT	-1.341	0.0203	21.5	Intergenic	0.325	0.00799	2179.3	Stable	Stable	Other		
+Rnf44	KO_vs_WT	1.385	0.0144	19.4	Intergenic	0.281	0.0196	6927.9	Stable	Stable	Other		
+Sall1	KO_vs_WT	1.384	0.00434	24.1	Intergenic	0.282	0.0348	5657.9	Stable	Stable	Other		
+Spry1	KO_vs_WT	-1.206	0.000115	132.8	exon (NM_001305440, exon 3 of 3)	-0.457	0.00257	880.3	Stable	Stable	Other		
+F2r	KO_vs_WT	-1.225	0.000936	144.6	intron (NM_027711, intron 28 of 35)	0.435	0.000114	2372.5	Stable	Stable	Other		
+Etl4	KO_vs_WT	-1.286	0.000545	100.4	intron (NM_001369134, intron 3 of 20)	-0.373	0.012	2675.5	Stable	Stable	Other		
+Kbtbd2	KO_vs_WT	1.254	0.00241	35.2	Intergenic	-0.402	0.00234	2121.6	Stable	Stable	Other		
+Qtrt1	KO_vs_WT	-1.282	0.0205	30.3	intron (NM_021888, intron 5 of 9)	0.373	0.00149	1252.3	Stable	Stable	Other		
+Ndufaf4	KO_vs_WT	-1.175	0.0107	35.5	Intergenic	0.479	0.000808	1286.4	Stable	Stable	Other		
+Pttg1ip	KO_vs_WT	1.264	0.00127	46.6	Intergenic	-0.39	0.00166	2294.2	Stable	Stable	Other		
+Cep19	KO_vs_WT	-1.267	0.000283	66.6	Intergenic	0.386	0.024	485.4	Stable	Stable	Other		
+Rab3gap2	KO_vs_WT	-1.331	1.43e-05	231.5	intron (NM_001163754, intron 1 of 34)	-0.321	0.0122	1842.6	Stable	Stable	Other		
+Fgfr1	KO_vs_WT	1.195	0.00365	47.9	Intergenic	0.456	7.14e-07	6247.3	Stable	Stable	Other		
+Mtcl1	KO_vs_WT	-1.337	0.000169	74.9	intron (NM_001114098, intron 10 of 14)	-0.308	0.0206	5843.9	Stable	Stable	Other		
+Bend5	KO_vs_WT	-1.241	0.0044	100.2	intron (NM_030231, intron 5 of 12)	-0.403	0.0259	345.2	Stable	Stable	Other		
+Nav2	KO_vs_WT	-1.276	0.00491	35.6	intron (NM_001111016, intron 2 of 38)	-0.368	0.0236	1785.5	Stable	Stable	Other		
+Abhd4	KO_vs_WT	-1.15	0.000523	227.9	promoter-TSS (NM_001205181)	-0.492	9.86e-06	2653	Stable	Stable	Other		
+Ndel1	KO_vs_WT	-1.165	0.000763	108.8	intron (NM_175260, intron 38 of 40)	-0.476	2.45e-05	1197.7	Stable	Stable	Other		
+Sulf1	KO_vs_WT	-1.287	9e-05	285.7	promoter-TSS (NM_001198565)	0.353	0.000605	6156.9	Stable	Stable	Other		
+Yipf5	KO_vs_WT	-1.266	0.0267	30.9	Intergenic	-0.372	0.000776	1680.7	Stable	Stable	Other		
+Tmem181b-ps	KO_vs_WT	-1.233	5.14e-05	191.3	Intergenic	-0.403	0.0158	371.7	Stable	Stable	Other		
+Pgap1	KO_vs_WT	-1.233	0.00187	48.3	Intergenic	-0.401	0.00362	2344	Stable	Stable	Other		
+Chfr	KO_vs_WT	-1.369	0.0115	22.5	Intergenic	-0.265	0.0186	1856.6	Stable	Stable	Other		
+Gtf2b	KO_vs_WT	-1.246	0.0174	46	Intergenic	0.385	0.00238	1483.4	Stable	Stable	Other		
+Ephx2	KO_vs_WT	-1.16	0.0103	59.5	intron (NM_007940, intron 1 of 18)	-0.468	0.00888	665.1	Stable	Stable	Other		
+Kctd3	KO_vs_WT	-1.312	3.76e-05	107.9	intron (NM_021408, intron 48 of 70)	-0.313	0.00808	3793.3	Stable	Stable	Other		
+Myo1b	KO_vs_WT	-1.131	0.000811	93.3	intron (NM_010863, intron 2 of 29)	0.494	5.74e-06	1943.2	Stable	Stable	Other		
+Psmb5	KO_vs_WT	-1.219	9.55e-05	114.3	promoter-TSS (NM_011186)	0.406	0.00178	4429.5	Stable	Stable	Other		
+Rfc3	KO_vs_WT	1.218	0.0458	15.9	Intergenic	0.404	0.00218	2966.4	Stable	Stable	Other		
+Ccdc71l	KO_vs_WT	-1.244	0.032	19.5	Intergenic	0.372	0.00893	723.6	Stable	Stable	Other		
+Pmepa1	KO_vs_WT	-1.131	0.00369	47.5	Intergenic	-0.485	0.00102	839	Stable	Stable	Other		
+Tcf7l1	KO_vs_WT	-1.291	0.0131	41.3	intron (NM_001079822, intron 3 of 12)	-0.323	0.0144	4380.8	Stable	Stable	Other		
+Deptor	KO_vs_WT	-1.268	0.00253	43.6	intron (NM_001037937, intron 1 of 8)	-0.345	0.0469	1039	Stable	Stable	Other		
+Stk38l	KO_vs_WT	-1.247	0.000717	53.8	Intergenic	-0.363	0.00263	931.4	Stable	Stable	Other		
+Tmem98	KO_vs_WT	1.296	0.0213	17.9	Intergenic	0.313	0.018	763.9	Stable	Stable	Other		
+Asic1	KO_vs_WT	1.138	0.0101	46	intron (NM_009597, intron 3 of 11)	-0.469	0.00799	318.6	Stable	Stable	Other		
+Cox7c	KO_vs_WT	-1.22	0.00662	78.9	Intergenic	0.385	0.0167	5576.7	Stable	Stable	Other		
+Cspp1	KO_vs_WT	-1.136	0.028	22.8	intron (NM_026493, intron 3 of 29)	-0.469	8.87e-05	1430.7	Stable	Stable	Other		
+Porcn	KO_vs_WT	-1.157	0.0151	61.3	promoter-TSS (NM_001308474)	0.444	0.0304	574.8	Stable	Stable	Other		
+Cenpw	KO_vs_WT	-1.197	0.0272	22.8	Intergenic	0.4	0.0207	994.8	Stable	Stable	Other		
+Ctif	KO_vs_WT	1.219	0.0144	24.7	intron (NM_201354, intron 1 of 11)	0.377	0.041	248.7	Stable	Stable	Other		
+Gas5	KO_vs_WT	-1.268	0.032	23.2	Intergenic	-0.328	0.0146	2684.3	Stable	Stable	Other		
+Ctsb	KO_vs_WT	-1.164	0.00113	198.4	intron (NM_007798, intron 1 of 9)	-0.432	0.00055	5438.1	Stable	Stable	Other		
+Zbtb33	KO_vs_WT	1.265	0.0368	17.3	Intergenic	0.329	0.0205	939.4	Stable	Stable	Other		
+Arnt2	KO_vs_WT	-1.257	0.0145	32.9	intron (NM_007488, intron 1 of 18)	0.335	0.00916	945.6	Stable	Stable	Other		
+Arhgap29	KO_vs_WT	-1.246	0.0152	38.5	Intergenic	-0.345	0.0167	1076.9	Stable	Stable	Other		
+Snhg6	KO_vs_WT	-1.26	0.0176	27.6	Intergenic	-0.328	0.0249	858.6	Stable	Stable	Other		
+Ahnak	KO_vs_WT	-1.152	0.000523	111.4	intron (NM_001039959, intron 1 of 5)	-0.436	0.0286	971.9	Stable	Stable	Other		
+Rab33b	KO_vs_WT	1.099	0.0188	27.5	3' UTR (NM_080793, exon 8 of 8)	-0.485	0.00955	266.6	Stable	Stable	Other		
+Sesn2	KO_vs_WT	-1.102	0.00764	38.7	intron (NM_144907, intron 1 of 9)	-0.481	0.000147	3756.1	Stable	Stable	Other		
+Ddit4l	KO_vs_WT	1.177	0.0228	26.2	Intergenic	-0.405	0.0242	545.1	Stable	Stable	Other		
+Akna	KO_vs_WT	-1.151	0.000362	93	intron (NM_028640, intron 7 of 11)	0.429	0.0251	294.4	Stable	Stable	Other		
+Gse1	KO_vs_WT	1.223	0.0232	24	Intergenic	-0.352	0.00799	2432	Stable	Stable	Other		
+Tbc1d16	KO_vs_WT	1.251	0.00801	26.5	intron (NM_001347625, intron 3 of 11)	0.322	0.0388	1964.3	Stable	Stable	Other		
+Usp44	KO_vs_WT	1.132	0.0158	29.8	promoter-TSS (NM_001376981)	-0.439	0.00373	981.5	Stable	Stable	Other		
+Galnt7	KO_vs_WT	1.138	0.0275	30.3	Intergenic	0.431	0.000931	1660.6	Stable	Stable	Other		
+B4galt5	KO_vs_WT	-1.128	0.00855	67.4	intron (NM_019835, intron 1 of 8)	0.438	0.0247	804.3	Stable	Stable	Other		
+Polr2f	KO_vs_WT	-1.173	0.0411	21.5	intron (NM_027231, intron 1 of 4)	0.392	0.00925	3085.2	Stable	Stable	Other		
+Atxn7l3b	KO_vs_WT	-1.176	0.00991	60.8	Intergenic	0.383	0.00322	1903.1	Stable	Stable	Other		
+Ift122	KO_vs_WT	1.074	0.00174	84.9	exon (NM_001167763, exon 9 of 29)	0.48	0.000102	761	Stable	Stable	Other		
+Klhl13	KO_vs_WT	-1.157	0.05	17.4	intron (NM_001381896, intron 1 of 7)	0.396	0.00286	815.8	Stable	Stable	Other		
+Gfod2	KO_vs_WT	1.148	0.0382	19.5	intron (NM_145824, intron 6 of 13)	0.404	0.00629	682.2	Stable	Stable	Other		
+Pip4k2c	KO_vs_WT	1.181	0.00746	39.3	TTS (NM_001039000)	-0.368	0.000768	1768.5	Stable	Stable	Other		
+Zfp282	KO_vs_WT	1.093	0.0326	33.1	exon (NM_027477, exon 6 of 6)	0.455	7.25e-05	1153.3	Stable	Stable	Other		
+Zmiz1	KO_vs_WT	-1.13	0.000478	140.3	Intergenic	-0.418	0.000144	3218.9	Stable	Stable	Other		
+Rpl11	KO_vs_WT	-1.214	0.000971	63.2	Intergenic	0.329	0.0386	10135.4	Stable	Stable	Other		
+Atp1a3	KO_vs_WT	1.049	0.0336	34.2	intron (NM_001290469, intron 3 of 22)	-0.493	0.00584	512.4	Stable	Stable	Other		
+Col18a1	KO_vs_WT	-1.094	0.000682	156.3	Intergenic	-0.446	0.000541	10231.4	Stable	Stable	Other		
+Litaf	KO_vs_WT	1.191	0.0155	65.7	intron (NM_019980, intron 1 of 3)	0.348	0.0121	991.8	Stable	Stable	Other		
+Rgs3	KO_vs_WT	-1.05	0.000661	176.9	intron (NM_134257, intron 10 of 15)	0.487	0.015	273.4	Stable	Stable	Other		
+Map4k4	KO_vs_WT	-1.123	0.000431	128.2	intron (NM_008696, intron 2 of 30)	0.413	1.13e-05	9604	Stable	Stable	Other		
+Pdgfa	KO_vs_WT	-1.142	0.00546	43.1	TTS (NM_008808)	0.39	0.0272	544.2	Stable	Stable	Other		
+Mfap4	KO_vs_WT	1.048	0.0112	90.5	promoter-TSS (NM_001347545)	0.483	0.0279	270.4	Stable	Stable	Other		
+Rhpn2	KO_vs_WT	-1.084	0.0219	36.3	intron (NM_027897, intron 1 of 14)	-0.447	0.00028	2131	Stable	Stable	Other		
+Apex1	KO_vs_WT	-1.185	0.000279	279.3	promoter-TSS (NM_009687)	0.345	0.0012	3465.2	Stable	Stable	Other		
+Ptprk	KO_vs_WT	-1.238	0.009	43.9	Intergenic	0.291	0.011	2193.2	Stable	Stable	Other		
+Ptpdc1	KO_vs_WT	1.088	0.0199	45.4	exon (NM_001301781, exon 8 of 11)	-0.439	0.0486	261.7	Stable	Stable	Other		
+Rreb1	KO_vs_WT	-1.14	0.000694	116.6	Intergenic	0.387	0.0359	1594.7	Stable	Stable	Other		
+Hilpda	KO_vs_WT	1.051	0.0438	26.3	Intergenic	0.474	0.0133	395.6	Stable	Stable	Other		
+Csrp1	KO_vs_WT	-1.139	0.000327	209.6	Intergenic	-0.385	0.00834	3285.6	Stable	Stable	Other		
+Msh6	KO_vs_WT	-1.173	0.0021	58.4	Intergenic	-0.346	0.000231	12099.7	Stable	Stable	Other		
+Bcl2l11	KO_vs_WT	1.025	0.00535	106.2	Intergenic	-0.491	1.59e-05	1261.4	Stable	Stable	Other		
+Itga5	KO_vs_WT	-1.121	0.00321	75.3	Intergenic	-0.392	0.0241	1667.7	Stable	Stable	Other		
+Ly75	KO_vs_WT	-1.127	0.00179	84.6	Intergenic	0.386	0.0352	636.7	Stable	Stable	Other		
+Btg1	KO_vs_WT	-1.179	0.00873	38.2	Intergenic	-0.333	0.036	1524.6	Stable	Stable	Other		
+Cenpa	KO_vs_WT	-1.228	0.00441	44.3	TTS (NM_175675)	0.283	0.00281	4697.9	Stable	Stable	Other		
+Ak2	KO_vs_WT	-1.241	0.00584	32.4	intron (NM_001033966, intron 1 of 5)	0.269	0.0152	5449.4	Stable	Stable	Other		
+Gmppa	KO_vs_WT	-1.026	0.00315	99.6	promoter-TSS (NM_001357171)	-0.484	7.06e-05	1048.4	Stable	Stable	Other		
+Frmd4a	KO_vs_WT	-1.07	0.00479	93	intron (NM_172475, intron 11 of 22)	0.438	0.0104	611.1	Stable	Stable	Other		
+Use1	KO_vs_WT	1.119	0.022	26.3	intron (NM_001142322, intron 16 of 39)	0.386	0.00435	3343.5	Stable	Stable	Other		
+Ahcyl2	KO_vs_WT	-1.102	0.0202	48.2	intron (NM_001171000, intron 1 of 16)	-0.402	0.00208	1118.2	Stable	Stable	Other		
+Dhx32	KO_vs_WT	1.196	0.00594	42.6	intron (NM_025850, intron 1 of 10)	-0.308	0.00706	2043.2	Stable	Stable	Other		
+Sptbn2	KO_vs_WT	1.182	0.0132	32.6	intron (NM_021287, intron 2 of 36)	-0.318	0.0317	1204.3	Stable	Stable	Other		
+Ubl3	KO_vs_WT	-1	0.0169	74.1	intron (NM_001359199, intron 4 of 6)	-0.5	0.000544	1210	Stable	Stable	Other		
+Rap1gap2	KO_vs_WT	-1.015	0.00555	62.6	intron (NR_157089, intron 2 of 25)	-0.483	0.0278	157.1	Stable	Stable	Other		
+Idh2	KO_vs_WT	-1.183	0.00647	39.4	intron (NM_173011, intron 1 of 10)	0.312	0.00443	2927.7	Stable	Stable	Other		
+Fmnl2	KO_vs_WT	-1.208	0.00139	67.6	intron (NM_172409, intron 1 of 26)	0.287	0.042	2630.4	Stable	Stable	Other		
+Bcor	KO_vs_WT	-1.092	0.00996	51.4	Intergenic	0.402	0.000246	3648.9	Stable	Stable	Other		
+Spred1	KO_vs_WT	1.163	0.0441	39.1	Intergenic	0.331	0.00942	2786.2	Stable	Stable	Other		
+Pole4	KO_vs_WT	-1.197	0.00113	98.5	Intergenic	0.296	0.0228	1972.4	Stable	Stable	Other		
+Smyd2	KO_vs_WT	-1.116	0.000377	175.3	intron (NM_026796, intron 1 of 11)	0.377	0.0063	1080.7	Stable	Stable	Other		
+Dcaf6	KO_vs_WT	-1.077	0.000437	964.2	promoter-TSS (NM_028759)	-0.415	0.0147	515.7	Stable	Stable	Other		
+Agk	KO_vs_WT	1.173	0.0205	25.1	Intergenic	0.311	0.0236	875	Stable	Stable	Other		
+Crtc3	KO_vs_WT	1.099	0.0397	20.8	intron (NM_016721, intron 37 of 37)	-0.385	0.0484	314.9	Stable	Stable	Other		
+Cdc42ep4	KO_vs_WT	1.035	0.00628	53	Intergenic	0.446	0.000846	1960.9	Stable	Stable	Other		
+Actr3b	KO_vs_WT	1.087	0.0445	22.4	intron (NM_001004365, intron 9 of 11)	-0.393	0.0262	331.7	Stable	Stable	Other		
+Lpgat1	KO_vs_WT	-1.164	0.00157	79.3	Intergenic	-0.314	0.0223	1668.8	Stable	Stable	Other		
+Itgav	KO_vs_WT	-1.174	0.00704	51.1	intron (NM_008402, intron 4 of 29)	-0.303	0.0415	1035.9	Stable	Stable	Mechanosensitive	Mechano	
+Zbtb7a	KO_vs_WT	-0.988	0.00134	212.8	intron (NM_010731, intron 1 of 2)	-0.488	0.000578	733.9	Stable	Stable	Other		
+Gk5	KO_vs_WT	-1.12	0.0449	46	Intergenic	-0.355	0.0116	618.1	Stable	Stable	Other		
+Rhoq	KO_vs_WT	-0.981	0.00918	61.6	intron (NM_145491, intron 2 of 4)	-0.493	0.000244	840.2	Stable	Stable	Other		
+Zfp422	KO_vs_WT	1.189	0.0167	26.6	Intergenic	0.285	0.0243	1295.9	Stable	Stable	Other		
+Hgsnat	KO_vs_WT	-1.129	0.0123	36.7	intron (NM_008432, intron 26 of 26)	0.342	0.0124	787.3	Stable	Stable	Other		
+Ppia	KO_vs_WT	-1.183	0.00556	39.9	Intergenic	0.287	0.0307	35748.5	Stable	Stable	Other		
+Ptbp2	KO_vs_WT	1.213	0.0147	22.8	Intergenic	0.256	0.0311	3670.6	Stable	Stable	Other		
+Tmem161a	KO_vs_WT	1.165	0.0173	38.8	exon (NM_001310055, exon 5 of 9)	0.304	0.00953	1351.5	Stable	Stable	Other		
+Mcf2l	KO_vs_WT	-1.009	0.00192	174.4	intron (NM_001371050, intron 1 of 28)	-0.46	0.00192	527.1	Stable	Stable	Other		
+Spc24	KO_vs_WT	-1.127	0.00878	174.2	3' UTR (NM_145611, exon 12 of 12)	0.341	0.00208	2088	Stable	Stable	Other		
+Ube2r2	KO_vs_WT	-1.196	0.00498	51.1	intron (NM_026275, intron 1 of 4)	0.272	0.00905	3828.1	Stable	Stable	Other		
+Uhrf2	KO_vs_WT	1.186	0.0469	16.6	Intergenic	0.282	0.0275	2873.6	Stable	Stable	Other		
+Ebpl	KO_vs_WT	-1.035	0.00595	193.9	exon (NM_026598, exon 1 of 4)	0.432	0.0039	638.5	Stable	Stable	Other		
+Malsu1	KO_vs_WT	-1.142	0.0127	73.2	intron (NM_023670, intron 10 of 14)	0.323	0.0467	859.6	Stable	Stable	Other		
+Enc1	KO_vs_WT	-1.008	0.0192	72.3	Intergenic	-0.454	0.00348	5228.2	Stable	Stable	Other		
+Fam131b	KO_vs_WT	1.085	0.0145	37	exon (NM_013491, exon 17 of 23)	0.376	0.0197	634	Stable	Stable	Other		
+Rbfox2	KO_vs_WT	-1.179	0.0353	25	intron (NM_001286417, intron 2 of 11)	0.276	0.0229	2782.8	Stable	Stable	Other		
+Trim24	KO_vs_WT	-1.191	0.00835	35.6	Intergenic	-0.262	0.00893	4801.9	Stable	Stable	Other		
+Unc119b	KO_vs_WT	-1.147	0.00519	79.7	3' UTR (NM_175403, exon 5 of 5)	0.306	0.0124	3129.5	Stable	Stable	Other		
+Tbk1	KO_vs_WT	-1.188	0.0132	28.3	intron (NM_001081056, intron 16 of 24)	-0.265	0.042	1140.5	Stable	Stable	Other		
+Atp11a	KO_vs_WT	-1	0.0352	37.7	intron (NM_015804, intron 1 of 28)	-0.45	0.00324	903	Stable	Stable	Other		
+Nhlrc3	KO_vs_WT	-0.995	0.0291	31.8	Intergenic	-0.455	0.00229	835.3	Stable	Stable	Other		
+Rcn1	KO_vs_WT	-1.158	0.00498	43.6	Intergenic	0.291	0.0248	3982.9	Stable	Stable	Other		
+Lancl2	KO_vs_WT	1.148	0.0146	33.8	Intergenic	0.3	0.0126	1508.6	Stable	Stable	Other		
+Lig1	KO_vs_WT	-1.191	0.00862	66.1	intron (NM_001199310, intron 14 of 28)	0.255	0.0116	11015.8	Stable	Stable	Other		
+Creb3l1	KO_vs_WT	0.959	0.0414	27.8	Intergenic	-0.484	0.0296	348.6	Stable	Stable	Other		
+Krt19	KO_vs_WT	0.946	0.014	142.3	exon (NM_008471, exon 1 of 6)	-0.494	0.0281	588.7	Stable	Stable	Other		
+Lrrc1	KO_vs_WT	-1.181	0.0194	30.8	intron (NM_001146048, intron 1 of 13)	-0.258	0.0349	1270.3	Stable	Stable	Other		
+Slc25a36	KO_vs_WT	-1.022	0.000827	170.1	Intergenic	-0.417	0.000444	2554.2	Stable	Stable	Other		
+Cdc37l1	KO_vs_WT	-1.138	0.0173	115.2	intron (NR_165054, intron 5 of 7)	-0.301	0.0413	805.3	Stable	Stable	Other		
+Ruvbl1	KO_vs_WT	-1.139	0.000546	103.3	intron (NM_019685, intron 6 of 10)	0.299	0.00502	4535.2	Stable	Stable	Other		
+Aldh18a1	KO_vs_WT	-1.112	0.014	39.2	intron (NM_026260, intron 13 of 13)	0.325	0.0087	2539.1	Stable	Stable	Other		
+Pak1	KO_vs_WT	1.106	0.00752	42.5	intron (NM_001357364, intron 1 of 14)	0.328	0.00625	2880.2	Stable	Stable	Other		
+Dnajb9	KO_vs_WT	-0.999	0.0446	39.2	Intergenic	-0.434	0.0245	683.2	Stable	Stable	Other		
+Rrm2	KO_vs_WT	-1.07	0.00641	49.5	TTS (NM_009104)	0.362	0.00164	8066.1	Stable	Stable	Other		
+Itpk1	KO_vs_WT	-1.066	0.00161	142.4	Intergenic	-0.365	0.000718	1755.2	Stable	Stable	Other		
+Pisd	KO_vs_WT	1.024	0.0426	24.9	intron (NM_177298, intron 3 of 7)	-0.405	0.0143	3140.7	Stable	Stable	Other		
+Abcc5	KO_vs_WT	-1.129	0.00356	62	intron (NM_013790, intron 11 of 29)	-0.298	0.0307	2748.2	Stable	Stable	Other		
+Bcar1	KO_vs_WT	-1.129	0.000112	249.7	Intergenic	-0.293	0.00967	5216.9	Stable	Stable	Other		
+Ndrg2	KO_vs_WT	-0.92	0.0316	53.5	Intergenic	-0.498	1.7e-05	1891.9	Stable	Stable	Other		
+Ppil3	KO_vs_WT	-1.046	0.00045	254.3	promoter-TSS (NM_001285826)	0.372	0.0132	801.4	Stable	Stable	Other		
+Akap12	KO_vs_WT	0.969	0.0377	31.4	Intergenic	-0.445	5.03e-05	14671.2	Stable	Stable	Other		
+Arhgap32	KO_vs_WT	-1.007	0.0071	65.7	Intergenic	-0.407	0.00396	1527.5	Stable	Stable	Other		
+Pja1	KO_vs_WT	-1.015	0.0299	34.2	Intergenic	0.397	0.000307	2407	Stable	Stable	Other		
+Ier2	KO_vs_WT	-0.991	0.00287	234.5	Intergenic	0.42	3.42e-05	4604.6	Stable	Stable	Other		
+Paics	KO_vs_WT	-1.027	0.0408	31.8	intron (NM_172146, intron 1 of 10)	0.384	0.000267	21346	Stable	Stable	Other		
+Slc44a1	KO_vs_WT	-1.038	0.014	35.7	Intergenic	-0.37	0.00371	1630	Stable	Stable	Other		
+Tbca	KO_vs_WT	1.079	0.0131	35.9	Intergenic	0.329	0.0223	4347.9	Stable	Stable	Other		
+Rhbdd2	KO_vs_WT	-1.062	0.00157	117	3' UTR (NM_001357037, exon 5 of 5)	0.345	0.00942	682.2	Stable	Stable	Other		
+Kcnh2	KO_vs_WT	0.925	0.0335	56.5	exon (NM_013569, exon 4 of 15)	-0.481	0.000607	556.1	Stable	Stable	Other		
+Tubb4b	KO_vs_WT	-1.013	0.00271	126.4	TTS (NM_080854)	-0.393	4.32e-05	17743.1	Stable	Stable	Other		
+Zmynd11	KO_vs_WT	-1.12	0.0259	53.8	intron (NM_001081426, intron 18 of 36)	0.285	0.00533	2138.6	Stable	Stable	Other		
+Ercc4	KO_vs_WT	-1.023	0.0253	50.3	Intergenic	-0.381	0.0224	517.6	Stable	Stable	Other		
+Evpl	KO_vs_WT	0.971	0.0203	54.3	intron (NM_025276, intron 7 of 21)	-0.432	0.0448	210.3	Stable	Stable	Other		
+Rptor	KO_vs_WT	-1.106	0.00736	45.8	intron (NM_028898, intron 3 of 33)	0.294	0.0308	2181	Stable	Stable	Other		
+Lmnb1	KO_vs_WT	-1.089	0.0327	24.4	Intergenic	0.311	0.00765	14261.4	Stable	Stable	Mechanosensitive	Mechano	
+Nxn	KO_vs_WT	-1.129	0.00743	93.4	intron (NM_008750, intron 1 of 7)	-0.271	0.0368	2131.5	Stable	Stable	Other		
+Atp10d	KO_vs_WT	-1.104	0.0166	30	intron (NR_003966, intron 1 of 22)	-0.295	0.0262	1197.1	Stable	Stable	Other		
+Dnmt3b	KO_vs_WT	1.046	0.00413	76.9	Intergenic	-0.352	0.00108	51004.6	Stable	Stable	Other	Stemness	
+Gns	KO_vs_WT	-0.98	0.0028	112.3	intron (NM_138956, intron 1 of 4)	-0.418	0.00011	3057.8	Stable	Stable	Other		
+Capn2	KO_vs_WT	-1.078	0.000601	121.4	intron (NM_009794, intron 2 of 20)	0.319	0.00695	1279.9	Stable	Stable	Other		
+Hmgxb4	KO_vs_WT	1.002	0.0129	56	intron (NM_178017, intron 5 of 10)	-0.395	8.23e-05	4394.2	Stable	Stable	Other		
+Sipa1l2	KO_vs_WT	1.065	0.000825	91	Intergenic	-0.332	0.00755	1697.1	Stable	Stable	Other		
+Pikfyve	KO_vs_WT	-0.938	0.0143	296.1	promoter-TSS (NM_011086)	-0.455	0.000295	1718.9	Stable	Stable	Other		
+Gng12	KO_vs_WT	1.038	0.036	26.7	intron (NM_001177560, intron 3 of 4)	0.353	0.0191	705.5	Stable	Stable	Other		
+Ube2e3	KO_vs_WT	1.048	0.0466	26.4	Intergenic	0.343	0.0063	3047.6	Stable	Stable	Other		
+Spryd7	KO_vs_WT	-1.056	0.0104	328.2	5' UTR (NM_001310603, exon 1 of 4)	-0.334	0.015	803.6	Stable	Stable	Other		
+Lama5	KO_vs_WT	-0.963	0.00965	94.5	intron (NM_001081171, intron 1 of 78)	-0.427	0.00402	9839.2	Stable	Stable	Other		
+Kif2c	KO_vs_WT	-1.088	0.0261	141.4	Intergenic	0.301	0.00812	3498.1	Stable	Stable	Other		
+Cc2d1b	KO_vs_WT	-1.128	0.00499	55.9	intron (NM_183300, intron 7 of 17)	-0.26	0.0453	2133.1	Stable	Stable	Other		
+Nme7	KO_vs_WT	-1.075	0.000755	314.7	promoter-TSS (NM_178071)	0.313	0.0144	1423	Stable	Stable	Other		
+Pycr2	KO_vs_WT	-1.115	0.000438	173.9	promoter-TSS (NM_133705)	-0.273	0.0204	5961.3	Stable	Stable	Other		
+Ccdc25	KO_vs_WT	-0.949	0.00664	143.7	intron (NM_145944, intron 1 of 8)	-0.438	0.000212	1181.6	Stable	Stable	Other		
+Ano8	KO_vs_WT	0.972	0.0217	105.1	exon (NM_001164679, exon 13 of 17)	0.414	0.0215	850	Stable	Stable	Other		
+Mtmr12	KO_vs_WT	-1.042	0.00674	58.2	Intergenic	-0.343	0.00478	900.2	Stable	Stable	Other		
+Ap1m1	KO_vs_WT	-1.025	0.0247	51.9	Intergenic	0.357	0.00267	1930	Stable	Stable	Other		
+Rabgap1l	KO_vs_WT	-1.006	0.00327	132.5	intron (NM_013862, intron 4 of 20)	-0.375	0.0234	545.1	Stable	Stable	Other		
+Ostm1	KO_vs_WT	0.968	0.0175	44.2	Intergenic	-0.406	0.00844	588.2	Stable	Stable	Other		
+Cenpm	KO_vs_WT	-0.992	0.0157	52.8	Intergenic	0.381	0.0124	803.9	Stable	Stable	Other		
+Ect2	KO_vs_WT	-1.098	0.00321	184.3	Intergenic	-0.273	0.00652	3641.3	Stable	Stable	Other		
+Golga4	KO_vs_WT	-0.967	0.0122	50.7	Intergenic	-0.403	0.00105	2452.8	Stable	Stable	Other		
+Coch	KO_vs_WT	-0.912	0.00727	176	Intergenic	0.456	0.00503	578.5	Stable	Stable	Other		
+Eif2b3	KO_vs_WT	-1.072	0.0365	142.1	intron (NM_001111277, intron 5 of 11)	0.295	0.0182	1636.9	Stable	Stable	Other		
+Elovl5	KO_vs_WT	-1.032	0.0373	26.1	intron (NM_134255, intron 3 of 7)	0.332	0.00294	3914.3	Stable	Stable	Other		
+Fndc3a	KO_vs_WT	-1.001	0.0108	65.1	Intergenic	-0.363	0.00237	2725.5	Stable	Stable	Other		
+Slc4a7	KO_vs_WT	-0.866	0.0364	397.8	promoter-TSS (NM_001360516)	-0.496	2.71e-06	3294.4	Stable	Stable	Other		
+Pld3	KO_vs_WT	-1.019	0.0294	60.5	intron (NM_001317355, intron 1 of 13)	-0.342	0.0191	1315.1	Stable	Stable	Other		
+Gigyf2	KO_vs_WT	-1.034	0.0127	355.2	intron (NM_146112, intron 1 of 28)	-0.323	0.00822	3805	Stable	Stable	Other		
+Xab2	KO_vs_WT	-0.933	0.00507	184.1	promoter-TSS (NM_026156)	-0.422	5.83e-05	3762.6	Stable	Stable	Other		
+Chga	KO_vs_WT	-0.916	0.0274	60	intron (NM_172584, intron 4 of 9)	0.438	0.036	207.5	Stable	Stable	Other		
+Sgk1	KO_vs_WT	-1.073	0.0168	69.1	Intergenic	0.281	0.027	4913.6	Stable	Stable	Other		
+Trib2	KO_vs_WT	-0.884	0.0245	63.2	Intergenic	-0.469	0.000945	687.3	Stable	Stable	Other		
+Aven	KO_vs_WT	-1.032	0.00139	142	intron (NM_028844, intron 1 of 5)	0.318	0.0411	764.2	Stable	Stable	Other		
+Sh3bgrl2	KO_vs_WT	1.069	0.0486	25.3	Intergenic	-0.28	0.0181	1779.9	Stable	Stable	Other		
+Trap1a	KO_vs_WT	-0.892	0.0194	70	intron (NR_045455, intron 4 of 19)	0.456	0.00506	620.7	Stable	Stable	Other		
+Apbb2	KO_vs_WT	-0.985	0.035	41.6	intron (NM_001201414, intron 10 of 15)	-0.363	0.0217	601.8	Stable	Stable	Other		
+Pfkm	KO_vs_WT	-1.05	0.0283	33.2	intron (NM_001379573, intron 4 of 17)	-0.289	0.00967	2488.2	Stable	Stable	Other		
+Snrnp35	KO_vs_WT	-0.938	0.00783	67.7	intron (NM_021430, intron 6 of 6)	0.397	0.0248	309.6	Stable	Stable	Other		
+Chmp4c	KO_vs_WT	-0.886	0.011	91.4	Intergenic	-0.445	0.000909	884.1	Stable	Stable	Other		
+Mdfi	KO_vs_WT	-0.833	0.0361	79.7	intron (NM_001276390, intron 3 of 3)	0.497	0.00176	880.4	Stable	Stable	Other		
+Fkbp9	KO_vs_WT	0.97	0.0128	63.7	intron (NM_012056, intron 6 of 9)	-0.359	0.000557	6409.1	Stable	Stable	Other		
+Naa16	KO_vs_WT	-0.983	0.0207	303.4	promoter-TSS (NM_025832)	-0.345	0.00799	1262.2	Stable	Stable	Other		
+Sfxn1	KO_vs_WT	-1.036	0.00376	104.7	Intergenic	0.285	0.00539	3186.2	Stable	Stable	Other		
+Tyro3	KO_vs_WT	-0.93	0.0134	86.7	Intergenic	-0.386	0.000313	3740.3	Stable	Stable	Other		
+Slc25a13	KO_vs_WT	1.055	0.0418	27.2	intron (NM_001177572, intron 11 of 17)	0.26	0.0153	4550.5	Stable	Stable	Other		
+Dlg4	KO_vs_WT	0.867	0.0359	89.9	exon (NM_007864, exon 2 of 20)	0.447	0.0154	349.9	Stable	Stable	Other		
+Pbx3	KO_vs_WT	-0.905	0.0186	119.5	intron (NM_016768, intron 2 of 8)	0.409	0.000472	1565.5	Stable	Stable	Other		
+Hmgb1	KO_vs_WT	1.005	0.0291	32.2	Intergenic	0.308	0.00214	7736.1	Stable	Stable	Other		
+N4bp1	KO_vs_WT	-0.894	0.014	87.8	3' UTR (NM_030563, exon 7 of 7)	-0.412	8.62e-05	4310.9	Stable	Stable	Other		
+Yod1	KO_vs_WT	-0.811	0.0388	185	5' UTR (NM_178691, exon 1 of 2)	-0.495	0.013	288.4	Stable	Stable	Other		
+Gins2	KO_vs_WT	0.92	0.0296	45.1	Intergenic	0.381	0.016	2945	Stable	Stable	Other		
+Tmem245	KO_vs_WT	-0.91	0.0145	149.5	intron (NM_001369261, intron 3 of 16)	-0.391	0.0168	1270.9	Stable	Stable	Other		
+Ifitm2	KO_vs_WT	-0.912	0.0474	80.5	Intergenic	0.383	0.000682	4902.7	Stable	Stable	Other		
+Rdh10	KO_vs_WT	-0.883	0.0129	638.4	promoter-TSS (NM_133832)	-0.412	0.0452	472.8	Stable	Stable	Other		
+Stx16	KO_vs_WT	0.992	0.0119	48.6	Intergenic	-0.303	0.0366	1611.3	Stable	Stable	Other		
+Abl1	KO_vs_WT	-1.017	0.0191	56.8	intron (NM_001283045, intron 1 of 10)	0.276	0.0349	4269	Stable	Stable	Other		
+Ccdc93	KO_vs_WT	-0.854	0.00529	193.8	intron (NM_001025156, intron 1 of 23)	-0.436	0.000937	1484.9	Stable	Stable	Other		
+Nt5dc3	KO_vs_WT	-0.825	0.0156	88.8	intron (NM_175331, intron 4 of 13)	-0.462	0.00393	622.6	Stable	Stable	Other		
+Zbtb43	KO_vs_WT	0.965	0.0192	68.6	Intergenic	-0.322	0.0302	832.7	Stable	Stable	Other		
+Atp7b	KO_vs_WT	-0.939	0.0102	59.7	intron (NM_007511, intron 1 of 20)	-0.346	0.031	788.6	Stable	Stable	Other		
+Cmtm4	KO_vs_WT	-0.956	0.0253	162.2	Intergenic	-0.326	0.0029	5250.9	Stable	Stable	Other		
+Bivm	KO_vs_WT	-0.964	0.00102	594.8	promoter-TSS (NM_023645)	0.317	0.0124	1148.7	Stable	Stable	Other		
+Prrc2a	KO_vs_WT	-0.913	0.0377	297.9	promoter-TSS (NM_001199044)	0.362	0.00481	15923.3	Stable	Stable	Other		
+Fgfrl1	KO_vs_WT	0.879	0.0482	38.6	intron (NM_001164259, intron 2 of 5)	0.394	0.0217	530.5	Stable	Stable	Other		
+Rps25	KO_vs_WT	-0.909	0.0455	44.4	TTS (NM_024266)	0.358	0.0278	26015.9	Stable	Stable	Other		
+Scarb2	KO_vs_WT	-0.778	0.017	325.3	intron (NM_007644, intron 1 of 11)	-0.486	8.5e-05	1589.8	Stable	Stable	Other		
+Glis2	KO_vs_WT	-0.986	0.00321	92.5	intron (NM_031184, intron 1 of 6)	-0.273	0.0421	982.3	Stable	Stable	Other		
+Mettl17	KO_vs_WT	-0.925	0.00566	219.7	promoter-TSS (NM_001029990)	-0.331	0.0265	1066.9	Stable	Stable	Other		
+Arhgef40	KO_vs_WT	-0.767	0.0318	178.9	promoter-TSS (NM_001145922)	0.487	0.00286	994.1	Stable	Stable	Other		
+Dtymk	KO_vs_WT	-0.951	0.00343	194.1	promoter-TSS (NM_001105667)	0.296	0.0264	5942.6	Stable	Stable	Other		
+Asap1	KO_vs_WT	-0.933	0.0293	53.6	exon (NM_001276467, exon 5 of 30)	0.313	0.0193	1423.3	Stable	Stable	Other		
+Rai14	KO_vs_WT	-0.948	0.0182	51.7	intron (NM_001356534, intron 2 of 16)	0.294	0.0102	3749.9	Stable	Stable	Other		
+Rlim	KO_vs_WT	-0.783	0.019	164.4	promoter-TSS (NM_001358205)	-0.459	0.00105	5158.1	Stable	Stable	Other		
+Syt14	KO_vs_WT	-0.918	0.0127	599.8	promoter-TSS (NM_181546)	-0.32	0.0289	773.4	Stable	Stable	Other		
+Cds1	KO_vs_WT	-0.861	0.0174	171.5	intron (NM_172882, intron 62 of 66)	-0.373	0.0251	497.9	Stable	Stable	Other		
+Fbxl17	KO_vs_WT	0.821	0.0438	44.9	Intergenic	0.413	0.00715	519.1	Stable	Stable	Other		
+Lhpp	KO_vs_WT	0.781	0.0435	80.2	intron (NM_029609, intron 1 of 6)	0.453	0.000452	832.8	Stable	Stable	Other		
+Endov	KO_vs_WT	0.876	0.0186	58	Intergenic	0.357	0.00831	664.8	Stable	Stable	Other		
+Fam168a	KO_vs_WT	-0.754	0.0349	438.9	promoter-TSS (NM_178764)	-0.467	2.04e-05	1645.4	Stable	Stable	Other		
+Pbk	KO_vs_WT	-0.784	0.023	149.5	intron (NM_023209, intron 1 of 7)	0.435	0.000818	838.9	Stable	Stable	Other		
+Sfrp1	KO_vs_WT	-0.917	0.00646	137.2	Intergenic	-0.295	0.0453	2693.2	Stable	Stable	Other		
+Slc7a5	KO_vs_WT	0.895	0.0377	54.3	Intergenic	0.31	0.021	8276.6	Stable	Stable	Other		
+Ltbr	KO_vs_WT	0.892	0.0143	69.9	intron (NM_010736, intron 7 of 9)	-0.31	0.0384	570.9	Stable	Stable	Other		
+Aldh6a1	KO_vs_WT	-0.822	0.0242	375.4	promoter-TSS (NM_173756)	-0.374	0.00821	731.2	Stable	Stable	Other		
+Tcf12	KO_vs_WT	0.803	0.0435	57.1	Intergenic	0.379	0.000843	2215.3	Stable	Stable	Other		
+Nanog	KO_vs_WT	0.802	0.029	135.5	Intergenic	0.378	0.000217	8619.6	Stable	Stable	Other	Stemness	
+Zfp428	KO_vs_WT	-0.818	0.00634	239	Intergenic	0.361	0.00958	1075.9	Stable	Stable	Other		
+Creld2	KO_vs_WT	-0.92	0.00684	289.7	Intergenic	-0.258	0.0295	1704.2	Stable	Stable	Other		
+Tpd52l1	KO_vs_WT	-0.8	0.0381	128.1	Intergenic	0.378	0.0231	598.2	Stable	Stable	Other		
+Kazn	KO_vs_WT	0.896	0.0344	53.9	intron (NM_001109685, intron 1 of 7)	-0.281	0.0384	1087.5	Stable	Stable	Other		
+Uqcr10	KO_vs_WT	-0.866	0.0454	52.9	Intergenic	0.311	0.0147	2363	Stable	Stable	Other		
+Bola1	KO_vs_WT	-0.749	0.043	204.6	exon (NM_026975, exon 2 of 2)	0.427	0.0105	1034.3	Stable	Stable	Other		
+Dock1	KO_vs_WT	-0.783	0.0183	137.3	intron (NM_001033420, intron 1 of 51)	0.384	0.00799	1632.1	Stable	Stable	Other		
+Shisa5	KO_vs_WT	-0.834	0.0328	58.8	promoter-TSS (NM_026381)	-0.332	0.0254	994.8	Stable	Stable	Other		
+Ccdc34	KO_vs_WT	-0.802	0.0435	59.7	exon (NM_172671, exon 18 of 18)	0.359	0.00494	1517.6	Stable	Stable	Other		
+Ndufa4	KO_vs_WT	0.85	0.0481	38.5	Intergenic	0.307	0.036	6696.9	Stable	Stable	Other		
+Braf	KO_vs_WT	0.877	0.0407	42.8	Intergenic	0.278	0.038	2400.3	Stable	Stable	Other		
+Scly	KO_vs_WT	-0.821	0.0202	211.1	promoter-TSS (NM_016717)	0.331	0.00944	988.5	Stable	Stable	Other		
+Tmem9	KO_vs_WT	-0.841	0.00431	209.6	intron (NM_001160146, intron 1 of 5)	0.307	0.0136	2100.2	Stable	Stable	Other		
+Tubb2b	KO_vs_WT	-0.827	0.0128	542.4	promoter-TSS (NM_023716)	0.321	0.00515	3157.9	Stable	Stable	Other		
+Ndst1	KO_vs_WT	-0.818	0.0332	63.9	promoter-TSS (NM_001348102)	0.327	0.018	1060.6	Stable	Stable	Other		
+Pdcd6ip	KO_vs_WT	-0.778	0.0407	64.7	Intergenic	-0.352	0.00419	3799.3	Stable	Stable	Other		
+Rhbdd1	KO_vs_WT	-0.779	0.0277	280.6	promoter-TSS (NM_029777)	-0.348	0.0229	562.1	Stable	Stable	Other		
+Speg	KO_vs_WT	-0.725	0.0184	186	promoter-TSS (NM_001173477)	-0.387	0.00958	909.3	Stable	Stable	Other		
+2810004N23Rik	KO_vs_WT	0.826	0.0469	42.9	3' UTR (NM_198632, exon 10 of 10)	0.282	0.0052	4795	Stable	Stable	Other		
+Zfp385a	KO_vs_WT	-0.797	0.03	91.4	intron (NM_013866, intron 1 of 7)	-0.302	0.0206	1060.6	Stable	Stable	Other		
+F2rl1	KO_vs_WT	-0.667	0.0443	192.2	Intergenic	-0.431	0.00704	1476.7	Stable	Stable	Other		
+C2cd5	KO_vs_WT	0.757	0.0264	118.8	intron (NR_153819, intron 7 of 8)	-0.334	0.0119	1868.9	Stable	Stable	Other		
+Atf7ip	KO_vs_WT	-0.772	0.014	116	Intergenic	-0.317	0.0241	3347	Stable	Stable	Other		
+Usp21	KO_vs_WT	-0.768	0.031	225.4	promoter-TSS (NM_013919)	0.317	0.011	1486.5	Stable	Stable	Other		
+Rhoc	KO_vs_WT	-0.782	0.0182	258.1	TTS (NM_001163441)	-0.26	0.0469	1636.6	Stable	Stable	Other		
+Zdhhc13	KO_vs_WT	-0.764	0.0146	147.5	Intergenic	-0.272	0.0378	1145.3	Stable	Stable	Other		
+Mgst3	KO_vs_WT	-0.675	0.0373	346.1	intron (NM_025569, intron 1 of 5)	-0.347	0.0329	750.3	Stable	Stable	Other		
+Ctdsp1	KO_vs_WT	-0.704	0.034	95.6	Intergenic	0.274	0.0402	2828	Stable	Stable	Other		
+Tbrg1	KO_vs_WT	-0.63	0.0481	262.6	promoter-TSS (NM_025289)	-0.308	0.0019	4990.3	Stable	Stable	Other		

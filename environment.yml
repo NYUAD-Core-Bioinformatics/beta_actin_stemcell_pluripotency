@@ -1,0 +1,28 @@
+name: pg-regulatory-analysis
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - r-base>=4.3
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pillow
+  - reportlab
+  - openpyxl
+  - samtools
+  - bedtools
+  - macs3
+  - bioconductor-deseq2
+  - bioconductor-edger
+  - bioconductor-limma
+  - r-ggplot2
+  - r-ggrepel
+  - r-patchwork
+  - r-scales
+  - pip
+  # Optional: needed only to rerun footprinting, not to inspect included summaries.
+  - tobias
