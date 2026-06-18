@@ -1,0 +1,16 @@
+set_name	contrast	direction	target_peaks	matched_background_peaks	background_mode	background_per_target
+global_KO_vs_WT_gain	KO_vs_WT	gain	14037	9084	matched_all_tested_non_set	0.6471468262449241
+global_KO_vs_WT_loss	KO_vs_WT	loss	17626	8411	matched_all_tested_non_set	0.47719278338817656
+global_NLS_vs_WT_gain	NLS_vs_WT	gain	14799	9126	matched_all_tested_non_set	0.616663288060004
+global_NLS_vs_WT_loss	NLS_vs_WT	loss	22471	9003	matched_all_tested_non_set	0.4006497263139157
+target_linked_KO_vs_WT_loss	KO_vs_WT	loss	17	288	matched_same_direction_DA	16.941176470588236
+target_concordant_KO_vs_WT_loss	KO_vs_WT	loss	12	208	matched_same_direction_DA	17.333333333333332
+quadrant_gene_linked_KO_vs_WT_loss	KO_vs_WT	loss	16	268	matched_same_direction_DA	16.75
+target_linked_NLS_vs_WT_loss	NLS_vs_WT	loss	18	300	matched_same_direction_DA	16.666666666666668
+quadrant_gene_linked_NLS_vs_WT_loss	NLS_vs_WT	loss	10	180	matched_same_direction_DA	18.0
+target_linked_KO_vs_WT_gain	KO_vs_WT	gain	13	244	matched_same_direction_DA	18.76923076923077
+target_concordant_KO_vs_WT_gain	KO_vs_WT	gain	11	204	matched_same_direction_DA	18.545454545454547
+quadrant_gene_linked_KO_vs_WT_gain	KO_vs_WT	gain	8	144	matched_same_direction_DA	18.0
+target_linked_NLS_vs_WT_gain	NLS_vs_WT	gain	27	471	matched_same_direction_DA	17.444444444444443
+target_concordant_NLS_vs_WT_gain	NLS_vs_WT	gain	15	271	matched_same_direction_DA	18.066666666666666
+quadrant_gene_linked_NLS_vs_WT_gain	NLS_vs_WT	gain	12	237	matched_same_direction_DA	19.75

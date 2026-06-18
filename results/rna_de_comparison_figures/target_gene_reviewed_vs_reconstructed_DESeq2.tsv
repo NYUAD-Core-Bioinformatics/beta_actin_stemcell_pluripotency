@@ -1,0 +1,73 @@
+target_order	gene_group	gene_name	source	log2FC	pvalue	padj	sig	missing_reason
+1	ECM / niche	Col1a1	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+1	ECM / niche	Col1a1	Our KO vs WT	5.04985822803172	1.34269712260328e-24	1.00940307776071e-22	TRUE	available
+1	ECM / niche	Col1a1	Our NLS vs WT	-0.438197295963718	0.38673480876552	0.596661100948968	FALSE	available
+1	ECM / niche	Col1a1	Our NLS vs KO	-5.48805552399544	2.21554933164236e-28	4.41481571036542e-26	TRUE	available
+2	ECM / niche	Col1a2	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+2	ECM / niche	Col1a2	Our KO vs WT	8.93063643853392	5.42537751247916e-32	6.84964264724373e-30	TRUE	available
+2	ECM / niche	Col1a2	Our NLS vs WT	3.95411177265455	3.66452659660858e-07	5.95359581348815e-06	TRUE	available
+2	ECM / niche	Col1a2	Our NLS vs KO	-4.97652466587937	9.39333497214583e-34	2.98762244431385e-31	TRUE	available
+3	ECM / niche	Hapln1	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+3	ECM / niche	Hapln1	Our KO vs WT	NA	NA	NA	FALSE	not tested / not present
+3	ECM / niche	Hapln1	Our NLS vs WT	NA	NA	NA	FALSE	not tested / not present
+3	ECM / niche	Hapln1	Our NLS vs KO	NA	NA	NA	FALSE	not tested / not present
+4	ECM / niche	Tnc	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+4	ECM / niche	Tnc	Our KO vs WT	8.15601438849569	9.11071331304606e-29	9.4176304677793e-27	TRUE	available
+4	ECM / niche	Tnc	Our NLS vs WT	0.383063637173343	0.691085091608003	0.83466162772782	FALSE	available
+4	ECM / niche	Tnc	Our NLS vs KO	-7.77295075132234	3.63918941240904e-29	7.7164812425427e-27	TRUE	available
+5	ECM / niche	Slit1	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+5	ECM / niche	Slit1	Our KO vs WT	2.36365632832045	0.000225438230115557	0.000990048562899945	TRUE	available
+5	ECM / niche	Slit1	Our NLS vs WT	0.63366745929191	0.344316033192416	0.556576108120082	FALSE	available
+5	ECM / niche	Slit1	Our NLS vs KO	-1.72998886902854	0.00511374364526802	0.0258247957707138	TRUE	available
+6	ECM / niche	Col4a6	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+6	ECM / niche	Col4a6	Our KO vs WT	NA	NA	NA	FALSE	not tested / not present
+6	ECM / niche	Col4a6	Our NLS vs WT	NA	NA	NA	FALSE	not tested / not present
+6	ECM / niche	Col4a6	Our NLS vs KO	NA	NA	NA	FALSE	not tested / not present
+7	ECM / niche	Col4a5	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+7	ECM / niche	Col4a5	Our KO vs WT	3.34858256591027	0.00109400271448961	0.00396444147566689	TRUE	available
+7	ECM / niche	Col4a5	Our NLS vs WT	-0.65423342321279	0.541052937579386	0.728287990121712	FALSE	available
+7	ECM / niche	Col4a5	Our NLS vs KO	-4.00281598912306	0.000125355958995043	0.00113185275700786	TRUE	available
+8	Pluripotency / lineage TFs	Stat3	Provided reviewed CSV	-0.276711369555902	0.0445216689656851	0.173112239078264	FALSE	available
+8	Pluripotency / lineage TFs	Stat3	Our KO vs WT	-0.0551021443098725	0.640122639248025	0.73831568669209	FALSE	available
+8	Pluripotency / lineage TFs	Stat3	Our NLS vs WT	-0.285422892792238	0.0155243672282638	0.0577048594083172	FALSE	available
+8	Pluripotency / lineage TFs	Stat3	Our NLS vs KO	-0.230320748482366	0.0508997608265174	0.147243814507587	FALSE	available
+9	Pluripotency / lineage TFs	Klf5	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+9	Pluripotency / lineage TFs	Klf5	Our KO vs WT	-1.98328398335681	6.87971916525511e-31	8.01293487846157e-29	TRUE	available
+9	Pluripotency / lineage TFs	Klf5	Our NLS vs WT	-0.232936935092204	0.174000121294327	0.354451041518276	FALSE	available
+9	Pluripotency / lineage TFs	Klf5	Our NLS vs KO	1.75034704826461	2.0352802806307e-24	2.73670736271148e-22	TRUE	available
+10	Pluripotency / lineage TFs	Hand1	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+10	Pluripotency / lineage TFs	Hand1	Our KO vs WT	5.37006413284899	4.02082675200267e-13	8.56964608909434e-12	TRUE	available
+10	Pluripotency / lineage TFs	Hand1	Our NLS vs WT	2.58056778860429	0.000791310765573221	0.00490351770393987	TRUE	available
+10	Pluripotency / lineage TFs	Hand1	Our NLS vs KO	-2.7894963442447	4.38443607238361e-07	6.91929276728555e-06	TRUE	available
+11	Pluripotency / lineage TFs	Pax6	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+11	Pluripotency / lineage TFs	Pax6	Our KO vs WT	1.88861971941346	9.66126987572581e-06	5.91368402940893e-05	TRUE	available
+11	Pluripotency / lineage TFs	Pax6	Our NLS vs WT	-3.61984614836975	2.43023288591827e-12	9.99841335825927e-11	TRUE	available
+11	Pluripotency / lineage TFs	Pax6	Our NLS vs KO	-5.50846586778321	5.29347998252292e-27	9.31370908839858e-25	TRUE	available
+12	Pluripotency / lineage TFs	T	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+12	Pluripotency / lineage TFs	T	Our KO vs WT	3.46660210171104	0.00010876315412077	0.000518844478224232	TRUE	available
+12	Pluripotency / lineage TFs	T	Our NLS vs WT	-2.72595320737059	0.0044633530044281	0.0209070177860076	TRUE	available
+12	Pluripotency / lineage TFs	T	Our NLS vs KO	-6.19255530908163	7.24306710736476e-11	2.19803829153588e-09	TRUE	available
+13	Pluripotency / lineage TFs	Cdx2	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+13	Pluripotency / lineage TFs	Cdx2	Our KO vs WT	4.66818277710286	2.34999536620714e-36	3.56574067538531e-34	TRUE	available
+13	Pluripotency / lineage TFs	Cdx2	Our NLS vs WT	0.932070186262947	0.0186850247237912	0.0669334251476678	FALSE	available
+13	Pluripotency / lineage TFs	Cdx2	Our NLS vs KO	-3.73611259083991	2.77439316795635e-27	4.9875748483511e-25	TRUE	available
+14	Mechanosensing / adhesion	Itgav	Provided reviewed CSV	-0.358316925049791	0.0283000803487699	0.126737776576187	FALSE	available
+14	Mechanosensing / adhesion	Itgav	Our KO vs WT	0.0969352888638065	0.611417661221902	0.715657232763556	FALSE	available
+14	Mechanosensing / adhesion	Itgav	Our NLS vs WT	-0.0715597014985513	0.707825100303196	0.845406036525644	FALSE	available
+14	Mechanosensing / adhesion	Itgav	Our NLS vs KO	-0.168494990362358	0.377354922253996	0.567989903454572	FALSE	available
+15	Mechanosensing / adhesion	Vcl	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+15	Mechanosensing / adhesion	Vcl	Our KO vs WT	1.23854435857413	1.17464030044466e-25	9.44976668411016e-24	TRUE	available
+15	Mechanosensing / adhesion	Vcl	Our NLS vs WT	1.89163475774779	1.09781891371466e-57	9.07841350696336e-55	TRUE	available
+15	Mechanosensing / adhesion	Vcl	Our NLS vs KO	0.653090399173654	2.85850043177579e-08	5.6551122776483e-07	TRUE	available
+16	Mechanosensing / adhesion	Piezo1	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+16	Mechanosensing / adhesion	Piezo1	Our KO vs WT	0.493801504127482	0.0046246374661898	0.0138563186690785	TRUE	available
+16	Mechanosensing / adhesion	Piezo1	Our NLS vs WT	0.72312816871206	3.35838117031143e-05	0.000324251407914657	TRUE	available
+16	Mechanosensing / adhesion	Piezo1	Our NLS vs KO	0.229326664584578	0.18826436514517	0.365243910279879	FALSE	available
+17	Mechanosensing / adhesion	Lmna	Provided reviewed CSV	NA	NA	NA	FALSE	not tested / not present
+17	Mechanosensing / adhesion	Lmna	Our KO vs WT	-0.949763988164197	7.07605772531106e-08	6.62314197616976e-07	TRUE	available
+17	Mechanosensing / adhesion	Lmna	Our NLS vs WT	0.872862768225191	6.9723407771686e-07	1.05119001015124e-05	TRUE	available
+17	Mechanosensing / adhesion	Lmna	Our NLS vs KO	1.82262675638939	4.27593835460693e-25	6.04442260229436e-23	TRUE	available
+18	Mechanosensing / adhesion	Itga1	Provided reviewed CSV	1.00433407801657	0.000323812941559057	0.00366483942580728	TRUE	available
+18	Mechanosensing / adhesion	Itga1	Our KO vs WT	2.92049521629801	2.76876157311742e-06	1.89460271649934e-05	TRUE	available
+18	Mechanosensing / adhesion	Itga1	Our NLS vs WT	1.71944320026939	0.00694543935750768	0.0299064362233324	TRUE	available
+18	Mechanosensing / adhesion	Itga1	Our NLS vs KO	-1.20105201602863	0.0350157862066884	0.111908422815927	FALSE	available

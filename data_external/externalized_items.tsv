@@ -1,0 +1,13 @@
+item	local_size_approx	local_path	hosting_plan	reason
+merged_ATAC_BAMs	33G	BAM/	Google Drive or GEO/SRA	raw alignment files
+recovered_replicate_BAMs	29G	results/atac_reanalysis/replicate_bams/	regenerate locally or host on Google Drive	large derived alignment files
+mouse_genome_FASTA_mm10	139M	resources/mm10.fa.gz	download from reference provider	reference genome sequence
+mouse_genome_FASTA_GRCm38_gz	783M	resources/Mus_musculus.GRCm38.dna.toplevel.fa.gz	download from Ensembl	reference genome sequence
+mouse_genome_FASTA_GRCm38_uncompressed	6.3G	resources/Mus_musculus.GRCm38.dna.toplevel.fa	download from Ensembl or decompress locally	reference genome sequence
+per_replicate_MACS3_outputs	116M	results/atac_reanalysis/macs3_peaks/	regenerate locally	intermediate peak-calling results
+TOBIAS_pooled_BAMs	26G	results/footprinting/edgeR_no_WT3_KO2/tobias_filtered/pooled_bams/	regenerate locally or host on Google Drive	large footprinting intermediates
+TOBIAS_corrected_cutsite_bigWigs	2.0G	results/footprinting/edgeR_no_WT3_KO2/tobias_filtered/atacorrect/	regenerate locally or host on Google Drive	large footprinting signal tracks
+TOBIAS_footprint_score_bigWigs	1.5G	results/footprinting/edgeR_no_WT3_KO2/tobias_filtered/scorebigwig/	regenerate locally or host on Google Drive	large footprinting signal tracks
+TOBIAS_BINDetect_per_motif_compat	3.0G	results/footprinting/edgeR_no_WT3_KO2/tobias_filtered/bindetect_candidate_hocomoco_compat/	regenerate locally or host on Google Drive	large per-motif BED/plot folders
+TOBIAS_BINDetect_per_motif_patched	3.0G	results/footprinting/edgeR_no_WT3_KO2/tobias_filtered/bindetect_candidate_hocomoco_patched/	regenerate locally or host on Google Drive	large per-motif BED/plot folders
+tested_background_peak_FASTA	96M	results/atac_tfbs/edgeR_no_WT3_KO2/tested_background_peaks.fa	regenerate from genome FASTA	generated sequence extract

@@ -1,0 +1,4 @@
+condition	n_replicates	samples	total_consensus_peak_fragments	median_consensus_peak_fragments	min_consensus_peak_fragments	footprinting_depth_call	rationale
+KO	2	KO3,KO4	20517336	10258668	9738215	pass	passes replicate and consensus-peak fragment thresholds
+NLS	2	NLS1,NLS2	31058159	15529079	11317788	pass	passes replicate and consensus-peak fragment thresholds
+WT	3	WT1,WT2,WT4	40625356	13944907	12215935	pass	passes replicate and consensus-peak fragment thresholds

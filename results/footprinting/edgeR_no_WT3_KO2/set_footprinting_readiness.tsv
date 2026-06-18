@@ -1,0 +1,16 @@
+set_name	contrast	direction	analysis_layer	target_peaks	matched_background_peaks	footprinting_set_call	rationale
+global_KO_vs_WT_gain	KO_vs_WT	gain	global	14037	9084	supports_global_aggregate_footprinting	large DA peak set and sufficient QC-clean consensus-peak fragment depth
+global_KO_vs_WT_loss	KO_vs_WT	loss	global	17626	8411	supports_global_aggregate_footprinting	large DA peak set and sufficient QC-clean consensus-peak fragment depth
+global_NLS_vs_WT_gain	NLS_vs_WT	gain	global	14799	9126	supports_global_aggregate_footprinting	large DA peak set and sufficient QC-clean consensus-peak fragment depth
+global_NLS_vs_WT_loss	NLS_vs_WT	loss	global	22471	9003	supports_global_aggregate_footprinting	large DA peak set and sufficient QC-clean consensus-peak fragment depth
+target_linked_KO_vs_WT_loss	KO_vs_WT	loss	18_gene_target_linked	17	288	too_sparse_for_statistical_target_footprinting	17 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_concordant_KO_vs_WT_loss	KO_vs_WT	loss	18_gene_target_linked	12	208	too_sparse_for_statistical_target_footprinting	12 target peaks; target-specific footprinting threshold is 500 peaks or more
+quadrant_gene_linked_KO_vs_WT_loss	KO_vs_WT	loss	18_gene_target_linked	16	268	too_sparse_for_statistical_target_footprinting	16 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_linked_NLS_vs_WT_loss	NLS_vs_WT	loss	18_gene_target_linked	18	300	too_sparse_for_statistical_target_footprinting	18 target peaks; target-specific footprinting threshold is 500 peaks or more
+quadrant_gene_linked_NLS_vs_WT_loss	NLS_vs_WT	loss	18_gene_target_linked	10	180	too_sparse_for_statistical_target_footprinting	10 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_linked_KO_vs_WT_gain	KO_vs_WT	gain	18_gene_target_linked	13	244	too_sparse_for_statistical_target_footprinting	13 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_concordant_KO_vs_WT_gain	KO_vs_WT	gain	18_gene_target_linked	11	204	too_sparse_for_statistical_target_footprinting	11 target peaks; target-specific footprinting threshold is 500 peaks or more
+quadrant_gene_linked_KO_vs_WT_gain	KO_vs_WT	gain	18_gene_target_linked	8	144	too_sparse_for_statistical_target_footprinting	8 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_linked_NLS_vs_WT_gain	NLS_vs_WT	gain	18_gene_target_linked	27	471	too_sparse_for_statistical_target_footprinting	27 target peaks; target-specific footprinting threshold is 500 peaks or more
+target_concordant_NLS_vs_WT_gain	NLS_vs_WT	gain	18_gene_target_linked	15	271	too_sparse_for_statistical_target_footprinting	15 target peaks; target-specific footprinting threshold is 500 peaks or more
+quadrant_gene_linked_NLS_vs_WT_gain	NLS_vs_WT	gain	18_gene_target_linked	12	237	too_sparse_for_statistical_target_footprinting	12 target peaks; target-specific footprinting threshold is 500 peaks or more

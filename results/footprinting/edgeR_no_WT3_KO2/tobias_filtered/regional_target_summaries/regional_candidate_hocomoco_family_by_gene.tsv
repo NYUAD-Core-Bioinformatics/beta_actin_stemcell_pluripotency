@@ -1,0 +1,865 @@
+region	region_label	family	gene	hit	n_sites	n_peak_motif_pairs
+promoter	Target promoters	AP-1	Col1a1	False	0	0
+promoter	Target promoters	AP-1	Col1a2	False	0	0
+promoter	Target promoters	AP-1	Hapln1	True	2	2
+promoter	Target promoters	AP-1	Tnc	False	0	0
+promoter	Target promoters	AP-1	Slit1	False	0	0
+promoter	Target promoters	AP-1	Col4a6	False	0	0
+promoter	Target promoters	AP-1	Col4a5	False	0	0
+promoter	Target promoters	AP-1	Stat3	True	3	3
+promoter	Target promoters	AP-1	Klf5	True	1	1
+promoter	Target promoters	AP-1	Hand1	False	0	0
+promoter	Target promoters	AP-1	Pax6	True	15	13
+promoter	Target promoters	AP-1	T	False	0	0
+promoter	Target promoters	AP-1	Cdx2	True	2	2
+promoter	Target promoters	AP-1	Itgav	True	3	3
+promoter	Target promoters	AP-1	Vcl	True	2	2
+promoter	Target promoters	AP-1	Piezo1	False	0	0
+promoter	Target promoters	AP-1	Lmna	True	2	2
+promoter	Target promoters	AP-1	Itga1	True	1	1
+promoter	Target promoters	KLF/SP	Col1a1	False	0	0
+promoter	Target promoters	KLF/SP	Col1a2	True	116	29
+promoter	Target promoters	KLF/SP	Hapln1	True	121	39
+promoter	Target promoters	KLF/SP	Tnc	True	13	12
+promoter	Target promoters	KLF/SP	Slit1	True	92	38
+promoter	Target promoters	KLF/SP	Col4a6	True	46	30
+promoter	Target promoters	KLF/SP	Col4a5	True	58	28
+promoter	Target promoters	KLF/SP	Stat3	True	119	42
+promoter	Target promoters	KLF/SP	Klf5	True	124	33
+promoter	Target promoters	KLF/SP	Hand1	True	106	36
+promoter	Target promoters	KLF/SP	Pax6	True	112	43
+promoter	Target promoters	KLF/SP	T	True	124	39
+promoter	Target promoters	KLF/SP	Cdx2	True	110	29
+promoter	Target promoters	KLF/SP	Itgav	True	122	41
+promoter	Target promoters	KLF/SP	Vcl	True	207	41
+promoter	Target promoters	KLF/SP	Piezo1	True	100	37
+promoter	Target promoters	KLF/SP	Lmna	True	126	39
+promoter	Target promoters	KLF/SP	Itga1	True	87	29
+promoter	Target promoters	TEAD/YAP	Col1a1	False	0	0
+promoter	Target promoters	TEAD/YAP	Col1a2	True	1	1
+promoter	Target promoters	TEAD/YAP	Hapln1	True	9	7
+promoter	Target promoters	TEAD/YAP	Tnc	False	0	0
+promoter	Target promoters	TEAD/YAP	Slit1	False	0	0
+promoter	Target promoters	TEAD/YAP	Col4a6	False	0	0
+promoter	Target promoters	TEAD/YAP	Col4a5	False	0	0
+promoter	Target promoters	TEAD/YAP	Stat3	True	8	8
+promoter	Target promoters	TEAD/YAP	Klf5	False	0	0
+promoter	Target promoters	TEAD/YAP	Hand1	True	4	4
+promoter	Target promoters	TEAD/YAP	Pax6	False	0	0
+promoter	Target promoters	TEAD/YAP	T	True	6	6
+promoter	Target promoters	TEAD/YAP	Cdx2	True	8	7
+promoter	Target promoters	TEAD/YAP	Itgav	False	0	0
+promoter	Target promoters	TEAD/YAP	Vcl	True	7	7
+promoter	Target promoters	TEAD/YAP	Piezo1	True	4	4
+promoter	Target promoters	TEAD/YAP	Lmna	False	0	0
+promoter	Target promoters	TEAD/YAP	Itga1	True	12	7
+promoter	Target promoters	STAT	Col1a1	False	0	0
+promoter	Target promoters	STAT	Col1a2	False	0	0
+promoter	Target promoters	STAT	Hapln1	True	5	4
+promoter	Target promoters	STAT	Tnc	True	8	6
+promoter	Target promoters	STAT	Slit1	True	5	5
+promoter	Target promoters	STAT	Col4a6	True	4	2
+promoter	Target promoters	STAT	Col4a5	True	2	2
+promoter	Target promoters	STAT	Stat3	True	3	3
+promoter	Target promoters	STAT	Klf5	False	0	0
+promoter	Target promoters	STAT	Hand1	True	2	2
+promoter	Target promoters	STAT	Pax6	True	4	2
+promoter	Target promoters	STAT	T	True	7	4
+promoter	Target promoters	STAT	Cdx2	True	2	2
+promoter	Target promoters	STAT	Itgav	True	2	2
+promoter	Target promoters	STAT	Vcl	True	3	2
+promoter	Target promoters	STAT	Piezo1	True	1	1
+promoter	Target promoters	STAT	Lmna	True	8	6
+promoter	Target promoters	STAT	Itga1	True	4	3
+promoter	Target promoters	T-box	Col1a1	False	0	0
+promoter	Target promoters	T-box	Col1a2	True	31	17
+promoter	Target promoters	T-box	Hapln1	True	7	6
+promoter	Target promoters	T-box	Tnc	True	7	7
+promoter	Target promoters	T-box	Slit1	True	21	13
+promoter	Target promoters	T-box	Col4a6	True	1	1
+promoter	Target promoters	T-box	Col4a5	True	1	1
+promoter	Target promoters	T-box	Stat3	True	5	5
+promoter	Target promoters	T-box	Klf5	True	3	3
+promoter	Target promoters	T-box	Hand1	True	12	11
+promoter	Target promoters	T-box	Pax6	True	16	13
+promoter	Target promoters	T-box	T	True	6	5
+promoter	Target promoters	T-box	Cdx2	True	7	4
+promoter	Target promoters	T-box	Itgav	False	0	0
+promoter	Target promoters	T-box	Vcl	True	25	16
+promoter	Target promoters	T-box	Piezo1	True	20	14
+promoter	Target promoters	T-box	Lmna	True	16	15
+promoter	Target promoters	T-box	Itga1	True	8	6
+promoter	Target promoters	PAX	Col1a1	False	0	0
+promoter	Target promoters	PAX	Col1a2	True	2	2
+promoter	Target promoters	PAX	Hapln1	False	0	0
+promoter	Target promoters	PAX	Tnc	False	0	0
+promoter	Target promoters	PAX	Slit1	False	0	0
+promoter	Target promoters	PAX	Col4a6	True	2	2
+promoter	Target promoters	PAX	Col4a5	True	1	1
+promoter	Target promoters	PAX	Stat3	True	5	4
+promoter	Target promoters	PAX	Klf5	True	3	3
+promoter	Target promoters	PAX	Hand1	False	0	0
+promoter	Target promoters	PAX	Pax6	True	6	6
+promoter	Target promoters	PAX	T	False	0	0
+promoter	Target promoters	PAX	Cdx2	False	0	0
+promoter	Target promoters	PAX	Itgav	True	1	1
+promoter	Target promoters	PAX	Vcl	True	3	3
+promoter	Target promoters	PAX	Piezo1	False	0	0
+promoter	Target promoters	PAX	Lmna	True	7	6
+promoter	Target promoters	PAX	Itga1	True	4	4
+promoter	Target promoters	MEF2	Col1a1	False	0	0
+promoter	Target promoters	MEF2	Col1a2	True	8	6
+promoter	Target promoters	MEF2	Hapln1	True	10	4
+promoter	Target promoters	MEF2	Tnc	False	0	0
+promoter	Target promoters	MEF2	Slit1	False	0	0
+promoter	Target promoters	MEF2	Col4a6	True	5	2
+promoter	Target promoters	MEF2	Col4a5	False	0	0
+promoter	Target promoters	MEF2	Stat3	False	0	0
+promoter	Target promoters	MEF2	Klf5	False	0	0
+promoter	Target promoters	MEF2	Hand1	True	2	2
+promoter	Target promoters	MEF2	Pax6	True	1	1
+promoter	Target promoters	MEF2	T	False	0	0
+promoter	Target promoters	MEF2	Cdx2	True	3	3
+promoter	Target promoters	MEF2	Itgav	False	0	0
+promoter	Target promoters	MEF2	Vcl	True	4	4
+promoter	Target promoters	MEF2	Piezo1	False	0	0
+promoter	Target promoters	MEF2	Lmna	False	0	0
+promoter	Target promoters	MEF2	Itga1	True	7	5
+promoter	Target promoters	CDX	Col1a1	False	0	0
+promoter	Target promoters	CDX	Col1a2	True	8	6
+promoter	Target promoters	CDX	Hapln1	False	0	0
+promoter	Target promoters	CDX	Tnc	False	0	0
+promoter	Target promoters	CDX	Slit1	False	0	0
+promoter	Target promoters	CDX	Col4a6	False	0	0
+promoter	Target promoters	CDX	Col4a5	False	0	0
+promoter	Target promoters	CDX	Stat3	False	0	0
+promoter	Target promoters	CDX	Klf5	False	0	0
+promoter	Target promoters	CDX	Hand1	False	0	0
+promoter	Target promoters	CDX	Pax6	False	0	0
+promoter	Target promoters	CDX	T	True	3	3
+promoter	Target promoters	CDX	Cdx2	False	0	0
+promoter	Target promoters	CDX	Itgav	False	0	0
+promoter	Target promoters	CDX	Vcl	False	0	0
+promoter	Target promoters	CDX	Piezo1	False	0	0
+promoter	Target promoters	CDX	Lmna	False	0	0
+promoter	Target promoters	CDX	Itga1	False	0	0
+promoter	Target promoters	RUNX	Col1a1	False	0	0
+promoter	Target promoters	RUNX	Col1a2	False	0	0
+promoter	Target promoters	RUNX	Hapln1	True	11	7
+promoter	Target promoters	RUNX	Tnc	True	3	3
+promoter	Target promoters	RUNX	Slit1	False	0	0
+promoter	Target promoters	RUNX	Col4a6	False	0	0
+promoter	Target promoters	RUNX	Col4a5	False	0	0
+promoter	Target promoters	RUNX	Stat3	False	0	0
+promoter	Target promoters	RUNX	Klf5	False	0	0
+promoter	Target promoters	RUNX	Hand1	True	3	3
+promoter	Target promoters	RUNX	Pax6	True	5	5
+promoter	Target promoters	RUNX	T	False	0	0
+promoter	Target promoters	RUNX	Cdx2	False	0	0
+promoter	Target promoters	RUNX	Itgav	True	5	5
+promoter	Target promoters	RUNX	Vcl	True	2	1
+promoter	Target promoters	RUNX	Piezo1	True	3	3
+promoter	Target promoters	RUNX	Lmna	True	3	2
+promoter	Target promoters	RUNX	Itga1	True	1	1
+promoter	Target promoters	SMAD	Col1a1	False	0	0
+promoter	Target promoters	SMAD	Col1a2	True	8	5
+promoter	Target promoters	SMAD	Hapln1	False	0	0
+promoter	Target promoters	SMAD	Tnc	True	6	4
+promoter	Target promoters	SMAD	Slit1	True	6	4
+promoter	Target promoters	SMAD	Col4a6	True	1	1
+promoter	Target promoters	SMAD	Col4a5	True	1	1
+promoter	Target promoters	SMAD	Stat3	True	1	1
+promoter	Target promoters	SMAD	Klf5	True	2	2
+promoter	Target promoters	SMAD	Hand1	True	2	1
+promoter	Target promoters	SMAD	Pax6	True	9	5
+promoter	Target promoters	SMAD	T	False	0	0
+promoter	Target promoters	SMAD	Cdx2	True	14	7
+promoter	Target promoters	SMAD	Itgav	False	0	0
+promoter	Target promoters	SMAD	Vcl	True	12	6
+promoter	Target promoters	SMAD	Piezo1	True	4	3
+promoter	Target promoters	SMAD	Lmna	True	1	1
+promoter	Target promoters	SMAD	Itga1	True	3	3
+promoter	Target promoters	HAND	Col1a1	False	0	0
+promoter	Target promoters	HAND	Col1a2	True	6	5
+promoter	Target promoters	HAND	Hapln1	True	7	3
+promoter	Target promoters	HAND	Tnc	True	5	3
+promoter	Target promoters	HAND	Slit1	True	8	4
+promoter	Target promoters	HAND	Col4a6	True	3	3
+promoter	Target promoters	HAND	Col4a5	True	1	1
+promoter	Target promoters	HAND	Stat3	True	4	4
+promoter	Target promoters	HAND	Klf5	True	3	3
+promoter	Target promoters	HAND	Hand1	True	4	4
+promoter	Target promoters	HAND	Pax6	True	8	5
+promoter	Target promoters	HAND	T	True	12	5
+promoter	Target promoters	HAND	Cdx2	True	9	5
+promoter	Target promoters	HAND	Itgav	True	2	2
+promoter	Target promoters	HAND	Vcl	True	8	5
+promoter	Target promoters	HAND	Piezo1	True	4	3
+promoter	Target promoters	HAND	Lmna	True	5	5
+promoter	Target promoters	HAND	Itga1	True	4	4
+promoter	Target promoters	SRF	Col1a1	False	0	0
+promoter	Target promoters	SRF	Col1a2	False	0	0
+promoter	Target promoters	SRF	Hapln1	False	0	0
+promoter	Target promoters	SRF	Tnc	False	0	0
+promoter	Target promoters	SRF	Slit1	False	0	0
+promoter	Target promoters	SRF	Col4a6	True	1	1
+promoter	Target promoters	SRF	Col4a5	False	0	0
+promoter	Target promoters	SRF	Stat3	False	0	0
+promoter	Target promoters	SRF	Klf5	False	0	0
+promoter	Target promoters	SRF	Hand1	False	0	0
+promoter	Target promoters	SRF	Pax6	False	0	0
+promoter	Target promoters	SRF	T	False	0	0
+promoter	Target promoters	SRF	Cdx2	False	0	0
+promoter	Target promoters	SRF	Itgav	False	0	0
+promoter	Target promoters	SRF	Vcl	True	3	1
+promoter	Target promoters	SRF	Piezo1	False	0	0
+promoter	Target promoters	SRF	Lmna	False	0	0
+promoter	Target promoters	SRF	Itga1	True	2	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Col1a1	True	24	24
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Col1a2	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Hapln1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Tnc	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Slit1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Col4a5	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Stat3	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Klf5	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Hand1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Pax6	True	12	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	T	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Cdx2	True	23	23
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Itgav	True	16	9
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Piezo1	True	15	14
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Lmna	True	58	29
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	AP-1	Itga1	True	9	9
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Col1a1	True	416	171
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Col1a2	True	62	39
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Hapln1	True	19	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Tnc	True	8	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Slit1	True	159	44
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Col4a6	True	58	28
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Col4a5	True	46	30
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Stat3	True	99	70
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Klf5	True	150	111
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Hand1	True	136	118
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Pax6	True	465	182
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	T	True	74	48
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Cdx2	True	224	105
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Itgav	True	58	42
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Piezo1	True	317	177
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Lmna	True	366	168
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	KLF/SP	Itga1	True	110	67
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Col1a1	True	16	15
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Col1a2	True	4	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Hapln1	True	14	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Slit1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Col4a5	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Stat3	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Klf5	True	12	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Hand1	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Pax6	True	21	19
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	T	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Cdx2	True	25	16
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Itgav	True	4	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Piezo1	True	19	18
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Lmna	True	12	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	TEAD/YAP	Itga1	True	15	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Col1a1	True	14	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Col1a2	True	7	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Hapln1	True	4	4
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Tnc	True	7	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Slit1	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Col4a6	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Col4a5	True	4	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Stat3	True	9	9
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Klf5	True	25	22
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Hand1	True	6	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Pax6	True	32	26
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	T	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Cdx2	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Itgav	True	16	13
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Vcl	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Piezo1	True	13	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Lmna	True	12	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	STAT	Itga1	True	19	14
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Col1a1	True	58	48
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Col1a2	True	7	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Hapln1	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Slit1	True	12	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Col4a6	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Col4a5	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Stat3	True	5	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Klf5	True	35	31
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Hand1	True	25	21
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Pax6	True	16	16
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	T	True	8	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Cdx2	True	25	19
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Itgav	True	28	28
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Vcl	True	14	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Piezo1	True	20	17
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Lmna	True	25	22
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	T-box	Itga1	True	19	18
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Col1a1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Col1a2	True	4	4
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Hapln1	True	8	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Tnc	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Slit1	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Col4a6	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Col4a5	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Stat3	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Klf5	True	10	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Hand1	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Pax6	True	14	13
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	T	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Cdx2	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Itgav	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Piezo1	True	4	4
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Lmna	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	PAX	Itga1	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Col1a1	True	11	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Col1a2	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Hapln1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Tnc	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Slit1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Col4a5	True	5	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Stat3	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Klf5	True	31	23
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Hand1	True	8	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Pax6	True	10	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	T	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Cdx2	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Itgav	True	13	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Vcl	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Piezo1	True	4	4
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Lmna	True	10	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	MEF2	Itga1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Col1a1	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Col1a2	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Hapln1	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Slit1	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Col4a5	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Stat3	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Klf5	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Hand1	True	15	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Pax6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	T	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Cdx2	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Itgav	True	17	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Piezo1	True	7	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Lmna	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	CDX	Itga1	True	17	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Col1a1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Col1a2	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Hapln1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Slit1	True	10	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Col4a5	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Stat3	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Klf5	True	20	19
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Hand1	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Pax6	True	20	19
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	T	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Cdx2	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Itgav	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Vcl	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Piezo1	True	14	12
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Lmna	True	9	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	RUNX	Itga1	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Col1a1	True	19	15
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Col1a2	True	11	9
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Hapln1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Slit1	True	8	7
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Col4a6	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Col4a5	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Stat3	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Klf5	True	8	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Hand1	True	10	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Pax6	True	11	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	T	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Cdx2	True	7	7
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Itgav	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Piezo1	True	36	26
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Lmna	True	10	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SMAD	Itga1	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Col1a1	True	18	14
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Col1a2	True	5	5
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Hapln1	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Tnc	True	2	2
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Slit1	True	13	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Col4a6	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Col4a5	True	3	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Stat3	True	4	3
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Klf5	True	12	11
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Hand1	True	15	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Pax6	True	24	19
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	T	True	2	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Cdx2	True	10	9
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Itgav	True	6	6
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Vcl	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Piezo1	True	14	14
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Lmna	True	11	10
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	HAND	Itga1	True	14	8
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Col1a1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Col1a2	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Hapln1	True	2	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Tnc	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Slit1	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Col4a6	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Col4a5	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Stat3	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Klf5	True	2	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Hand1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Pax6	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	T	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Cdx2	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Itgav	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Vcl	False	0	0
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Piezo1	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Lmna	True	1	1
+tss20kb_nonpromoter	TSS +/-20 kb non-promoter peaks	SRF	Itga1	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Col1a1	True	16	16
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Col1a2	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Tnc	True	6	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Slit1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Col4a5	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Stat3	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Klf5	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Hand1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Pax6	True	11	11
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	T	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Cdx2	True	23	23
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Itgav	True	16	9
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Piezo1	True	8	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Lmna	True	18	11
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	AP-1	Itga1	True	7	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Col1a1	True	197	68
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Col1a2	True	62	39
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Tnc	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Slit1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Col4a6	True	58	28
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Col4a5	True	46	30
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Stat3	True	80	58
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Klf5	True	19	19
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Hand1	True	119	102
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Pax6	True	102	54
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	T	True	74	48
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Cdx2	True	224	105
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Itgav	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Piezo1	True	260	141
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Lmna	True	52	48
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	KLF/SP	Itga1	True	34	27
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Col1a1	True	6	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Col1a2	True	4	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Slit1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Col4a5	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Stat3	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Klf5	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Hand1	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Pax6	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	T	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Cdx2	True	25	16
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Itgav	True	4	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Piezo1	True	12	11
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Lmna	True	5	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	TEAD/YAP	Itga1	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Col1a1	True	8	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Col1a2	True	7	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Tnc	True	7	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Slit1	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Col4a6	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Col4a5	True	4	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Stat3	True	7	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Klf5	True	10	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Hand1	True	6	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Pax6	True	8	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	T	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Cdx2	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Itgav	True	7	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Piezo1	True	12	10
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Lmna	True	7	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	STAT	Itga1	True	9	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Col1a1	True	48	39
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Col1a2	True	7	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Slit1	True	7	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Col4a6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Col4a5	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Stat3	True	5	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Klf5	True	23	21
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Hand1	True	23	19
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Pax6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	T	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Cdx2	True	25	19
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Itgav	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Piezo1	True	15	13
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Lmna	True	19	16
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	T-box	Itga1	True	15	15
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Col1a1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Col1a2	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Tnc	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Slit1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Col4a6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Col4a5	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Stat3	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Klf5	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Hand1	True	6	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Pax6	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	T	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Cdx2	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Itgav	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Piezo1	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Lmna	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	PAX	Itga1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Col1a1	True	4	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Col1a2	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Tnc	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Slit1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Col4a5	True	5	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Stat3	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Klf5	True	17	13
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Hand1	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Pax6	True	5	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	T	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Cdx2	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Itgav	True	7	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Piezo1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Lmna	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	MEF2	Itga1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Col1a1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Col1a2	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Slit1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Col4a5	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Stat3	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Klf5	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Hand1	True	15	12
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Pax6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	T	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Cdx2	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Itgav	True	6	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Piezo1	True	7	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Lmna	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	CDX	Itga1	True	14	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Col1a1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Col1a2	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Slit1	True	5	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Col4a5	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Stat3	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Klf5	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Hand1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Pax6	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	T	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Cdx2	True	5	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Itgav	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Piezo1	True	14	12
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Lmna	True	4	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	RUNX	Itga1	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Col1a1	True	12	9
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Col1a2	True	11	9
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Slit1	True	6	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Col4a6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Col4a5	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Stat3	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Klf5	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Hand1	True	9	9
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Pax6	True	6	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	T	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Cdx2	True	7	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Itgav	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Piezo1	True	24	17
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Lmna	True	4	4
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SMAD	Itga1	True	5	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Col1a1	True	11	7
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Col1a2	True	5	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Tnc	True	2	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Slit1	True	5	2
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Col4a6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Col4a5	True	3	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Stat3	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Klf5	True	6	6
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Hand1	True	11	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Pax6	True	8	5
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	T	True	2	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Cdx2	True	10	9
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Itgav	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Vcl	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Piezo1	True	8	8
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Lmna	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	HAND	Itga1	True	4	3
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Col1a1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Col1a2	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Hapln1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Tnc	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Slit1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Col4a6	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Col4a5	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Stat3	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Klf5	True	2	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Hand1	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Pax6	True	1	1
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	T	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Cdx2	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Itgav	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Vcl	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Piezo1	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Lmna	False	0	0
+tss20kb_distal_only	TSS +/-20 kb distal peaks only	SRF	Itga1	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Col1a1	True	24	24
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Col1a2	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Hapln1	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Tnc	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Slit1	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Col4a6	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Col4a5	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Stat3	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Klf5	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Hand1	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Pax6	True	27	25
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	T	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Cdx2	True	25	25
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Itgav	True	19	12
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Vcl	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Piezo1	True	15	14
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Lmna	True	60	31
+tss20kb_all	TSS +/-20 kb all linked peaks	AP-1	Itga1	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Col1a1	True	416	171
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Col1a2	True	178	68
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Hapln1	True	140	49
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Tnc	True	21	20
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Slit1	True	251	82
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Col4a6	True	104	58
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Col4a5	True	104	58
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Stat3	True	218	112
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Klf5	True	274	144
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Hand1	True	242	154
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Pax6	True	577	225
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	T	True	198	87
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Cdx2	True	334	134
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Itgav	True	180	83
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Vcl	True	207	41
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Piezo1	True	417	214
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Lmna	True	492	207
+tss20kb_all	TSS +/-20 kb all linked peaks	KLF/SP	Itga1	True	197	96
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Col1a1	True	16	15
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Col1a2	True	5	4
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Hapln1	True	23	15
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Tnc	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Slit1	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Col4a6	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Col4a5	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Stat3	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Klf5	True	12	11
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Hand1	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Pax6	True	21	19
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	T	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Cdx2	True	33	23
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Itgav	True	4	3
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Vcl	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Piezo1	True	23	22
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Lmna	True	12	11
+tss20kb_all	TSS +/-20 kb all linked peaks	TEAD/YAP	Itga1	True	27	19
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Col1a1	True	14	11
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Col1a2	True	7	5
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Hapln1	True	9	8
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Tnc	True	15	12
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Slit1	True	8	8
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Col4a6	True	6	4
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Col4a5	True	6	4
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Stat3	True	12	12
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Klf5	True	25	22
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Hand1	True	8	7
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Pax6	True	36	28
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	T	True	10	7
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Cdx2	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Itgav	True	18	15
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Vcl	True	4	3
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Piezo1	True	14	12
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Lmna	True	20	18
+tss20kb_all	TSS +/-20 kb all linked peaks	STAT	Itga1	True	23	17
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Col1a1	True	58	48
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Col1a2	True	38	23
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Hapln1	True	9	8
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Tnc	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Slit1	True	33	24
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Col4a6	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Col4a5	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Stat3	True	10	8
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Klf5	True	38	34
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Hand1	True	37	32
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Pax6	True	32	29
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	T	True	14	13
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Cdx2	True	32	23
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Itgav	True	28	28
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Vcl	True	39	28
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Piezo1	True	40	31
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Lmna	True	41	37
+tss20kb_all	TSS +/-20 kb all linked peaks	T-box	Itga1	True	27	24
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Col1a1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Col1a2	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Hapln1	True	8	8
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Tnc	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Slit1	True	5	5
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Col4a6	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Col4a5	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Stat3	True	5	4
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Klf5	True	13	13
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Hand1	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Pax6	True	20	19
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	T	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Cdx2	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Itgav	True	4	4
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Vcl	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Piezo1	True	4	4
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Lmna	True	7	6
+tss20kb_all	TSS +/-20 kb all linked peaks	PAX	Itga1	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Col1a1	True	11	10
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Col1a2	True	8	6
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Hapln1	True	10	4
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Tnc	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Slit1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Col4a6	True	5	2
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Col4a5	True	5	2
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Stat3	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Klf5	True	31	23
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Hand1	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Pax6	True	11	9
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	T	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Cdx2	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Itgav	True	13	11
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Vcl	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Piezo1	True	4	4
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Lmna	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	MEF2	Itga1	True	7	5
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Col1a1	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Col1a2	True	10	8
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Hapln1	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Tnc	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Slit1	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Col4a6	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Col4a5	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Stat3	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Klf5	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Hand1	True	15	12
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Pax6	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	T	True	6	6
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Cdx2	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Itgav	True	17	10
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Vcl	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Piezo1	True	7	6
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Lmna	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	CDX	Itga1	True	17	11
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Col1a1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Col1a2	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Hapln1	True	12	8
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Tnc	True	3	3
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Slit1	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Col4a6	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Col4a5	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Stat3	True	5	5
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Klf5	True	20	19
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Hand1	True	5	5
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Pax6	True	25	24
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	T	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Cdx2	True	5	5
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Itgav	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Vcl	True	8	7
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Piezo1	True	17	15
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Lmna	True	12	10
+tss20kb_all	TSS +/-20 kb all linked peaks	RUNX	Itga1	True	7	7
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Col1a1	True	19	15
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Col1a2	True	19	14
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Hapln1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Tnc	True	6	4
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Slit1	True	14	11
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Col4a6	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Col4a5	True	2	2
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Stat3	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Klf5	True	10	10
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Hand1	True	12	11
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Pax6	True	20	13
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	T	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Cdx2	True	21	14
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Itgav	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Vcl	True	12	6
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Piezo1	True	40	29
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Lmna	True	11	11
+tss20kb_all	TSS +/-20 kb all linked peaks	SMAD	Itga1	True	8	8
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Col1a1	True	18	14
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Col1a2	True	11	10
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Hapln1	True	9	5
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Tnc	True	7	5
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Slit1	True	21	12
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Col4a6	True	4	4
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Col4a5	True	4	4
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Stat3	True	8	7
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Klf5	True	15	14
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Hand1	True	19	14
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Pax6	True	32	24
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	T	True	14	6
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Cdx2	True	19	14
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Itgav	True	8	8
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Vcl	True	9	6
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Piezo1	True	18	17
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Lmna	True	16	15
+tss20kb_all	TSS +/-20 kb all linked peaks	HAND	Itga1	True	18	12
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Col1a1	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Col1a2	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Hapln1	True	2	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Tnc	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Slit1	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Col4a6	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Col4a5	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Stat3	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Klf5	True	2	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Hand1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Pax6	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	T	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Cdx2	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Itgav	False	0	0
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Vcl	True	3	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Piezo1	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Lmna	True	1	1
+tss20kb_all	TSS +/-20 kb all linked peaks	SRF	Itga1	True	4	3

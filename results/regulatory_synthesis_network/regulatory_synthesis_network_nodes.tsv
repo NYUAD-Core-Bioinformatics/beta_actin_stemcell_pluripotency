@@ -1,0 +1,18 @@
+node_id	node_label	node_type	x	y	tobias_mean_median_change	tobias_min_qvalue_bh	promoter_genes_with_hit	tss20kb_genes_with_hit
+WT-associated footprint state	WT-associated footprint state	state	0.11	0.74				
+KO/NLS-associated footprint state	KO/NLS-associated footprint state	state	0.11	0.26				
+CDX	CDX	tf_family	0.5	0.86	0.1438625	6.695289729729729e-140	8	13
+MEF2	MEF2	tf_family	0.5	0.792	0.13831	2.862038142857143e-155	12	18
+TEAD/YAP	TEAD/YAP	tf_family	0.5	0.724	0.1358125	1.1706070666666666e-168	15	18
+STAT	STAT	tf_family	0.5	0.656	0.11787500000000001	4.039632375e-165	18	18
+T-box	T-box	tf_family	0.5	0.5880000000000001	0.09887499999999999	5.667988500000001e-153	15	18
+KLF/SP	KLF/SP	tf_family	0.5	0.52	0.08634	3.8061399e-191	18	18
+PAX	PAX	tf_family	0.5	0.45200000000000007	0.072055	4.134163384615385e-157	14	18
+RUNX	RUNX	tf_family	0.5	0.38400000000000006	0.059054999999999996	3.325296338028169e-123	17	18
+HAND	HAND	tf_family	0.5	0.31600000000000006	-0.04146	7.943746470588234e-144	18	18
+SMAD	SMAD	tf_family	0.5	0.2480000000000001	-0.0545925	1.820166830769231e-126	17	18
+AP-1	AP-1	tf_family	0.5	0.18	-0.118315	6.1658172e-155	13	16
+18-gene target layer	18-gene target layer	target_layer	0.8	0.5				
+program_ECM_niche	ECM / niche	program_annotation	0.98	0.72				
+program_pluripotency_lineage_TF	Pluripotency / lineage TFs	program_annotation	0.98	0.5				
+program_mechanosensing_adhesion	Mechanosensing / adhesion	program_annotation	0.98	0.28				

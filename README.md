@@ -1,4 +1,4 @@
-# PG regulatory analysis
+# Analysis
 
 This repository is a compact, GitHub-ready export of the RNA/ATAC regulatory analysis. It contains code, small reference resources, processed result tables, and figures. Raw sequencing data and heavyweight generated intermediates are intentionally externalized.
 

@@ -1,0 +1,45 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw and heavy sequencing data
+BAM/
+data_external/raw/
+data_external/*.tar
+data_external/*.tar.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.bw
+*.bigWig
+*.bedGraph
+
+# Reference genomes and generated sequence extracts
+*.fa
+*.fasta
+*.fa.gz
+*.fasta.gz
+*.2bit
+
+# Large serialized analysis objects
+*.rds
+*.RDS
+*.pickle
+*.pkl
+*.npy
+*.npz
+
+# Heavy generated intermediates
+results/**/replicate_bams/
+results/**/pooled_bams/
+results/**/atacorrect/
+results/**/scorebigwig/
+results/**/summary_debug/
+results/**/macs3_peaks/
+results/**/logs/
+results/**/bindetect_candidate_*/*/

@@ -1,0 +1,7 @@
+gtf	resources/gencode.vM25.annotation.gtf.gz
+upstream	1000
+downstream	100
+background	protein_coding
+target_promoters	18
+background_promoters	21815
+missing_targets	-

@@ -1,0 +1,26 @@
+source	target	edge_type	weight	evidence_metric	evidence_value	promoter_coverage	tss20kb_coverage	evidence_detail
+WT-associated footprint state	CDX	footprinting_state_to_tf_family	0.1438625	mean median TOBIAS change across WT vs KO and WT vs NLS	0.1438625			CDX: 0.144
+CDX	18-gene target layer	tf_family_to_18_gene_target_layer	0.5833333333333333	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.5833333333333333	0.4444444444444444	0.7222222222222222	CDX -> 18-gene target layer: promoter 8/18, TSS20kb 13/18
+WT-associated footprint state	MEF2	footprinting_state_to_tf_family	0.13831	mean median TOBIAS change across WT vs KO and WT vs NLS	0.13831			MEF2: 0.138
+MEF2	18-gene target layer	tf_family_to_18_gene_target_layer	0.8333333333333333	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.8333333333333333	0.6666666666666666	1.0	MEF2 -> 18-gene target layer: promoter 12/18, TSS20kb 18/18
+WT-associated footprint state	TEAD/YAP	footprinting_state_to_tf_family	0.1358125	mean median TOBIAS change across WT vs KO and WT vs NLS	0.1358125			TEAD/YAP: 0.136
+TEAD/YAP	18-gene target layer	tf_family_to_18_gene_target_layer	0.9166666666666667	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.9166666666666667	0.8333333333333334	1.0	TEAD/YAP -> 18-gene target layer: promoter 15/18, TSS20kb 18/18
+WT-associated footprint state	STAT	footprinting_state_to_tf_family	0.11787500000000001	mean median TOBIAS change across WT vs KO and WT vs NLS	0.11787500000000001			STAT: 0.118
+STAT	18-gene target layer	tf_family_to_18_gene_target_layer	1.0	mean family motif coverage across promoter and TSS +/-20 kb target layers	1.0	1.0	1.0	STAT -> 18-gene target layer: promoter 18/18, TSS20kb 18/18
+WT-associated footprint state	T-box	footprinting_state_to_tf_family	0.09887499999999999	mean median TOBIAS change across WT vs KO and WT vs NLS	0.09887499999999999			T-box: 0.099
+T-box	18-gene target layer	tf_family_to_18_gene_target_layer	0.9166666666666667	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.9166666666666667	0.8333333333333334	1.0	T-box -> 18-gene target layer: promoter 15/18, TSS20kb 18/18
+WT-associated footprint state	KLF/SP	footprinting_state_to_tf_family	0.08634	mean median TOBIAS change across WT vs KO and WT vs NLS	0.08634			KLF/SP: 0.086
+KLF/SP	18-gene target layer	tf_family_to_18_gene_target_layer	1.0	mean family motif coverage across promoter and TSS +/-20 kb target layers	1.0	1.0	1.0	KLF/SP -> 18-gene target layer: promoter 18/18, TSS20kb 18/18
+WT-associated footprint state	PAX	footprinting_state_to_tf_family	0.072055	mean median TOBIAS change across WT vs KO and WT vs NLS	0.072055			PAX: 0.072
+PAX	18-gene target layer	tf_family_to_18_gene_target_layer	0.8888888888888888	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.8888888888888888	0.7777777777777778	1.0	PAX -> 18-gene target layer: promoter 14/18, TSS20kb 18/18
+WT-associated footprint state	RUNX	footprinting_state_to_tf_family	0.059054999999999996	mean median TOBIAS change across WT vs KO and WT vs NLS	0.059054999999999996			RUNX: 0.059
+RUNX	18-gene target layer	tf_family_to_18_gene_target_layer	0.9722222222222222	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.9722222222222222	0.9444444444444444	1.0	RUNX -> 18-gene target layer: promoter 17/18, TSS20kb 18/18
+KO/NLS-associated footprint state	HAND	footprinting_state_to_tf_family	0.04146	mean median TOBIAS change across WT vs KO and WT vs NLS	-0.04146			HAND: -0.041
+HAND	18-gene target layer	tf_family_to_18_gene_target_layer	1.0	mean family motif coverage across promoter and TSS +/-20 kb target layers	1.0	1.0	1.0	HAND -> 18-gene target layer: promoter 18/18, TSS20kb 18/18
+KO/NLS-associated footprint state	SMAD	footprinting_state_to_tf_family	0.0545925	mean median TOBIAS change across WT vs KO and WT vs NLS	-0.0545925			SMAD: -0.055
+SMAD	18-gene target layer	tf_family_to_18_gene_target_layer	0.9722222222222222	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.9722222222222222	0.9444444444444444	1.0	SMAD -> 18-gene target layer: promoter 17/18, TSS20kb 18/18
+KO/NLS-associated footprint state	AP-1	footprinting_state_to_tf_family	0.118315	mean median TOBIAS change across WT vs KO and WT vs NLS	-0.118315			AP-1: -0.118
+AP-1	18-gene target layer	tf_family_to_18_gene_target_layer	0.8055555555555556	mean family motif coverage across promoter and TSS +/-20 kb target layers	0.8055555555555556	0.7222222222222222	0.8888888888888888	AP-1 -> 18-gene target layer: promoter 13/18, TSS20kb 16/18
+18-gene target layer	program_ECM_niche	target_layer_to_program_annotation	0.3888888888888889	target gene program annotation count	7			ECM / niche: 7 target genes
+18-gene target layer	program_pluripotency_lineage_TF	target_layer_to_program_annotation	0.3333333333333333	target gene program annotation count	6			Pluripotency / lineage TFs: 6 target genes
+18-gene target layer	program_mechanosensing_adhesion	target_layer_to_program_annotation	0.2777777777777778	target gene program annotation count	5			Mechanosensing / adhesion: 5 target genes

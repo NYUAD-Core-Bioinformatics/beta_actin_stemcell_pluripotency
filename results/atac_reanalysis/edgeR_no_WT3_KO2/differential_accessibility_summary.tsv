@@ -1,0 +1,4 @@
+contrast	n_tested	fdr_0_05	fdr_0_05_up	fdr_0_05_down	fdr_0_10
+KO_vs_WT	160037	31663	14037	17626	46892
+NLS_vs_WT	160037	37270	14799	22471	48752
+NLS_vs_KO	160037	0	0	0	0

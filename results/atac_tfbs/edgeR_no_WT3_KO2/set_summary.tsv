@@ -1,0 +1,7 @@
+set_name	contrast	direction	n_peaks	fdr_cutoff	min_abs_logfc
+KO_vs_WT_gain	KO_vs_WT	gain	14037	0.05	0.0
+KO_vs_WT_loss	KO_vs_WT	loss	17626	0.05	0.0
+NLS_vs_WT_gain	NLS_vs_WT	gain	14799	0.05	0.0
+NLS_vs_WT_loss	NLS_vs_WT	loss	22471	0.05	0.0
+NLS_vs_KO_gain	NLS_vs_KO	gain	0	0.05	0.0
+NLS_vs_KO_loss	NLS_vs_KO	loss	0	0.05	0.0

@@ -1,0 +1,10 @@
+contrast	overlap_genes	pearson_r	spearman_r	same_sign_n	opposite_sign_n	same_sign_pct	reviewed_fdr_0_05	ours_fdr_0_05	both_fdr_0_05	label
+KO vs WT	3256	0.19227906941666	0.222702029117987	2003	1253	61.517199017199	1455	1551	738	n = 3,256
+Pearson r = 0.19
+same sign = 62%
+NLS vs WT	3256	-0.188006881232618	-0.145549196691649	1496	1760	45.945945945946	1455	1001	507	n = 3,256
+Pearson r = -0.19
+same sign = 46%
+NLS vs KO	3256	-0.414089141965085	-0.445120146588943	945	2311	29.0233415233415	1455	1050	559	n = 3,256
+Pearson r = -0.41
+same sign = 29%
